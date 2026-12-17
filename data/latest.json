@@ -1,30 +1,66 @@
 {
-  "generated_at": "2026-12-17T23:17:14.075878+00:00",
-  "window_start": "2026-12-16T23:17:14.075878+00:00",
-  "window_end": "2026-12-17T23:17:14.075878+00:00",
+  "generated_at": "2026-12-17T23:22:04.279068+00:00",
+  "window_start": "2026-12-16T23:22:04.279068+00:00",
+  "window_end": "2026-12-17T23:22:04.279068+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
-        "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance"
+        "Redis suffers security breach exposing customer database backups",
+        "US Justice Department confirms cyberattack amid AI hacking wave",
+        "Luxury watchmaker OMEGA discloses data breach impacting customers"
       ],
       "developments": [
         {
-          "headline": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-          "what_happened": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
+          "headline": "Redis suffers security breach exposing customer database backups",
+          "what_happened": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Jeremiah Jasmin, Microsoft Security Research (2026-12-11). Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance. Microsoft.",
+            "Citation: Bill Toulas (2026-12-17). Redis suffers security breach exposing customer database backups. BleepingComputer.",
             "Date basis: feed publication date (UTC).",
-            "Source type: Vendor publication",
-            "Selected for: CVE with reported active exploitation"
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
           ],
           "sources": [
-            "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+            "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
           ],
           "confidence": "Preliminary",
-          "published_at": "2026-12-11T21:40:18+00:00",
+          "published_at": "2026-12-17T19:24:00+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "US Justice Department confirms cyberattack amid AI hacking wave",
+          "what_happened": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Lawrence Abrams (2026-12-17). US Justice Department confirms cyberattack amid AI hacking wave. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-17T01:34:34+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+          "what_happened": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Bill Toulas (2026-12-16). Luxury watchmaker OMEGA discloses data breach impacting customers. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-16T22:32:21+00:00",
           "coverage": "earlier"
         }
       ],
