@@ -1,40 +1,82 @@
 (() => {
   'use strict';
-  const labels = {space:['01 / SCIENCE & EXPLORATION','Space Intelligence'],technology:['02 / AI, POLICY & SECURITY','Technology Intelligence'],world:['03 / GEOPOLITICS & ECONOMY','World Events Intelligence']};
-  let data = null, selected = 'space';
-  const el = id => document.getElementById(id);
-  const node = (tag, cls, text) => { const x=document.createElement(tag); if(cls)x.className=cls; if(text!==undefined)x.textContent=String(text); return x; };
-  const addText = (parent, tag, cls, text) => parent.appendChild(node(tag,cls,text));
-  const validUrl = url => {try {const u=new URL(url);return ['https:','http:'].includes(u.protocol)}catch{return false}};
-  const link = (url, text) => {const a=node('a','',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;};
-const format = x => {
-  if (!x) return 'Unavailable';
-  const d = new Date(x);
-  return Number.isNaN(d.getTime())
-    ? 'Unavailable'
-    : d.toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' });
-};
-  function clear(ids){ids.forEach(id=>el(id).replaceChildren());}
-  function render(){
-    document.querySelectorAll('.tab').forEach(b=>{const active=b.dataset.category===selected;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
-    el('categoryLabel').textContent=labels[selected][0];el('briefTitle').textContent=labels[selected][1];
-    clear(['summary','developments','monitoring','research']);
-    const b=data?.briefings?.[selected];
-    el('briefStatus').textContent=b?.status==='published'?'PUBLISHED':b?.status==='no_new_feed_items'?'NO NEW FEED ITEMS':'UNAVAILABLE';
-    el('notice').textContent=b?.editorial_note || (!b?'No briefing data yet. Configure the workflow and run it to publish the first briefing.':'');
-    if(!b){['summarySection','developmentsSection','monitoringSection','researchSection'].forEach(id=>el(id).hidden=true);return;}
-    const groups=[['summarySection',b.summary],['developmentsSection',b.developments],['monitoringSection',b.monitoring],['researchSection',b.research]];
-    groups.forEach(([id,items])=>el(id).hidden=!Array.isArray(items)||items.length===0);
-    (b.summary||[]).forEach(s=>addText(el('summary'),'li','',s));
-    (b.developments||[]).forEach((d,i)=>{
-      const c=node('article','card'),top=node('div','cardtop');addText(top,'span','index',`DEVELOPMENT ${String(i+1).padStart(2,'0')}`);addText(top,'span','confidence '+String(d.confidence||'').toLowerCase(),d.confidence||'Unrated');c.append(top,node('h4','',d.headline));
-      [['What Happened',d.what_happened],['Why It Matters',d.why_it_matters]].forEach(([label,value])=>{const p=node('p');p.append(node('strong','',label+': '),document.createTextNode(value||''));c.append(p);});
-      if(d.key_details?.length){addText(c,'strong','','Key Details');const ul=node('ul','details');d.key_details.forEach(v=>addText(ul,'li','',v));c.append(ul);}
-      const src=node('div','sources');(d.sources||[]).filter(validUrl).forEach((u,j)=>src.append(link(u,`↗ Source ${j+1}: ${new URL(u).hostname}`)));c.append(src);el('developments').append(c);
-    });
-    (b.monitoring||[]).forEach(m=>{const c=node('article','monitor');addText(c,'h4','',m.topic);[['Known',m.known],['Uncertain',m.uncertain],['Next signal',m.next_signal]].forEach(([k,v])=>{const p=node('p');p.append(node('strong','',k+': '),document.createTextNode(v));c.append(p);});el('monitoring').append(c);});
-    (b.research||[]).forEach(r=>{const c=node('article','researchitem');if(validUrl(r.url))c.append(link(r.url,`↗ ${r.title}`));else addText(c,'strong','',r.title);addText(c,'p','',`${r.organization} · ${r.date} · ${r.relevance}`);el('research').append(c);});
+  const categories = { space: 'Space', technology: 'Technology', world: 'World Events' };
+  const byId = id => document.getElementById(id);
+  const buttons = Array.from(document.querySelectorAll('[data-category]'));
+  let selected = 'all', data = null, loading = false, error = '';
+  function node(tag, value, className) {
+    const el = document.createElement(tag);
+    if (value) el.textContent = value;
+    if (className) el.className = className;
+    return el;
   }
-  async function load(){el('status').textContent='Loading briefing data';try{const response=await fetch('data/latest.json?ts='+Date.now(),{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);data=await response.json();el('date').textContent='Updated '+format(data.generated_at);el('window').textContent=`Reporting window: ${format(data.window_start)} to ${format(data.window_end)}`;el('status').textContent='Briefing data loaded';}catch(e){data=null;el('status').textContent='Briefing data unavailable';el('date').textContent='Awaiting first publication';el('window').textContent='Previous 24 hours';}render();}
-  document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.category;render();}));el('refresh').addEventListener('click',load);load();
+  const list = value => Array.isArray(value) ? value : [];
+  function webUrl(value) {
+    try { const url = new URL(value); return /^https?:$/.test(url.protocol) && !url.username && !url.password ? url : null; }
+    catch { return null; }
+  }
+  function anchor(url, text) {
+    const link = node('a', text); link.href = url.href; link.target = '_blank'; link.rel = 'noopener noreferrer'; return link;
+  }
+  function date(value) {
+    if (!value) return '';
+    const d = new Date(value);
+    return Number.isNaN(d.getTime()) ? '' : d.toLocaleString(undefined, {month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
+  }
+  function makeArticle(entry) {
+    if (!entry || typeof entry.headline !== 'string' || !entry.headline.trim()) return null;
+    const urls = list(entry.sources).map(webUrl).filter(Boolean);
+    if (!urls.length) return null;
+    const article = node('article');
+    const heading = node('h3'); heading.append(anchor(urls[0], entry.headline)); article.append(heading);
+    const keys = list(entry.key_details).filter(x => typeof x === 'string');
+    const citation = keys.find(x => x.startsWith('Citation: '))?.slice(10);
+    const day = citation?.match(/\b\d{4}-\d{2}-\d{2}\b/)?.[0];
+    const host = urls[0].hostname.replace(/^www\./, '');
+    article.append(node('div', [host, day, keys.some(x => x.includes('Preprint repository')) ? 'Preprint' : ''].filter(Boolean).join(' · '), 'meta'));
+    const excerpt = typeof entry.what_happened === 'string' ? entry.what_happened.trim() : '';
+    if (excerpt && !/^(the feed supplied|the source published)/i.test(excerpt)) {
+      const snippet = excerpt.length <= 150 ? excerpt : excerpt.slice(0, 151).replace(/\s+\S*$/, '').trimEnd() + '…';
+      article.append(node('p', snippet));
+    }
+    const details = node('details'); details.append(node('summary', 'Citation & links'));
+    if (citation) details.append(node('p', citation));
+    const links = node('ul');
+    urls.forEach((url, i) => { const item = node('li'); item.append(anchor(url, /^(dx\.)?doi\.org$/.test(url.hostname) ? 'DOI record' : i === 0 ? 'Original article' : url.hostname)); links.append(item); });
+    details.append(links); article.append(details); return article;
+  }
+  function render() {
+    for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.category === selected));
+    const root = byId('articles'); root.replaceChildren();
+    const updated = date(data?.generated_at);
+    byId('updated').textContent = updated ? 'Updated ' + updated : '';
+    byId('status').textContent = loading ? 'Loading articles…' : error || (!updated && !data?.briefings ? 'No published articles yet.' : '');
+    if (!data?.briefings) return;
+    let shown = 0, missing = false;
+    for (const [key, label] of Object.entries(categories)) {
+      if (selected !== 'all' && selected !== key) continue;
+      const briefing = data.briefings[key];
+      const section = node('section');
+      section.append(node('h2', label));
+      const rows = list(briefing?.developments).map(makeArticle).filter(Boolean);
+      if (rows.length) { section.append(...rows); root.append(section); shown += rows.length; }
+      else if (selected !== 'all') { section.append(node('p', briefing?.status === 'unavailable' ? 'Source feeds unavailable.' : 'No articles selected.', 'empty')); root.append(section); }
+      else if (briefing?.status === 'unavailable') missing = true;
+    }
+    if (selected === 'all' && !shown && !loading && !error) byId('status').textContent = missing ? 'No articles to show. Some feeds were unavailable.' : 'No articles selected.';
+  }
+  async function load() {
+    if (loading) return;
+    loading = true; error = ''; byId('refresh').disabled = true; render();
+    try {
+      const res = await fetch('data/latest.json?ts=' + Date.now(), {cache:'no-store'});
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const result = await res.json();
+      if (!result || typeof result.briefings !== 'object' || !result.briefings) throw new Error('Invalid briefing data');
+      data = result;
+    } catch { error = data ? 'Could not refresh. Showing the last loaded articles.' : 'Could not load published articles.'; }
+    finally { loading = false; byId('refresh').disabled = false; render(); }
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => { selected = btn.dataset.category; render(); }));
+  byId('refresh').addEventListener('click', load); load();
 })();
