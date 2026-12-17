@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T23:22:04.279068+00:00",
-  "window_start": "2026-12-16T23:22:04.279068+00:00",
-  "window_end": "2026-12-17T23:22:04.279068+00:00",
+  "generated_at": "2026-12-17T23:31:07.612407+00:00",
+  "window_start": "2026-12-16T23:31:07.612407+00:00",
+  "window_end": "2026-12-17T23:31:07.612407+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -9,7 +9,7 @@
       "summary": [
         "Redis suffers security breach exposing customer database backups",
         "US Justice Department confirms cyberattack amid AI hacking wave",
-        "Luxury watchmaker OMEGA discloses data breach impacting customers"
+        "CISA Adds Three Known Exploited Vulnerabilities to Catalog"
       ],
       "developments": [
         {
@@ -47,69 +47,231 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-          "what_happened": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+          "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "what_happened": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise....",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Bill Toulas (2026-12-16). Luxury watchmaker OMEGA discloses data breach impacting customers. BleepingComputer.",
+            "Citation: CISA (2026-12-17). CISA Adds Three Known Exploited Vulnerabilities to Catalog. CISA.",
             "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
+            "Source type: Official security source",
+            "Selected for: CVE with reported active exploitation"
           ],
           "sources": [
-            "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+            "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
           ],
           "confidence": "Preliminary",
-          "published_at": "2026-12-16T22:32:21+00:00",
+          "published_at": "2026-12-17T12:00:00+00:00",
+          "coverage": "fresh"
+        }
+      ],
+      "monitoring": [],
+      "research": [],
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Preferred feeds unavailable: Reuters.",
+      "feed_errors": [
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
+      ]
+    },
+    "ai": {
+      "title": "AI | News",
+      "status": "published",
+      "summary": [
+        "Mistral takes aim at China’s open AI dominance with two new models",
+        "UK mountains in the Grand Canyon",
+        "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools"
+      ],
+      "developments": [
+        {
+          "headline": "Mistral takes aim at China’s open AI dominance with two new models",
+          "what_happened": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Rebecca Bellan (2026-12-17). Mistral takes aim at China’s open AI dominance with two new models. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-17T18:29:37+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "UK mountains in the Grand Canyon",
+          "what_happened": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags: gpt , vibe-coding , tools , geospatial , ai , llms , generative-ai",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Simon Willison’s Weblog (2026-12-17). UK mountains in the Grand Canyon.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Practitioner blog",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-17T22:32:19+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+          "what_happened": "US tech firms found Russian recruiters using their AI and social media tools.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jeremy Hsu (2026-12-16). Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools. Ars Technica.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-16T18:47:34+00:00",
           "coverage": "earlier"
         }
       ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters.",
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "https://www.cisa.gov/cybersecurity-advisories/all.xml: ValueError: Feed exceeds size limit"
-      ]
-    },
-    "ai": {
-      "title": "AI | News",
-      "status": "no_new_feed_items",
-      "summary": [],
-      "developments": [],
-      "monitoring": [],
-      "research": [],
-      "editorial_note": "No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
-      "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "https://www.cisa.gov/cybersecurity-advisories/all.xml: ValueError: Feed exceeds size limit"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
     },
     "technology": {
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
-      "status": "no_new_feed_items",
-      "summary": [],
-      "developments": [],
+      "status": "published",
+      "summary": [
+        "Mercor acknowledges customers paused projects after security incident",
+        "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "Small pipes could be a big business—if Autofac can automate it"
+      ],
+      "developments": [
+        {
+          "headline": "Mercor acknowledges customers paused projects after security incident",
+          "what_happened": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jagmeet Singh (2026-12-17). Mercor acknowledges customers paused projects after security incident. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-17T20:58:38+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "what_happened": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Julie Bort (2026-12-17). Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-17T19:55:41+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Small pipes could be a big business—if Autofac can automate it",
+          "what_happened": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Tim Fernholz (2026-12-17). Small pipes could be a big business—if Autofac can automate it. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-17T19:30:32+00:00",
+          "coverage": "fresh"
+        }
+      ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Preferred feeds unavailable: Reuters.",
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "https://www.cisa.gov/cybersecurity-advisories/all.xml: ValueError: Feed exceeds size limit"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
     },
     "space": {
       "title": "SPACE | Daily Scientific Intelligence Briefing",
-      "status": "no_new_feed_items",
-      "summary": [],
-      "developments": [],
+      "status": "published",
+      "summary": [
+        "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+        "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
+        "Most Small Near-Earth Asteroids Are Spinning Wildly Fast"
+      ],
+      "developments": [
+        {
+          "headline": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+          "what_happened": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jennifer M. Dooren (2026-12-17). NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control. NASA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-17T23:11:51+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
+          "what_happened": "On Dec. 17, 2012, NASA's twin GRAIL spacecraft crashed into the moon after running out of fuel. Here's why it mattered.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Hanneke Weitering (2026-12-17). On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-17T21:57:09+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
+          "what_happened": "Traditionally, people think of asteroids as stoic pieces of rock slowly moving through space. They’re often depicted that way in videos, and for the bigger examples of them in the solar system, that image is largely correct. But at smaller scales, the rules change completely, at least according to a study published in Astronomy & Astrophysics earlier this year by astronomers using the newly commissioned Two-meter Twin Telescope (TTT) at the Teide Observatory in Spain. According to the paper, the vast majority...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-17). Most Small Near-Earth Asteroids Are Spinning Wildly Fast. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-17T20:39:47+00:00",
+          "coverage": "fresh"
+        }
+      ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened. Some supporting feeds did not load.",
-      "feed_errors": [
-        "https://www.esa.int/rssfeed/Our_Activities/Space_Exploration: HTTPError: HTTP Error 404: Not Found",
-        "https://export.arxiv.org/rss/astro-ph: HTTPError: HTTP Error 403: Forbidden"
-      ]
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified.",
+      "feed_errors": []
     },
     "world": {
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
@@ -118,11 +280,9 @@
       "developments": [],
       "monitoring": [],
       "research": [],
-      "editorial_note": "No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened. Preferred feeds unavailable: Associated Press. Some supporting feeds did not load.",
+      "editorial_note": "No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened. Preferred feeds unavailable: Associated Press.",
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
-        "https://www.imf.org/en/News/RSS: HTTPError: HTTP Error 403: Forbidden",
-        "https://www.worldbank.org/en/news/all?format=rss: ParseError: mismatched tag: line 63, column 4"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
     }
   }
