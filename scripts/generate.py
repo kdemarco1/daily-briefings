@@ -371,6 +371,7 @@ def development(i):
 
 def main():
     now=dt.datetime.now(UTC); start=now-dt.timedelta(hours=24)
+    fallback_start=now-dt.timedelta(hours=72)
     feeds=json.loads((ROOT/'feeds.json').read_text(encoding='utf-8'))
     results={}; errors={}
     def supports(c):
@@ -382,8 +383,8 @@ def main():
     urls={u for c in TITLES for u in supports(c)}
     overrides={d:[u for c in TITLES for u in feeds.get(c,[]) if publisher_domain(u)==d] for d in PUBLISHERS}
     with futures.ThreadPoolExecutor(max_workers=8) as pool:
-        tasks={pool.submit(collect,u,start,now):u for u in urls}
-        tasks.update({pool.submit(publisher_items,d,start,now,overrides[d]):d for d in PUBLISHERS})
+        tasks={pool.submit(collect,u,fallback_start,now):u for u in urls}
+        tasks.update({pool.submit(publisher_items,d,fallback_start,now,overrides[d]):d for d in PUBLISHERS})
         for f in futures.as_completed(tasks):
             u=tasks[f]
             try: results[u]=f.result()
@@ -394,7 +395,12 @@ def main():
         title=TITLES[c]
         configured=list(dict.fromkeys([*FOCUS[c],*supports(c)]))
         entries=[i for u in configured for i in results.get(u,[])]
-        selected=select(c,entries,used)
+        fresh=[i for i in entries if start <= i['published'] <= now]
+        selected=select(c,fresh,used)
+        fallback=False
+        if not selected:
+            selected=select(c,[i for i in entries if fallback_start <= i['published'] < start],used)[:3]
+            fallback=bool(selected)
         for item in selected:
             used[0].add(canonical(item['url']))
             used[1].add(re.sub(r'\W+',' ',item['title'].casefold()).strip())
@@ -403,13 +409,18 @@ def main():
         note={'published':'Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified.',
               'no_new_feed_items':'No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened.',
               'unavailable':'No configured feeds could be read for this category.'}[status]
+        if fallback: note+=' No qualifying items in the last 24 hours; showing selected articles from the prior 48 hours.'
         issues=[errors[u] for u in configured if u in errors]
         missing=[PUBLISHERS[d][0] for d in FOCUS[c] if d in errors]
         if missing: note+=' Preferred feeds unavailable: '+', '.join(missing)+'.'
         if any(u in errors for u in configured if u not in FOCUS[c]): note+=' Some supporting feeds did not load.'
+        developments=[development(i) for i in selected]
+        if fallback:
+            for story in developments:
+                story['key_details'].append('Earlier coverage: outside the current 24-hour window.')
         output['briefings'][c]=dict(title=title,status=status,summary=[i['title'] for i in selected[:5]],
-            developments=[development(i) for i in selected],monitoring=[],research=[],editorial_note=note,feed_errors=issues)
-        print(c,status,len(selected),'selected;',len(issues),'feed errors')
+            developments=developments,monitoring=[],research=[],editorial_note=note,feed_errors=issues)
+        print(c,status,len(fresh),'recent candidates;',len(entries),'candidates in 72h;',len(selected),'selected;', 'older fallback;' if fallback else '',len(issues),'feed errors')
         for issue in issues: print(issue)
     if not results:
         print('No feeds loaded; preserving the last published file.',file=sys.stderr)
