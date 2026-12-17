@@ -215,7 +215,7 @@ def collect(feed, start, end):
         if lname(el.tag) not in ('item','entry'): continue
         published = timestamp(text(el,'pubDate','published','date'))
         # An update timestamp is not evidence of a material new development.
-        if not published or not start <= published <= end: continue
+        if not published or published > end or (start is not None and published < start): continue
         title = text(el,'title')
         url = text(el,'link')
         if not url:
@@ -371,7 +371,38 @@ def development(i):
 
 def main():
     now=dt.datetime.now(UTC); start=now-dt.timedelta(hours=24)
-    fallback_start=now-dt.timedelta(hours=72)
+    dest=ROOT/'data'/'latest.json'
+    try:
+        prior=json.loads(dest.read_text(encoding='utf-8'))
+        prior=prior.get('briefings',{}) if isinstance(prior,dict) else {}
+        if not isinstance(prior,dict): prior={}
+    except (OSError, ValueError):
+        prior={}
+    used=(set(),set(),set())
+    def remember(url,title,doi=''):
+        used[0].add(canonical(url))
+        used[1].add(re.sub(r'\W+',' ',title.casefold()).strip())
+        if doi: used[2].add(doi.casefold())
+    def carry_forward(category, count):
+        tab=prior.get(category,{})
+        if not isinstance(tab,dict): return []
+        rows=tab.get('developments',[])
+        if not isinstance(rows,list): return []
+        kept=[]
+        for old in rows:
+            if len(kept)>=count: break
+            if not isinstance(old,dict): continue
+            title=old.get('headline'); urls=old.get('sources'); keys=old.get('key_details',[])
+            if not isinstance(title,str) or not isinstance(urls,list) or not urls or not isinstance(urls[0],str): continue
+            key=canonical(urls[0]); title_key=re.sub(r'\W+',' ',title.casefold()).strip()
+            keys=[x for x in keys if isinstance(x,str)] if isinstance(keys,list) else []
+            dois=[unquote(urlsplit(u).path.lstrip('/')).casefold() for u in urls if isinstance(u,str) and canonical(u) and (urlsplit(u).hostname or '') in ('doi.org','dx.doi.org')]
+            if not key or key in used[0] or title_key in used[1] or any(d in used[2] for d in dois): continue
+            if PROMO.search(title) or ROUTINE.search(title) or has(COMMENTARY,title) or (category in TECH_FAMILY and (has(TECH_LOW_VALUE,title) or has(TECH_SPECULATION,title) or any(x in ('Source type: Journal feed','Source type: Preprint repository') for x in keys))): continue
+            remember(urls[0],title)
+            used[2].update(dois)
+            kept.append(dict(old,key_details=list(dict.fromkeys(keys+['Earlier coverage: saved from an earlier update.'])),coverage='saved'))
+        return kept
     feeds=json.loads((ROOT/'feeds.json').read_text(encoding='utf-8'))
     results={}; errors={}
     def supports(c):
@@ -383,49 +414,46 @@ def main():
     urls={u for c in TITLES for u in supports(c)}
     overrides={d:[u for c in TITLES for u in feeds.get(c,[]) if publisher_domain(u)==d] for d in PUBLISHERS}
     with futures.ThreadPoolExecutor(max_workers=8) as pool:
-        tasks={pool.submit(collect,u,fallback_start,now):u for u in urls}
-        tasks.update({pool.submit(publisher_items,d,fallback_start,now,overrides[d]):d for d in PUBLISHERS})
+        tasks={pool.submit(collect,u,None,now):u for u in urls}
+        tasks.update({pool.submit(publisher_items,d,None,now,overrides[d]):d for d in PUBLISHERS})
         for f in futures.as_completed(tasks):
             u=tasks[f]
             try: results[u]=f.result()
             except Exception as exc: errors[u]=f'{u}: {type(exc).__name__}: {exc}'
     output=dict(generated_at=now.isoformat(),window_start=start.isoformat(),window_end=now.isoformat(),briefings={})
-    used=(set(),set(),set())
     for c in ('cybersecurity','ai','technology','space','world'):
         title=TITLES[c]
         configured=list(dict.fromkeys([*FOCUS[c],*supports(c)]))
         entries=[i for u in configured for i in results.get(u,[])]
         fresh=[i for i in entries if start <= i['published'] <= now]
         selected=select(c,fresh,used)
-        fallback=False
-        if not selected:
-            selected=select(c,[i for i in entries if fallback_start <= i['published'] < start],used)[:3]
-            fallback=bool(selected)
-        for item in selected:
-            used[0].add(canonical(item['url']))
-            used[1].add(re.sub(r'\W+',' ',item['title'].casefold()).strip())
-            if item.get('doi'): used[2].add(item['doi'].casefold())
-        status='published' if selected else 'no_new_feed_items' if any(u in results for u in configured) else 'unavailable'
+        for item in selected: remember(item['url'],item['title'],item.get('doi',''))
+        older=[]
+        if len(selected)<3:
+            candidates=[i for i in entries if i['published'] < start]
+            older=select(c,candidates,used)[:3-len(selected)]
+            for item in older: remember(item['url'],item['title'],item.get('doi',''))
+        developments=[dict(development(i),published_at=i['published'].isoformat(),coverage='fresh') for i in selected]
+        developments += [dict(development(i),published_at=i['published'].isoformat(),coverage='earlier') for i in older]
+        saved=carry_forward(c,max(0,3-len(developments)))
+        developments += saved
+        status='published' if developments else 'no_new_feed_items' if any(u in results for u in configured) else 'unavailable'
         note={'published':'Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified.',
               'no_new_feed_items':'No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened.',
               'unavailable':'No configured feeds could be read for this category.'}[status]
-        if fallback: note+=' No qualifying items in the last 24 hours; showing selected articles from the prior 48 hours.'
+        if older or saved: note+=' Includes earlier coverage; see original publication dates.'
         issues=[errors[u] for u in configured if u in errors]
         missing=[PUBLISHERS[d][0] for d in FOCUS[c] if d in errors]
         if missing: note+=' Preferred feeds unavailable: '+', '.join(missing)+'.'
         if any(u in errors for u in configured if u not in FOCUS[c]): note+=' Some supporting feeds did not load.'
-        developments=[development(i) for i in selected]
-        if fallback:
-            for story in developments:
-                story['key_details'].append('Earlier coverage: outside the current 24-hour window.')
-        output['briefings'][c]=dict(title=title,status=status,summary=[i['title'] for i in selected[:5]],
+        output['briefings'][c]=dict(title=title,status=status,summary=[i['headline'] for i in developments[:5]],
             developments=developments,monitoring=[],research=[],editorial_note=note,feed_errors=issues)
-        print(c,status,len(fresh),'recent candidates;',len(entries),'candidates in 72h;',len(selected),'selected;', 'older fallback;' if fallback else '',len(issues),'feed errors')
+        print(c,status,len(selected),'fresh;',len(older),'earlier;',len(saved),'saved;',len(issues),'feed errors')
         for issue in issues: print(issue)
-    if not results:
-        print('No feeds loaded; preserving the last published file.',file=sys.stderr)
+    if not results and not any(v['developments'] for v in output['briefings'].values()):
+        print('No feeds or saved articles available; preserving the existing file.',file=sys.stderr)
         return 1
-    dest=ROOT/'data'/'latest.json'; dest.parent.mkdir(exist_ok=True)
+    dest.parent.mkdir(exist_ok=True)
     tmp=dest.with_suffix('.tmp'); tmp.write_text(json.dumps(output,indent=2,ensure_ascii=False)+'\n',encoding='utf-8'); tmp.replace(dest)
     return 0
 
