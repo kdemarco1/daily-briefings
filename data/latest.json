@@ -1,6 +1,290 @@
 {
-  "generated_at": null,
-  "window_start": null,
-  "window_end": null,
-  "briefings": {}
+  "generated_at": "2026-12-17T22:36:56.887426+00:00",
+  "window_start": "2026-12-16T22:36:56.887426+00:00",
+  "window_end": "2026-12-17T22:36:56.887426+00:00",
+  "briefings": {
+    "space": {
+      "title": "SPACE | Daily Scientific Intelligence Briefing",
+      "status": "published",
+      "summary": [
+        "Northern Coalsack Nebula",
+        "NASA Updates Exploration Architecture to Align with Space Policy",
+        "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+        "Terra’s Parting Shot",
+        "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim"
+      ],
+      "developments": [
+        {
+          "headline": "Northern Coalsack Nebula",
+          "what_happened": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation&#160;Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of [&#8230;]",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T17:13:58+00:00",
+            "Source feed: https://www.nasa.gov/feed/"
+          ],
+          "sources": [
+            "https://www.nasa.gov/image-article/northern-coalsack-nebula/"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "NASA Updates Exploration Architecture to Align with Space Policy",
+          "what_happened": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. [&#8230;]",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T16:52:46+00:00",
+            "Source feed: https://www.nasa.gov/feed/"
+          ],
+          "sources": [
+            "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+          "what_happened": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter [&#8230;]",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T05:05:00+00:00",
+            "Source feed: https://www.nasa.gov/feed/"
+          ],
+          "sources": [
+            "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "Terra’s Parting Shot",
+          "what_happened": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T05:00:00+00:00",
+            "Source feed: https://www.nasa.gov/feed/"
+          ],
+          "sources": [
+            "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+          "what_happened": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-16T23:03:19+00:00",
+            "Source feed: https://www.nasa.gov/feed/"
+          ],
+          "sources": [
+            "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/"
+          ],
+          "confidence": "Preliminary"
+        }
+      ],
+      "monitoring": [],
+      "research": [],
+      "editorial_note": "Automated source-feed digest only. No AI model, full-article verification, independent corroboration, or significance ranking. All items are preliminary; click original sources to assess claims.",
+      "feed_items": 5,
+      "feed_errors": [
+        "https://www.esa.int/rssfeed/Our_Activities/Space_Exploration: HTTPError: HTTP Error 404: Not Found",
+        "https://export.arxiv.org/rss/astro-ph: HTTPError: HTTP Error 403: Forbidden"
+      ]
+    },
+    "technology": {
+      "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
+      "status": "published",
+      "summary": [
+        "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+        "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+        "Calibrating Agentic LLMs for Clinical Prediction",
+        "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+        "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction"
+      ],
+      "developments": [
+        {
+          "headline": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+          "what_happened": "NIST is asking forensic examiners to share their methods for spotting deepfaked images, videos and audio.",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T12:00:00+00:00",
+            "Source feed: https://www.nist.gov/news-events/news/rss.xml"
+          ],
+          "sources": [
+            "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+          "what_happened": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and task decomposition. The structural information needed for reasoning varies with both the graph topology and the query, making a single fixed decomposition strategy poorly suited to diverse tasks. To add",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T05:00:00+00:00",
+            "Source feed: https://export.arxiv.org/rss/cs.AI"
+          ],
+          "sources": [
+            "https://arxiv.org/abs/2612.25152"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "Calibrating Agentic LLMs for Clinical Prediction",
+          "what_happened": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding treatment and prevention decision-making. In this work, we provide conditional theoretical analyses of how agentic LLM architectures, task knowledge, and tool use affect calibration performance in cl",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T05:00:00+00:00",
+            "Source feed: https://export.arxiv.org/rss/cs.AI"
+          ],
+          "sources": [
+            "https://arxiv.org/abs/2612.25160"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+          "what_happened": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining. Across three downstream student-facing tasks, knowledge tracing, answer scoring and student simulation, math ability generally correlates with zero-shot performance but matters primarily when task data is scarce: lower math ability",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T05:00:00+00:00",
+            "Source feed: https://export.arxiv.org/rss/cs.AI"
+          ],
+          "sources": [
+            "https://arxiv.org/abs/2612.25177"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+          "what_happened": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workflow. We ask whether such an agent can instead improve itself from experience. Starting from a minimal single-pass generator, an editor proposes revisions to its shared generation policy while keeping",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T05:00:00+00:00",
+            "Source feed: https://export.arxiv.org/rss/cs.AI"
+          ],
+          "sources": [
+            "https://arxiv.org/abs/2612.25198"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+          "what_happened": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent framework in which large language models and vision-language models drive an end-to-end reasoning-simulation-optimization loop, coupling finite-element analysis with active-learning optimization to guide each design decision. An AIDE-designed serpentine interconnect for chest-mounted e-tattoos reaches a measured stretchability of 121.6%, eight",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T05:00:00+00:00",
+            "Source feed: https://export.arxiv.org/rss/cs.AI"
+          ],
+          "sources": [
+            "https://arxiv.org/abs/2612.25217"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+          "what_happened": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven device optimization using large language models, their heavy reliance on domain-specific fine-tuning and fixed prompting workflows makes preliminary data preparation laborious. With the rapid development of harness-style coding agents, it has become increasingly feasible to use brief initial instructions to drive task decomposition, code editing, command execution, and iterative refinement. We pr",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T05:00:00+00:00",
+            "Source feed: https://export.arxiv.org/rss/cs.AI"
+          ],
+          "sources": [
+            "https://arxiv.org/abs/2612.25247"
+          ],
+          "confidence": "Preliminary"
+        }
+      ],
+      "monitoring": [],
+      "research": [],
+      "editorial_note": "Automated source-feed digest only. No AI model, full-article verification, independent corroboration, or significance ranking. All items are preliminary; click original sources to assess claims.",
+      "feed_items": 41,
+      "feed_errors": [
+        "https://www.cisa.gov/cybersecurity-advisories/all.xml: ParseError: no element found: line 35997, column 230"
+      ]
+    },
+    "world": {
+      "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
+      "status": "published",
+      "summary": [
+        "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+        "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+        "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+        "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+        "Monetary policy decisions"
+      ],
+      "developments": [
+        {
+          "headline": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+          "what_happened": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T20:30:00+00:00",
+            "Source feed: https://www.federalreserve.gov/feeds/press_all.xml"
+          ],
+          "sources": [
+            "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+          "what_happened": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T16:00:00+00:00",
+            "Source feed: https://www.federalreserve.gov/feeds/press_all.xml"
+          ],
+          "sources": [
+            "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+          "what_happened": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T16:00:00+00:00",
+            "Source feed: https://www.federalreserve.gov/feeds/press_all.xml"
+          ],
+          "sources": [
+            "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+          "what_happened": "The source published this item during the reporting window. Open the original link for details.",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T14:00:00+00:00",
+            "Source feed: https://www.ecb.europa.eu/rss/press.html"
+          ],
+          "sources": [
+            "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+          ],
+          "confidence": "Preliminary"
+        },
+        {
+          "headline": "Monetary policy decisions",
+          "what_happened": "The source published this item during the reporting window. Open the original link for details.",
+          "why_it_matters": "Significance has not been independently assessed. Review the original publication before drawing conclusions.",
+          "key_details": [
+            "Feed publication time (UTC): 2026-12-17T13:15:00+00:00",
+            "Source feed: https://www.ecb.europa.eu/rss/press.html"
+          ],
+          "sources": [
+            "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+          ],
+          "confidence": "Preliminary"
+        }
+      ],
+      "monitoring": [],
+      "research": [],
+      "editorial_note": "Automated source-feed digest only. No AI model, full-article verification, independent corroboration, or significance ranking. All items are preliminary; click original sources to assess claims.",
+      "feed_items": 5,
+      "feed_errors": [
+        "https://www.imf.org/en/News/RSS: HTTPError: HTTP Error 403: Forbidden",
+        "https://www.worldbank.org/en/news/all?format=rss: ParseError: mismatched tag: line 63, column 4"
+      ]
+    }
+  }
 }
