@@ -1,0 +1,5 @@
+{
+  "space": ["https://www.nasa.gov/feed/", "https://www.esa.int/rssfeed/Our_Activities/Space_Science", "https://www.esa.int/rssfeed/Our_Activities/Space_Exploration", "https://www.nature.com/natastron.rss", "https://export.arxiv.org/rss/astro-ph"],
+  "technology": ["https://www.cisa.gov/cybersecurity-advisories/all.xml", "https://www.microsoft.com/en-us/security/blog/feed/", "https://www.nist.gov/news-events/news/rss.xml", "https://www.nature.com/natmachintell.rss", "https://export.arxiv.org/rss/cs.AI"],
+  "world": ["https://www.imf.org/en/News/RSS", "https://www.worldbank.org/en/news/all?format=rss", "https://www.un.org/en/rss.xml", "https://www.federalreserve.gov/feeds/press_all.xml", "https://www.ecb.europa.eu/rss/press.html"]
+}
