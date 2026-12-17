@@ -31,9 +31,9 @@
     const heading = node('h3'); heading.append(anchor(urls[0], entry.headline)); article.append(heading);
     const keys = list(entry.key_details).filter(x => typeof x === 'string');
     const citation = keys.find(x => x.startsWith('Citation: '))?.slice(10);
-    const day = citation?.match(/\b\d{4}-\d{2}-\d{2}\b/)?.[0];
+    const day = entry.published_at?.slice(0,10) || citation?.match(/\b\d{4}-\d{2}-\d{2}\b/)?.[0];
     const host = urls[0].hostname.replace(/^www\./, '');
-    article.append(node('div', [host, day, keys.some(x => x.includes('Preprint repository')) ? 'Preprint' : ''].filter(Boolean).join(' · '), 'meta'));
+    article.append(node('div', [host, day, entry.coverage === 'saved' ? 'Previously published' : entry.coverage === 'earlier' ? 'Earlier coverage' : '', keys.some(x => x.includes('Preprint repository')) ? 'Preprint' : ''].filter(Boolean).join(' · '), 'meta'));
     const excerpt = typeof entry.what_happened === 'string' ? entry.what_happened.trim() : '';
     if (excerpt && !/^(the feed supplied|the source published)/i.test(excerpt)) {
       const snippet = excerpt.length <= 150 ? excerpt : excerpt.slice(0, 151).replace(/\s+\S*$/, '').trimEnd() + '…';
