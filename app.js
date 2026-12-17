@@ -7,7 +7,7 @@
   const addText = (parent, tag, cls, text) => parent.appendChild(node(tag,cls,text));
   const validUrl = url => {try {const u=new URL(url);return ['https:','http:'].includes(u.protocol)}catch{return false}};
   const link = (url, text) => {const a=node('a','',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;};
-  const format = x => {if(!x)return 'Unavailable';const d=new Date(x);return Number.isNaN(d.getTime())?'Unavailable':d.toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short',timeZoneName:'short'});};
+  const format = x => {if(!x)return 'Unavailable';const d=new Date(x);return Number.isNaN(d.getTime())?'Unavailable':d.toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'});};
   function clear(ids){ids.forEach(id=>el(id).replaceChildren());}
   function render(){
     document.querySelectorAll('.tab').forEach(b=>{const active=b.dataset.category===selected;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
