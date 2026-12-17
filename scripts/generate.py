@@ -227,6 +227,36 @@ def collect(feed, start, end):
     return out
 
 
+# News readers need reported outcomes, not academic wording or promotional claims.
+TECH_AI = r'\b(ai|artificial intelligence|language models?|openai|anthropic|chatgpt|gemini|claude|llms?|copilot)\b'
+TECH_RELEASE = r'\b(launch(?:es|ed)?|releas(?:e|es|ed)|rolls? out|rolled out|open.sourc(?:es|ed)|now available|ships?)\b'
+TECH_RELEASE_SUBJECT = r'\b(models?|weights|agents?|apis?|tools?|platforms?|chips?|assistants?|features?)\b'
+TECH_SECURITY = r'\b(data breach|cyberattack|ransomware|stolen data|data leak|security breach|hack(?:ed|ing)?|unauthorized access|customer data)\b'
+TECH_SECURITY_ACTION = r'\b(confirm(?:s|ed)?|disclos(?:es|ed)|report(?:s|ed)?|expos(?:es|ed)|stole|stolen|disrupt(?:s|ed)|notifi(?:es|ed)|investigat(?:es|ed|ing)|affected|hack(?:ed)|breached)\b'
+TECH_POLICY = r'\b(antitrust|export (?:controls?|restrictions?)|privacy|data protection|ai (?:law|regulation)|court|lawsuit|regulator\w*|competition (?:watchdog|authority))\b'
+TECH_POLICY_ACTION = r'\b(fines?|fined|sues?|sued|files?|filed|blocks?|blocked|adopts?|adopted|bans?|banned|approves?|approved|opens? (?:an? )?(?:formal )?(?:investigation|probe)|orders?|ordered|rules?|ruled|settles?|settled)\b'
+TECH_INFRA = r'\b(data cent(?:er|re)s?|semiconductor\w*|ai chips?|gpu\w*|chip factories|cloud infrastructure|fabrication plant)\b'
+TECH_INFRA_ACTION = r'\b(invest(?:s|ed)?|build(?:s|ing)?|opens?|opened|halts?|halted|expands?|expanded|acquires?|acquired|signs?|signed|award(?:s|ed)?)\b'
+TECH_CONCRETE = r'\b(gpu\w*|megawatts?|gigawatts?|chips?|capacity|construction|contract|production|investment|availability|api|open weights|released|launch(?:es|ed)?|rollout)\b|[$€£]\s*\d'
+TECH_SPECULATION = r'\b(rumou?rs?|reportedly (?:plans?|could|may|mulls?)|could launch|may launch|in talks|teases?|previews?|expected to (?:launch|release)|is planning to)\b'
+TECH_LOW_VALUE = r'\b(deals? of the day|discounts?|best (?:laptops|phones|gadgets|apps)|buying guide|hands.on review|coupon\w*|gift guide|giveaway\w*|funding roundup)\b'
+
+
+def tech_news_priority(title, excerpt):
+    lead=title+' '+excerpt[:800]
+    if has(TECH_LOW_VALUE,title) or has(TECH_SPECULATION,title): return 0,''
+    # Headline signals avoid promoting unrelated CVEs and keywords in article boilerplate.
+    if has(TECH_SECURITY,title) and has(TECH_SECURITY_ACTION,lead):
+        return 11,'Reported cyber incident, disclosure, or response'
+    if has(TECH_POLICY,title) and has(TECH_POLICY_ACTION,title):
+        return 10,'Reported court, regulatory, or enforcement action'
+    if has(TECH_AI,lead) and has(TECH_RELEASE_SUBJECT,title) and has(TECH_RELEASE,title) and not has(TECH_SPECULATION,lead):
+        return 9,'Reported AI model, product, or developer-tool release'
+    if has(TECH_INFRA,title) and has(TECH_INFRA_ACTION,title) and has(TECH_CONCRETE,lead):
+        return 8,'Reported chip, data center, or cloud infrastructure development'
+    return 0,''
+
+
 def priority(category,i):
     title, excerpt = i['title'], i['excerpt']
     lead=title+' '+excerpt[:800]
@@ -247,14 +277,17 @@ def priority(category,i):
         elif (authoritative or specialist) and has(MILESTONE,title): score,reason=10,'Reported mission milestone'
         elif domain=='spacenews.com' and has(r'\b(contract award\w*|launch contract|launch license|spectrum allocation|satellite procurement)\b',lead) and has(ACTION,lead): score,reason=8,'Reported space industry or regulatory action'
     elif category=='technology':
-        hardware_or_vendor=i['kind'] in ('Vendor publication','Official security source','Agency publication') or reporting
-        if hardware_or_vendor and has(CVE,lead) and (has(CVE,title) or has(r'\b(vulnerabilit\w*|security advisory|security update|patch\w*)\b',title)):
-            if has(EXPLOIT,lead) and not has(NEGATIVE,lead): score,reason=13,'Security advisory with a CVE and reported exploitation'
-            elif has(SEC_IMPACT,lead) and has(DEFENSE,lead): score,reason=10,'CVE with stated impact and remediation'
-            elif has(SEC_IMPACT,title): score,reason=7,'CVE with stated impact'
-        elif (authoritative or reporting) and has(REG,title) and has(ACTION,lead): score,reason=10,'Reported regulatory or court action'
-        elif (journal or authoritative or i['kind']=='Preprint repository' or i['kind']=='Vendor publication' or reporting) and has(RESEARCH_TECH,title) and has(r'\b(evaluat\w*|dataset\w*|results?|baselines?|method\w*|weights?|performance|compar\w*)\b',excerpt):
-            score,reason=(9 if journal else 7),'Technical publication with evaluation or release details'
+        if i['kind'] in ('Journal feed','Preprint repository'):
+            return 0,''
+        if reporting:
+            score,reason=tech_news_priority(title,excerpt)
+            if has(TECH_LOW_VALUE,title) or has(TECH_SPECULATION,title): return 0,''
+        advisory=i['kind'] in ('Vendor publication','Official security source','Agency publication') or reporting
+        if advisory and has(CVE,lead) and (has(CVE,title) or has(r'\b(vulnerabilit\w*|security advisory|security update|patch\w*)\b',title)):
+            if has(EXPLOIT,lead) and not has(NEGATIVE,lead): score,reason=13,'CVE with reported active exploitation'
+            elif has(SEC_IMPACT,lead) and has(DEFENSE,lead) and score<10: score,reason=10,'CVE with stated impact and remediation'
+        if not score and (authoritative or reporting) and has(REG,title) and has(ACTION,title):
+            score,reason=10,'Reported regulatory or court action'
     else:
         if has(CONFLICT,lead): return 0,''  # No independent corroboration in this digest.
         if (authoritative or reporting) and has(ECON,title) and has(ECON_MOVE,lead) and not has(r'\b(forecasts?|projections?|preview|speeches?|remarks|minutes)\b',title):
@@ -269,8 +302,12 @@ def priority(category,i):
 
 
 def select(category,items):
-    ranked = sorted(((priority(category,i),i) for i in items),
-                    key=lambda pair:(pair[0][0]+(2 if pair[0][0] and publisher_domain(pair[1]['url']) in FOCUS[category] else 0),pair[1]['weight'],pair[1]['published']),reverse=True)
+    def order(pair):
+        (score,_),item=pair
+        domain=publisher_domain(item['url'])
+        news_first=category=='technology' and domain in FOCUS[category] and item['kind']=='Publisher reporting'
+        return (news_first,score+(2 if score and domain in FOCUS[category] else 0),item['weight'],item['published'])
+    ranked=sorted(((priority(category,i),i) for i in items),key=order,reverse=True)
     seen_urls,seen_titles,seen_dois,counts,selected = set(),set(),set(),{},[]
     for (score,reason),i in ranked:
         key=canonical(i['url']); title=re.sub(r'\W+',' ',i['title'].casefold()).strip()
@@ -312,7 +349,9 @@ def main():
     now=dt.datetime.now(UTC); start=now-dt.timedelta(hours=24)
     feeds=json.loads((ROOT/'feeds.json').read_text(encoding='utf-8'))
     results={}; errors={}
-    urls={u for c in TITLES for u in feeds.get(c,[]) if not publisher_domain(u)}
+    def supporting(c,u):
+        return not publisher_domain(u) and (c!='technology' or classify(u)[1] not in ('Journal feed','Preprint repository'))
+    urls={u for c in TITLES for u in feeds.get(c,[]) if supporting(c,u)}
     overrides={d:[u for c in TITLES for u in feeds.get(c,[]) if publisher_domain(u)==d] for d in PUBLISHERS}
     with futures.ThreadPoolExecutor(max_workers=8) as pool:
         tasks={pool.submit(collect,u,start,now):u for u in urls}
@@ -323,7 +362,7 @@ def main():
             except Exception as exc: errors[u]=f'{u}: {type(exc).__name__}: {exc}'
     output=dict(generated_at=now.isoformat(),window_start=start.isoformat(),window_end=now.isoformat(),briefings={})
     for c,title in TITLES.items():
-        configured=list(dict.fromkeys([*FOCUS[c],*(u for u in feeds.get(c,[]) if not publisher_domain(u))]))
+        configured=list(dict.fromkeys([*FOCUS[c],*(u for u in feeds.get(c,[]) if supporting(c,u))]))
         entries=[i for u in configured for i in results.get(u,[])]
         selected=select(c,entries)
         status='published' if selected else 'no_new_feed_items' if any(u in results for u in configured) else 'unavailable'
