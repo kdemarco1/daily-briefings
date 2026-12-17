@@ -1,16 +1,36 @@
 {
-  "generated_at": "2026-12-17T23:13:27.236249+00:00",
-  "window_start": "2026-12-16T23:13:27.236249+00:00",
-  "window_end": "2026-12-17T23:13:27.236249+00:00",
+  "generated_at": "2026-12-17T23:17:14.075878+00:00",
+  "window_start": "2026-12-16T23:17:14.075878+00:00",
+  "window_end": "2026-12-17T23:17:14.075878+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
-      "status": "no_new_feed_items",
-      "summary": [],
-      "developments": [],
+      "status": "published",
+      "summary": [
+        "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance"
+      ],
+      "developments": [
+        {
+          "headline": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+          "what_happened": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jeremiah Jasmin, Microsoft Security Research (2026-12-11). Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance. Microsoft.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Vendor publication",
+            "Selected for: CVE with reported active exploitation"
+          ],
+          "sources": [
+            "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-11T21:40:18+00:00",
+          "coverage": "earlier"
+        }
+      ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
       "feed_errors": [
         "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
         "https://www.cisa.gov/cybersecurity-advisories/all.xml: ValueError: Feed exceeds size limit"
