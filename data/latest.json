@@ -1,8 +1,47 @@
 {
-  "generated_at": "2026-12-17T23:01:08.497754+00:00",
-  "window_start": "2026-12-16T23:01:08.497754+00:00",
-  "window_end": "2026-12-17T23:01:08.497754+00:00",
+  "generated_at": "2026-12-17T23:08:31.975674+00:00",
+  "window_start": "2026-12-16T23:08:31.975674+00:00",
+  "window_end": "2026-12-17T23:08:31.975674+00:00",
   "briefings": {
+    "cybersecurity": {
+      "title": "CYBERSECURITY | News and Advisories",
+      "status": "no_new_feed_items",
+      "summary": [],
+      "developments": [],
+      "monitoring": [],
+      "research": [],
+      "editorial_note": "No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
+      "feed_errors": [
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "https://www.cisa.gov/cybersecurity-advisories/all.xml: ValueError: Feed exceeds size limit"
+      ]
+    },
+    "ai": {
+      "title": "AI | News",
+      "status": "no_new_feed_items",
+      "summary": [],
+      "developments": [],
+      "monitoring": [],
+      "research": [],
+      "editorial_note": "No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
+      "feed_errors": [
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "https://www.cisa.gov/cybersecurity-advisories/all.xml: ValueError: Feed exceeds size limit"
+      ]
+    },
+    "technology": {
+      "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
+      "status": "no_new_feed_items",
+      "summary": [],
+      "developments": [],
+      "monitoring": [],
+      "research": [],
+      "editorial_note": "No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
+      "feed_errors": [
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "https://www.cisa.gov/cybersecurity-advisories/all.xml: ValueError: Feed exceeds size limit"
+      ]
+    },
     "space": {
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "no_new_feed_items",
@@ -14,69 +53,6 @@
       "feed_errors": [
         "https://www.esa.int/rssfeed/Our_Activities/Space_Exploration: HTTPError: HTTP Error 404: Not Found",
         "https://export.arxiv.org/rss/astro-ph: HTTPError: HTTP Error 403: Forbidden"
-      ]
-    },
-    "technology": {
-      "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
-      "status": "published",
-      "summary": [
-        "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
-        "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
-        "ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models Under Extreme Events"
-      ],
-      "developments": [
-        {
-          "headline": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
-          "what_happened": "arXiv:2612.25399v1 Announce Type: new Abstract: Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside that loop for mutation and recombination. In this paper, we built an agentic alpha-research system built in this tradition and then measured which of its parts actually earn their place. Agents ground their hypotheses in a knowledge graph...",
-          "why_it_matters": "Preprint: the feed does not establish peer review.",
-          "key_details": [
-            "Citation: Luca W\\\"urker (2026-12-17). Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research. arXiv.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Preprint repository",
-            "Selected for: Technical publication with evaluation or release details"
-          ],
-          "sources": [
-            "https://arxiv.org/abs/2612.25399"
-          ],
-          "confidence": "Preliminary"
-        },
-        {
-          "headline": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
-          "what_happened": "arXiv:2612.25837v1 Announce Type: new Abstract: A robot that handles objects needs some working knowledge of how they behave, and most language systems were not built for that. We ask whether an off-the-shelf large language model (LLM), given the right scaffolding, can act as a physical reasoning engine for robotics without any specialized training. We built a 200-case benchmark covering ten physics domains from manipulation and locomotion, and specified nine agent architectures, of which seven are scored: six...",
-          "why_it_matters": "Preprint: the feed does not establish peer review.",
-          "key_details": [
-            "Citation: Raghavendra Thakur, Bhavya Thakur (2026-12-17). Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents. arXiv.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Preprint repository",
-            "Selected for: Technical publication with evaluation or release details"
-          ],
-          "sources": [
-            "https://arxiv.org/abs/2612.25837"
-          ],
-          "confidence": "Preliminary"
-        },
-        {
-          "headline": "ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models Under Extreme Events",
-          "what_happened": "arXiv:2612.26048v1 Announce Type: new Abstract: Recent advances in Artificial Intelligence (AI) have revolutionized ocean forecasting, enabling AI models to outperform leading physics-based numerical models. Meanwhile, climate change is driving increasingly frequent ocean extremes, such as marine heatwaves and low-oxygen events, which are characterized by rare occurrence, long duration, broad spatial coverage, nonlinear evolution, and compound occurrence. However, whether current AI ocean models remain reliable...",
-          "why_it_matters": "Preprint: the feed does not establish peer review.",
-          "key_details": [
-            "Citation: Ziyue Jiang, Zheng Jiang, Wei Wang, Gaowei Zhang, Zengzhou Hao, Chi Zhang (2026-12-17). ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models Under Extreme Events. arXiv.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Preprint repository",
-            "Selected for: Technical publication with evaluation or release details"
-          ],
-          "sources": [
-            "https://arxiv.org/abs/2612.26048"
-          ],
-          "confidence": "Preliminary"
-        }
-      ],
-      "monitoring": [],
-      "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
-      "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "https://www.cisa.gov/cybersecurity-advisories/all.xml: ValueError: Feed exceeds size limit"
       ]
     },
     "world": {
