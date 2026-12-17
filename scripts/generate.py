@@ -24,6 +24,7 @@ TITLES = {
 }
 # Publisher pages are used only to discover publisher-advertised RSS/Atom links.
 PUBLISHERS = {
+    'bbc.co.uk': ('BBC News', 'https://www.bbc.co.uk/news/world', 'https://feeds.bbci.co.uk/news/world/rss.xml'),
     'bleepingcomputer.com': ('BleepingComputer', 'https://www.bleepingcomputer.com/', 'https://www.bleepingcomputer.com/feed/'),
     'arstechnica.com': ('Ars Technica', 'https://arstechnica.com/', 'https://arstechnica.com/feed/'),
     'simonwillison.net': ('Simon Willison’s Weblog', 'https://simonwillison.net/', 'https://simonwillison.net/atom/everything/'),
@@ -38,7 +39,7 @@ PUBLISHERS = {
 }
 FOCUS = {'space': ('nasa.gov','universetoday.com','space.com','spacenews.com'),
          'technology': ('techcrunch.com','reuters.com','arstechnica.com','servethehome.com'),
-         'ai': ('techcrunch.com','reuters.com','simonwillison.net','arstechnica.com'), 'cybersecurity': ('techcrunch.com','reuters.com','bleepingcomputer.com','arstechnica.com'), 'world': ('apnews.com',)}
+         'ai': ('techcrunch.com','reuters.com','simonwillison.net','arstechnica.com'), 'cybersecurity': ('techcrunch.com','reuters.com','bleepingcomputer.com','arstechnica.com'), 'world': ('apnews.com','bbc.co.uk')}
 
 HYPE = re.compile(r"\b(you won.t believe|must.read|jaw.dropping|mind.blowing|game.chang(?:er|ing)|ultimate guide|top \d+|what to stream|changes everything|shocking truth)\b", re.I)
 ROUTINE = re.compile(r'\b(photo of the day|image of the day|webinar|call for papers|registration open|watch live|weekly roundup|meet the team|podcast)\b', re.I)
@@ -109,6 +110,7 @@ def canonical(url):
 
 def publisher_domain(url):
     host=(urlsplit(url).hostname or '').lower()
+    if host=='bbc.com' or host.endswith('.bbc.com'): return 'bbc.co.uk'
     return next((domain for domain in PUBLISHERS if host==domain or host.endswith('.'+domain)), '')
 
 
@@ -210,9 +212,10 @@ def attribution(entry):
 
 def collect(feed, start, end):
     req = Request(feed, headers={'User-Agent':'SIGNAL-RSS/2.0','Accept':'application/rss+xml, application/atom+xml, application/xml, text/xml, */*'})
+    limit=16_000_000 if (urlsplit(feed).hostname or '') in ('cisa.gov','www.cisa.gov') else 2_000_000
     with urlopen(req, timeout=15) as response:
-        body = response.read(2_000_001)
-    if len(body)>2_000_000: raise ValueError('Feed exceeds size limit')
+        body = response.read(limit+1)
+    if len(body)>limit: raise ValueError(f'Feed exceeds {limit:,}-byte size limit')
     root = ET.fromstring(body)
     if lname(root.tag).lower() not in ('rss','feed','rdf'): raise ValueError('Not an RSS/Atom feed')
     org, kind, weight = classify(feed)
@@ -348,13 +351,37 @@ def priority(category,i):
     return score,reason
 
 
-def select(category,items,excluded=None):
+def browse_priority(category, item):
+    """Limited secondary rule: recognizable topic plus a usable source excerpt."""
+    title, excerpt = item['title'], item['excerpt']
+    domain = publisher_domain(item['url'])
+    if domain not in FOCUS[category] or len(excerpt.strip()) < 45:
+        return 0,''
+    if item['kind'] not in ('Publisher reporting','Practitioner blog','Agency publication'):
+        return 0,''
+    if any(rx.search(title) for rx in (HYPE, PROMO, ROUTINE)) or has(COMMENTARY,title) or has(TECH_LOW_VALUE,title) or has(TECH_SPECULATION,title):
+        return 0,''
+    lead=title+' '+excerpt[:800]
+    if category in TECH_FAMILY and tech_section(item)!=category:
+        return 0,''
+    if category=='space' and has(r'\b(spacecraft|mission|satellites?|moon|mars|telescope\w*|asteroid\w*|comet\w*|astronom\w*|planet\w*|rockets?|orbit\w*|galax\w*)\b',title):
+        return 5,'Additional space reporting'
+    if category=='ai' and has(TECH_AI,lead) and has(r'\b(models?|agents?|inference|benchmark\w*|weights|tools?|training|deployment|regulation)\b',lead):
+        return 5,'Additional AI reporting'
+    if category=='technology' and has(r'\b(software|hardware|cloud|network\w*|storage|chips?|linux|windows|macos|browsers?|platforms?|smartphones?|startups?|data cent(?:er|re)s?|operating systems?)\b',lead):
+        return 5,'Additional technology reporting'
+    if category=='world' and not has(CONFLICT,lead) and has(r'\b(economic|trade|diplomac\w*|sanction\w*|treat\w*|government\w*|inflation|energy|elections?|international|humanitarian)\b',lead):
+        return 5,'Additional world reporting'
+    return 0,''
+
+
+def select(category,items,excluded=None,ranker=priority):
     def order(pair):
         (score,_),item=pair
         domain=publisher_domain(item['url'])
         news_first=category in TECH_FAMILY and domain in FOCUS[category] and item['kind']=='Publisher reporting'
         return (news_first,score+(2 if score and domain in FOCUS[category] else 0),item['weight'],item['published'])
-    ranked=sorted(((priority(category,i),i) for i in items),key=order,reverse=True)
+    ranked=sorted(((ranker(category,i),i) for i in items),key=order,reverse=True)
     seen_urls,seen_titles,seen_dois,counts,selected = set(),set(),set(),{},[]
     for (score,reason),i in ranked:
         key=canonical(i['url']); title=re.sub(r'\W+',' ',i['title'].casefold()).strip()
@@ -429,11 +456,17 @@ def main():
         return kept
     feeds=json.loads((ROOT/'feeds.json').read_text(encoding='utf-8'))
     results={}; errors={}
+    paused={
+        'https://www.esa.int/rssfeed/Our_Activities/Space_Exploration',
+        'https://export.arxiv.org/rss/astro-ph',
+        'https://www.imf.org/en/News/RSS',
+        'https://www.worldbank.org/en/news/all?format=rss',
+    }
     def supports(c):
         sources=list(feeds.get(c,[]))
         if c in ('ai','cybersecurity'):
             sources+=feeds.get('technology',[])
-        return [u for u in dict.fromkeys(sources) if not publisher_domain(u)
+        return [u for u in dict.fromkeys(sources) if u not in paused and not publisher_domain(u)
                 and (c not in TECH_FAMILY or classify(u)[1] not in ('Journal feed','Preprint repository'))]
     urls={u for c in TITLES for u in supports(c)}
     overrides={d:[u for c in TITLES for u in feeds.get(c,[]) if publisher_domain(u)==d] for d in PUBLISHERS}
@@ -461,18 +494,28 @@ def main():
         developments += [dict(development(i),published_at=i['published'].isoformat(),coverage='earlier') for i in older]
         saved=carry_forward(c,max(0,3-len(developments)))
         developments += saved
+        extra=[]
+        # Only use the broader news rule when this tab would otherwise be empty.
+        if not developments:
+            for pool,label in ((fresh,'fresh'),([x for x in entries if x['published'] < start],'earlier')):
+                for item in select(c,pool,used,ranker=browse_priority)[:3-len(extra)]:
+                    remember(item['url'],item['title'],item.get('doi',''))
+                    extra.append(dict(development(item),published_at=item['published'].isoformat(),coverage=label))
+            developments+=extra
         status='published' if developments else 'no_new_feed_items' if any(u in results for u in configured) else 'unavailable'
         note={'published':'Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified.',
               'no_new_feed_items':'No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened.',
               'unavailable':'No configured feeds could be read for this category.'}[status]
-        if older or saved: note+=' Includes earlier coverage; see original publication dates.'
+        if older or saved or any(x['coverage']=='earlier' for x in extra): note+=' Includes earlier coverage; see original publication dates.'
         issues=[errors[u] for u in configured if u in errors]
         missing=[PUBLISHERS[d][0] for d in FOCUS[c] if d in errors]
         if missing: note+=' Preferred feeds unavailable: '+', '.join(missing)+'.'
         if any(u in errors for u in configured if u not in FOCUS[c]): note+=' Some supporting feeds did not load.'
         output['briefings'][c]=dict(title=title,status=status,summary=[i['headline'] for i in developments[:5]],
             developments=developments,monitoring=[],research=[],editorial_note=note,feed_errors=issues)
-        print(c,status,len(selected),'fresh;',len(older),'earlier;',len(saved),'saved;',len(issues),'feed errors')
+        print(c,status,len(entries),'feed candidates;',len(selected),'priority fresh;',len(older),'earlier;',len(saved),'saved;',len(extra),'additional;',len(issues),'feed errors')
+        for u in configured:
+            if u in results: print('  ',u,':',len(results[u]),'usable dated entries')
         for issue in issues: print(issue)
     if not results and not any(v['developments'] for v in output['briefings'].values()):
         print('No feeds or saved articles available; preserving the existing file.',file=sys.stderr)
