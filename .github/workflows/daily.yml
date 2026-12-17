@@ -1,7 +1,8 @@
 name: Generate and publish daily briefings
 on:
   schedule:
-    - cron: '20 13 * * *'
+    - cron: '00 8,20 * * *'
+    timezone: 'America/Denver'
   workflow_dispatch:
 permissions:
   contents: write
