@@ -18,6 +18,8 @@ UTC = dt.timezone.utc
 TITLES = {
     'space': 'SPACE | Daily Scientific Intelligence Briefing',
     'technology': 'TECHNOLOGY | Daily Technology & Cybersecurity Briefing',
+    'ai': 'AI | News',
+    'cybersecurity': 'CYBERSECURITY | News and Advisories',
     'world': 'WORLD EVENTS | Daily Geopolitical & Economic Briefing',
 }
 # Publisher pages are used only to discover publisher-advertised RSS/Atom links.
@@ -31,7 +33,8 @@ PUBLISHERS = {
     'apnews.com': ('Associated Press', 'https://apnews.com/', None),
 }
 FOCUS = {'space': ('nasa.gov','universetoday.com','space.com','spacenews.com'),
-         'technology': ('techcrunch.com','reuters.com'), 'world': ('apnews.com',)}
+         'technology': ('techcrunch.com','reuters.com'),
+         'ai': ('techcrunch.com','reuters.com'), 'cybersecurity': ('techcrunch.com','reuters.com'), 'world': ('apnews.com',)}
 
 HYPE = re.compile(r"\b(you won.t believe|must.read|jaw.dropping|mind.blowing|game.chang(?:er|ing)|ultimate guide|top \d+|what to stream|changes everything|shocking truth)\b", re.I)
 ROUTINE = re.compile(r'\b(photo of the day|image of the day|webinar|call for papers|registration open|watch live|weekly roundup|meet the team|podcast)\b', re.I)
@@ -257,6 +260,23 @@ def tech_news_priority(title, excerpt):
     return 0,''
 
 
+TECH_FAMILY = ('technology', 'ai', 'cybersecurity')
+
+
+def tech_section(i):
+    title, excerpt = i['title'], i['excerpt']
+    lead = title+' '+excerpt[:800]
+    if (has(TECH_SECURITY,title) and has(TECH_SECURITY_ACTION,lead)) or (
+        has(CVE,lead) and has(r'\b(CVE|vulnerabilit\w*|security advisory|security update|patch\w*)\b',title)
+    ):
+        return 'cybersecurity'
+    if (has(TECH_AI,title) and not has(TECH_INFRA,title)) or (
+        has(TECH_AI,excerpt) and has(TECH_RELEASE_SUBJECT,title) and has(TECH_RELEASE,title) and not has(TECH_INFRA,title)
+    ):
+        return 'ai'
+    return 'technology'
+
+
 def priority(category,i):
     title, excerpt = i['title'], i['excerpt']
     lead=title+' '+excerpt[:800]
@@ -276,7 +296,8 @@ def priority(category,i):
             reason='Astronomy finding or measurement'
         elif (authoritative or specialist) and has(MILESTONE,title): score,reason=10,'Reported mission milestone'
         elif domain=='spacenews.com' and has(r'\b(contract award\w*|launch contract|launch license|spectrum allocation|satellite procurement)\b',lead) and has(ACTION,lead): score,reason=8,'Reported space industry or regulatory action'
-    elif category=='technology':
+    elif category in TECH_FAMILY:
+        if tech_section(i)!=category: return 0,''
         if i['kind'] in ('Journal feed','Preprint repository'):
             return 0,''
         if reporting:
@@ -286,6 +307,8 @@ def priority(category,i):
         if advisory and has(CVE,lead) and (has(CVE,title) or has(r'\b(vulnerabilit\w*|security advisory|security update|patch\w*)\b',title)):
             if has(EXPLOIT,lead) and not has(NEGATIVE,lead): score,reason=13,'CVE with reported active exploitation'
             elif has(SEC_IMPACT,lead) and has(DEFENSE,lead) and score<10: score,reason=10,'CVE with stated impact and remediation'
+        if not score and category=='ai' and reporting and has(TECH_AI,title) and has(r'\b(open weights|model weights|benchmark|evaluation|dataset)\b',lead) and has(r'\b(publishes|published|releases|released|finds|found|evaluates)\b',title):
+            score,reason=8,'Reported AI evaluation or release of research materials'
         if not score and (authoritative or reporting) and has(REG,title) and has(ACTION,title):
             score,reason=10,'Reported regulatory or court action'
     else:
@@ -301,17 +324,18 @@ def priority(category,i):
     return score,reason
 
 
-def select(category,items):
+def select(category,items,excluded=None):
     def order(pair):
         (score,_),item=pair
         domain=publisher_domain(item['url'])
-        news_first=category=='technology' and domain in FOCUS[category] and item['kind']=='Publisher reporting'
+        news_first=category in TECH_FAMILY and domain in FOCUS[category] and item['kind']=='Publisher reporting'
         return (news_first,score+(2 if score and domain in FOCUS[category] else 0),item['weight'],item['published'])
     ranked=sorted(((priority(category,i),i) for i in items),key=order,reverse=True)
     seen_urls,seen_titles,seen_dois,counts,selected = set(),set(),set(),{},[]
     for (score,reason),i in ranked:
         key=canonical(i['url']); title=re.sub(r'\W+',' ',i['title'].casefold()).strip()
         doi=i.get('doi','').casefold()
+        if excluded and (key in excluded[0] or title in excluded[1] or (doi and doi in excluded[2])): continue
         if not score or not key or key in seen_urls or title in seen_titles or (doi and doi in seen_dois) or counts.get(i['org'],0)>=3: continue
         seen_urls.add(key); seen_titles.add(title)
         if doi: seen_dois.add(doi)
@@ -349,9 +373,13 @@ def main():
     now=dt.datetime.now(UTC); start=now-dt.timedelta(hours=24)
     feeds=json.loads((ROOT/'feeds.json').read_text(encoding='utf-8'))
     results={}; errors={}
-    def supporting(c,u):
-        return not publisher_domain(u) and (c!='technology' or classify(u)[1] not in ('Journal feed','Preprint repository'))
-    urls={u for c in TITLES for u in feeds.get(c,[]) if supporting(c,u)}
+    def supports(c):
+        sources=list(feeds.get(c,[]))
+        if c in ('ai','cybersecurity'):
+            sources+=feeds.get('technology',[])
+        return [u for u in dict.fromkeys(sources) if not publisher_domain(u)
+                and (c not in TECH_FAMILY or classify(u)[1] not in ('Journal feed','Preprint repository'))]
+    urls={u for c in TITLES for u in supports(c)}
     overrides={d:[u for c in TITLES for u in feeds.get(c,[]) if publisher_domain(u)==d] for d in PUBLISHERS}
     with futures.ThreadPoolExecutor(max_workers=8) as pool:
         tasks={pool.submit(collect,u,start,now):u for u in urls}
@@ -361,10 +389,16 @@ def main():
             try: results[u]=f.result()
             except Exception as exc: errors[u]=f'{u}: {type(exc).__name__}: {exc}'
     output=dict(generated_at=now.isoformat(),window_start=start.isoformat(),window_end=now.isoformat(),briefings={})
-    for c,title in TITLES.items():
-        configured=list(dict.fromkeys([*FOCUS[c],*(u for u in feeds.get(c,[]) if supporting(c,u))]))
+    used=(set(),set(),set())
+    for c in ('cybersecurity','ai','technology','space','world'):
+        title=TITLES[c]
+        configured=list(dict.fromkeys([*FOCUS[c],*supports(c)]))
         entries=[i for u in configured for i in results.get(u,[])]
-        selected=select(c,entries)
+        selected=select(c,entries,used)
+        for item in selected:
+            used[0].add(canonical(item['url']))
+            used[1].add(re.sub(r'\W+',' ',item['title'].casefold()).strip())
+            if item.get('doi'): used[2].add(item['doi'].casefold())
         status='published' if selected else 'no_new_feed_items' if any(u in results for u in configured) else 'unavailable'
         note={'published':'Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified.',
               'no_new_feed_items':'No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened.',
