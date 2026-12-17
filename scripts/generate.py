@@ -24,6 +24,10 @@ TITLES = {
 }
 # Publisher pages are used only to discover publisher-advertised RSS/Atom links.
 PUBLISHERS = {
+    'bleepingcomputer.com': ('BleepingComputer', 'https://www.bleepingcomputer.com/', 'https://www.bleepingcomputer.com/feed/'),
+    'arstechnica.com': ('Ars Technica', 'https://arstechnica.com/', 'https://arstechnica.com/feed/'),
+    'simonwillison.net': ('Simon Willison’s Weblog', 'https://simonwillison.net/', 'https://simonwillison.net/atom/everything/'),
+    'servethehome.com': ('ServeTheHome', 'https://www.servethehome.com/', 'https://www.servethehome.com/feed/'),
     'techcrunch.com': ('TechCrunch', 'https://techcrunch.com/', 'https://techcrunch.com/feed/'),
     'nasa.gov': ('NASA', 'https://www.nasa.gov/', 'https://www.nasa.gov/feed/'),
     'universetoday.com': ('Universe Today', 'https://www.universetoday.com/', 'https://www.universetoday.com/feed/'),
@@ -33,8 +37,8 @@ PUBLISHERS = {
     'apnews.com': ('Associated Press', 'https://apnews.com/', None),
 }
 FOCUS = {'space': ('nasa.gov','universetoday.com','space.com','spacenews.com'),
-         'technology': ('techcrunch.com','reuters.com'),
-         'ai': ('techcrunch.com','reuters.com'), 'cybersecurity': ('techcrunch.com','reuters.com'), 'world': ('apnews.com',)}
+         'technology': ('techcrunch.com','reuters.com','arstechnica.com','servethehome.com'),
+         'ai': ('techcrunch.com','reuters.com','simonwillison.net','arstechnica.com'), 'cybersecurity': ('techcrunch.com','reuters.com','bleepingcomputer.com','arstechnica.com'), 'world': ('apnews.com',)}
 
 HYPE = re.compile(r"\b(you won.t believe|must.read|jaw.dropping|mind.blowing|game.chang(?:er|ing)|ultimate guide|top \d+|what to stream|changes everything|shocking truth)\b", re.I)
 ROUTINE = re.compile(r'\b(photo of the day|image of the day|webinar|call for papers|registration open|watch live|weekly roundup|meet the team|podcast)\b', re.I)
@@ -155,6 +159,8 @@ def classify(feed):
     host = (urlsplit(feed).hostname or '').removeprefix('www.')
     path = urlsplit(feed).path.lower()
     domain=publisher_domain(feed)
+    if domain=='simonwillison.net':
+        return PUBLISHERS[domain][0], 'Practitioner blog', 1
     if domain and domain!='nasa.gov':
         return PUBLISHERS[domain][0], 'Publisher reporting', 2
     if host == 'nature.com':
@@ -270,6 +276,7 @@ def tech_section(i):
         has(CVE,lead) and has(r'\b(CVE|vulnerabilit\w*|security advisory|security update|patch\w*)\b',title)
     ):
         return 'cybersecurity'
+    if publisher_domain(i['url'])=='simonwillison.net': return 'ai'
     if (has(TECH_AI,title) and not has(TECH_INFRA,title)) or (
         has(TECH_AI,excerpt) and has(TECH_RELEASE_SUBJECT,title) and has(TECH_RELEASE,title) and not has(TECH_INFRA,title)
     ):
@@ -303,6 +310,23 @@ def priority(category,i):
         if reporting:
             score,reason=tech_news_priority(title,excerpt)
             if has(TECH_LOW_VALUE,title) or has(TECH_SPECULATION,title): return 0,''
+        if not score and domain=='simonwillison.net' and category=='ai' and i['kind']=='Practitioner blog':
+            if (has(r'\b(local inference|locally|open.weight|open models?|quantiz\w*|gguf|llama\.cpp|ollama|vram|mlx)\b',lead)
+                and has(r'\b(model\w*|inference|benchmark\w*|llm\w*|weights|tokens?|vram)\b',lead)
+                and has(r'\b(releases?|released|tests?|tested|benchmarks?|measured|results?|tokens/sec|runs? on)\b',lead)
+                and not has(TECH_SPECULATION,title) and not has(TECH_LOW_VALUE,title)):
+                score,reason=8,'Practitioner coverage of a local or open-model development'
+        if not score and category=='technology' and domain=='servethehome.com':
+            if (has(r'\b(mini.?pcs?|workstation\w*|nas|servers?|storage|ssd\w*|networking|switch\w*|ethernet)\b',title)
+                and has(r'\b(review|test\w*|benchmark\w*|measur\w*)\b',lead)
+                and has(r'\b(throughput|idle power|power consumption|watts?|temperature\w*|latency|[0-9.]+\s*(gbps|gbe|mb/s|gb/s))\b',lead)
+                and not has(TECH_LOW_VALUE,title) and not has(TECH_SPECULATION,title)):
+                score,reason=8,'Hands-on hardware coverage with performance or power details'
+        if not score and category=='technology' and domain=='arstechnica.com':
+            if (has(r'\b(windows|linux|macos|operating system\w*|networking|enterprise software|filesystems?)\b',title)
+                and has(r'\b(releases?|released|ships?|rolls? out|gains?|drops? support|ends? support|removes?|deprecates?)\b',title)
+                and not has(TECH_LOW_VALUE,title) and not has(TECH_SPECULATION,title)):
+                score,reason=8,'Reported operating-system or infrastructure change'
         advisory=i['kind'] in ('Vendor publication','Official security source','Agency publication') or reporting
         if advisory and has(CVE,lead) and (has(CVE,title) or has(r'\b(vulnerabilit\w*|security advisory|security update|patch\w*)\b',title)):
             if has(EXPLOIT,lead) and not has(NEGATIVE,lead): score,reason=13,'CVE with reported active exploitation'
