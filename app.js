@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const categories = { space: 'Space', technology: 'Technology', world: 'World Events' };
+  const categories = { space: 'Space', technology: 'Technology', ai: 'AI', cybersecurity: 'Cybersecurity', world: 'World Events' };
   const byId = id => document.getElementById(id);
   const buttons = Array.from(document.querySelectorAll('[data-category]'));
   let selected = 'all', data = null, loading = false, error = '';
