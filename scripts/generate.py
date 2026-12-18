@@ -1,45 +1,63 @@
+"""Local patch for SIGNAL's compact reader and feed-repair generator."""
+BACKEND="def add_reader_status(output, prior_document, feed_rows):\n    old=prior_document.get('briefings',{}) if isinstance(prior_document,dict) else {}\n    if not isinstance(old,dict): old={}\n    history=prior_document.get('seen_article_urls',[]) if isinstance(prior_document,dict) else []\n    if not isinstance(history,list): history=[]\n    baseline=bool(old) or bool(history)\n    def keys(story):\n        links=story.get('sources',[])\n        return [canonical(u) for u in links if isinstance(u,str) and canonical(u)] if isinstance(links,list) else []\n    seen=dict.fromkeys(x for x in history if isinstance(x,str))\n    for tab in old.values():\n        if isinstance(tab,dict):\n            for story in tab.get('developments',[]):\n                if isinstance(story,dict): seen.update(dict.fromkeys(keys(story)))\n    current={}\n    first_new=[]\n    for category, tab in output['briefings'].items():\n        sources=feed_rows[category]\n        selected={k for story in tab['developments'] if story.get('coverage')!='saved' for k in keys(story)[:1]}\n        tab['feed_status']=[dict(name=row['name'],state=row['state'],received=len(row['urls']),\n                                 selected=len(selected & row['urls']),error=row['error']) for row in sources]\n        for story in tab['developments']:\n            ids=keys(story)\n            story['is_new']=bool(baseline and ids and not any(k in seen or k in current for k in ids)\n                                 and story.get('coverage')!='saved')\n            if story['is_new']: first_new.append(story)\n            current.update(dict.fromkeys(ids))\n        tab['developments'].sort(key=lambda x:(x.get('coverage')=='fresh',x['is_new']),reverse=True)\n        tab['summary']=[x['headline'] for x in tab['developments'][:5]]\n    # Keep URL identities, including DOI links, so a returning story is not marked new again.\n    output['seen_article_urls']=list(dict.fromkeys([*seen,*current]))\n    output['last_checked_at']=output['generated_at']\n    old_new=prior_document.get('last_new_story_at') if isinstance(prior_document,dict) else None\n    output['last_new_story_at']=output['generated_at'] if first_new else old_new\n\n\n"
+JS_HELPERS="  const stamp = (label, value) => date(value) ? label + ' ' + date(value) : label + ' —';\n  function feedStatus(root) {\n    const panels = Object.entries(categories).filter(([k]) => selected === 'all' || selected === k);\n    if (!panels.some(([k]) => Array.isArray(data.briefings?.[k]?.feed_status))) return;\n    const details = node('details'); details.append(node('summary', 'Feed status'));\n    for (const [key, label] of panels) {\n      const feeds = list(data.briefings?.[key]?.feed_status);\n      if (!feeds.length) continue;\n      details.append(node('strong', label));\n      const rows = node('ul');\n      for (const feed of feeds) {\n        const desc = feed.state === 'unavailable' ? 'Unavailable' : `${feed.received} usable · ${feed.selected} shown`;\n        const li = node('li', `${feed.name}: ${desc}`);\n        if (feed.error) li.append(node('div', feed.error));\n        rows.append(li);\n      }\n      details.append(rows);\n    }\n    root.append(details);\n  }\n\n"
+JS_ROWS="      const feeds = list(briefing?.feed_status);\n      const failed = feeds.filter(f => f.state === 'unavailable').length;\n      const total = feeds.length;\n      const health = total ? ` · ${total} feed${total === 1 ? '' : 's'} checked${failed ? ` · ${failed} unavailable` : ''}` : '';\n      if (rows.length) {\n        const savedOnly = list(briefing.developments).every(row => row?.coverage === 'saved');\n        if (savedOnly) section.append(node('p', 'Showing saved stories' + health, 'empty'));\n        section.append(...rows); root.append(section); shown += rows.length;\n      } else if (selected !== 'all' || total) {\n        if (briefing?.status === 'unavailable') missing = true;\n        section.append(node('p', (briefing?.status === 'unavailable' ? 'Source feeds unavailable' : 'No matching stories') + health, 'empty'));\n        root.append(section);\n      }"
 import argparse
 import ast
 from pathlib import Path
 
-RULES='\nBLOCK = r\'\\b(sponsored|advertorial|paid partnership|buying guide|gift guide|affiliate links?|giveaway|photo gallery|livestream|countdown)\\b\'\nCHANGE = r\'\\b(delays?|delayed|postpon\\w*|adds?|introduc\\w*|expand\\w*|updates?|updated|restor\\w*|patch\\w*|mitigat\\w*|deliver\\w*|revis\\w*|signed|signs|launch\\w*|observ\\w*|test\\w*|measur\\w*|deploy\\w*|available|results?|disclos\\w*|releas\\w*|returns?|returned|recover\\w*)\\b\'\nTOPICS = {\n \'space\': r\'\\b(mission|spacecraft|satellites?|moon|mars|telescope\\w*|observator\\w*|orbit\\w*|astronom\\w*|rocket\\w*|launch|asteroid\\w*|galax\\w*)\\b\',\n \'technology\': r\'\\b(software|hardware|cloud|network\\w*|storage|chips?|linux|windows|macos|browsers?|platforms?|servers?|data cent\\w*)\\b\',\n \'ai\': r\'\\b(models?|agents?|inference|benchmark\\w*|weights|tools?|training|deployment|regulation)\\b\',\n \'cybersecurity\': r\'\\b(breach\\w*|ransomware|incident\\w*|cyberattack\\w*|vulnerabilit\\w*|outage\\w*|CVE-\\d{4}-\\d+)\\b\',\n \'world\': r\'\\b(agreement\\w*|aid|economic\\w*|trade|diplomac\\w*|sanction\\w*|treat\\w*|government\\w*|inflation|energy|international|humanitarian)\\b\',\n}\nVAGUE = r"\\b(what happened next|you won.t believe|the real reason|this changes everything|here.s why)\\b"\nMATERIAL = (r\'\\b(affected versions?|affected products?|newly affected|additional victims|scope expanded)\\b\',\n            r\'\\b(workaround\\w*|mitigation\\w*|fixed versions?|software fix|patched)\\b\',\n            r\'\\b(restored|revised|confirmed scope|reopened)\\b\')\n\n\ndef reject(item):\n    title, excerpt = item[\'title\'], item[\'excerpt\']\n    return bool(has(BLOCK,title) or PROMO.search(title) or ROUTINE.search(title)\n                or has(TECH_LOW_VALUE,title) or has(TECH_SPECULATION,title)\n                or ((HYPE.search(title) or has(VAGUE,title))\n                    and not (len(excerpt.strip())>=55 and has(CHANGE,excerpt))))\n\n\ndef broader_priority(category,item):\n    title, excerpt = item[\'title\'], item[\'excerpt\']\n    lead=title+\' \'+excerpt[:800]\n    if reject(item) or len(excerpt.strip())<30 or has(COMMENTARY,title): return 0,\'\'\n    if publisher_domain(item[\'url\']) not in FOCUS[category]: return 0,\'\'\n    if item[\'kind\'] not in (\'Publisher reporting\',\'Practitioner blog\',\'Agency publication\'): return 0,\'\'\n    if category in TECH_FAMILY and tech_section(item)!=category: return 0,\'\'\n    if category==\'world\' and has(CONFLICT,lead): return 0,\'\'\n    if category==\'ai\' and not has(TECH_AI,lead): return 0,\'\'\n    if has(TOPICS[category],title if category==\'space\' else lead) and has(CHANGE,lead):\n        return 5,\'Relevant reporting with a concrete development\'\n    return 0,\'\'\n\n\ndef headline_words(title):\n    return set(re.findall(r\'[\\w-]{4,}\',title.casefold()))-{\'about\',\'after\',\'against\',\'company\',\'confirms\',\'from\',\'more\',\'over\',\'reports\',\'says\',\'that\',\'their\',\'this\',\'with\'}\n\n\ndef materially_new(candidate, previous):\n    new=candidate[\'title\']+\' \'+candidate[\'excerpt\']\n    old=previous[\'title\']+\' \'+previous[\'excerpt\']\n    return any(has(pattern,new) and not has(pattern,old) for pattern in MATERIAL)\n\n\ndef tiered_news(category,entries,used,now,start,remember):\n    out=[]; counts={}\n    for label,pool in ((\'fresh\',[i for i in entries if start<=i[\'published\']<=now]),\n                       (\'earlier\',[i for i in entries if i[\'published\']<start])):\n        for ranker in (priority,broader_priority):\n            eligible=[i for i in pool if not reject(i)]\n            for item in select(category,eligible,used,ranker=ranker):\n                if counts.get(item[\'org\'],0)>=3: continue\n                words=headline_words(item[\'title\'])\n                similar=[old for old in out if len(words & headline_words(old[\'title\']))>=3\n                         and len(words & headline_words(old[\'title\']))/len(words | headline_words(old[\'title\']))>=0.65]\n                if len(similar)>1 or (similar and not materially_new(item,similar[0])): continue\n                remember(item[\'url\'],item[\'title\'],item.get(\'doi\',\'\'))\n                counts[item[\'org\']]=counts.get(item[\'org\'],0)+1\n                out.append(dict(item,coverage=label))\n                if len(out)==5: return out\n    return out\n\n\n'
+
+def replace_once(source, old, new):
+    if source.count(old)!=1: raise ValueError('A required version marker did not match. No files changed.')
+    return source.replace(old,new,1)
 
 
-def patch(source):
-    if 'def tiered_news(' in source: return source
-    anchors=('def browse_priority(', 'def select(category,items,excluded=None,ranker=priority):', '        fresh=[i for i in entries', '        status=', "        if older or saved or any(x['coverage']=='earlier' for x in extra):", "len(extra),'additional;',")
-    if any(marker not in source for marker in anchors):
-        raise ValueError('Expected the SIGNAL feed-repair generator. No file was changed.')
-    a=source.index(anchors[0]); b=source.index(anchors[1],a)
-    source=source[:a]+RULES+source[b:]
-    a=source.index(anchors[2]); b=source.index(anchors[3],a)
-    block="""        chosen=tiered_news(c,entries,used,now,start,remember)
-        developments=[dict(development(i),published_at=i['published'].isoformat(),coverage=i['coverage']) for i in chosen]
-        saved=carry_forward(c,max(0,5-len(developments)))
-        developments+=saved
-        selected=[i for i in chosen if i['coverage']=='fresh']
-        older=[i for i in chosen if i['coverage']=='earlier']
-"""
-    source=source[:a]+block+source[b:]
-    source=source.replace(anchors[4],'        if older or saved:',1).replace(anchors[5],'',1).replace("len(selected),'priority fresh;'","len(selected),'fresh;'")
-    source=source.replace("        return 'cybersecurity'\n    if publisher_domain", "        return 'cybersecurity'\n    if has(r'\\b(ransomware|cyberattack|security incident|data breach|vulnerabilit\\w*)\\b',lead) and has(r'\\b(restor\\w*|recover\\w*|patch\\w*|mitigat\\w*|workaround\\w*)\\b',title):\n        return 'cybersecurity'\n    if publisher_domain",1)
-    ast.parse(source)
-    return source
+def update_generator(s):
+    if 'def add_reader_status(' in s: return s
+    s=replace_once(s,'def main():',BACKEND+'def main():')
+    s=replace_once(s,"        prior=prior.get('briefings',{}) if isinstance(prior,dict) else {}", "        prior_document=prior\n        prior=prior.get('briefings',{}) if isinstance(prior,dict) else {}")
+    s=replace_once(s,'    used=(set(),set(),set())','    prior_document=locals().get(\'prior_document\',{})\n    used=(set(),set(),set())')
+    start="    output=dict(generated_at=now.isoformat(),window_start=start.isoformat(),window_end=now.isoformat(),briefings={})"
+    s=replace_once(s,start,start+'\n    feed_rows={}')
+    marker='        entries=[i for u in configured for i in results.get(u,[])]'
+    s=replace_once(s,marker,marker+"\n        feed_rows[c]=[dict(name=PUBLISHERS[u][0] if u in PUBLISHERS else u,\n                           state='unavailable' if u not in results else 'loaded',\n                           urls={canonical(i['url']) for i in results.get(u,[])},\n                           error=errors.get(u,'')[:240]) for u in configured]")
+    marker="    tmp=dest.with_suffix('.tmp')"
+    s=replace_once(s,marker,'    add_reader_status(output,prior_document,feed_rows)\n'+marker)
+    # Publish diagnostics even when the first run has no usable sources.
+    old="    if not results and not any(v['developments'] for v in output['briefings'].values()):\n        print('No feeds or saved articles available; preserving the existing file.',file=sys.stderr)\n        return 1\n"
+    if old in s: s=s.replace(old,'',1)
+    ast.parse(s); return s
+
+
+def update_app(s):
+    if 'function feedStatus(' in s: return s
+    s=replace_once(s,'  function render() {',JS_HELPERS+'  function render() {')
+    a="    byId('updated').textContent = updated ? 'Updated ' + updated : '';"
+    s=replace_once(s,a,"    byId('updated').textContent = updated ? stamp('Last checked', data.last_checked_at || data.generated_at) + (data.last_checked_at ? ' · ' + stamp('Last new story',data.last_new_story_at) : '') : '';")
+    s=replace_once(s,"[host, day,", "[host, day, entry.is_new ? 'New' : '',")
+    a=s.index('      if (rows.length) { section.append(...rows);'); b=s.index('\n    }',a)
+    s=s[:a]+JS_ROWS+s[b:]
+    s=replace_once(s,"    if (selected === 'all' && !shown && !loading && !error) byId('status').textContent = missing ? 'No articles to show. Some feeds were unavailable.' : 'No articles selected.';", "    if (selected === 'all' && !shown && !loading && !error) byId('status').textContent = missing ? 'Some feeds were unavailable.' : '';\n    feedStatus(root);")
+    return s
 
 
 def main():
-    parser=argparse.ArgumentParser(description='Apply SIGNAL article filters locally.')
-    parser.add_argument('generator',nargs='?',type=Path,default=Path('scripts/generate.py'))
-    path=parser.parse_args().generator
+    parser=argparse.ArgumentParser(description='Apply SIGNAL feed status and New indicators.')
+    parser.add_argument('repo',nargs='?',type=Path,default=Path('.'))
+    opts=parser.parse_args(); root=opts.repo
     try:
-        old=path.read_text(encoding='utf-8')
-        updated=patch(old)
-        if old==updated: print('Filters already applied.'); return
-        temp=path.with_name(path.name+'.signal-tmp')
-        temp.write_text(updated,encoding='utf-8')
-        temp.replace(path)
+        gen,app,page=[root/n for n in ('scripts/generate.py','app.js','index.html')]
+        old={p:p.read_text(encoding='utf-8') for p in (gen,app,page)}
+        html=old[page]
+        if 'app.js?v=feedstatus4' not in html:
+            import re
+            html,n=re.subn(r'(?<=src=")app\.js(?:\?[^"\s]*)?(?=")','app.js?v=feedstatus4',html)
+            if n!=1: raise ValueError('The compact index.html script tag did not match. No files changed.')
+        updates={gen:update_generator(old[gen]),app:update_app(old[app]),page:html}
+        for path,value in updates.items():
+            if value!=old[path]: path.write_text(value,encoding='utf-8')
     except (OSError,ValueError,SyntaxError) as exc:
         parser.exit(1,str(exc)+'\n')
-    print(f'Updated {path}. Review and commit only the generator.')
+    print('Updated scripts/generate.py, app.js and index.html. Commit those files only.')
 
 if __name__=='__main__':main()
