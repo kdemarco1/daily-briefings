@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T19:31:56.159437+00:00",
-  "window_start": "2026-12-17T19:31:56.159437+00:00",
-  "window_end": "2026-12-18T19:31:56.159437+00:00",
+  "generated_at": "2026-12-18T19:35:16.562999+00:00",
+  "window_start": "2026-12-17T19:35:16.562999+00:00",
+  "window_end": "2026-12-18T19:35:16.562999+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -299,14 +299,15 @@
             "Citation: Michelle R Smith (2026-12-18). Guardian publishes US government records on RFK Jr’s trip to Samoa. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T17:58:54+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
@@ -316,14 +317,15 @@
             "Citation: Lorenzo Tondo (2026-12-18). Palestinian woman with terminal cancer held by Israel for two months for carrying headphones. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T17:51:44+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
@@ -333,19 +335,20 @@
             "Citation: Peter Walker, Caroline Davies, Aletha Adu and Alexandra Topping (2026-12-18). Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T17:47:02+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         }
       ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Preferred feeds unavailable: Associated Press.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Associated Press.",
       "feed_errors": [
         "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
