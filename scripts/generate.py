@@ -25,6 +25,7 @@ TITLES = {
 # Publisher pages are used only to discover publisher-advertised RSS/Atom links.
 PUBLISHERS = {
     'bbc.co.uk': ('BBC News', 'https://www.bbc.co.uk/news/world', 'https://feeds.bbci.co.uk/news/world/rss.xml'),
+    'theguardian.com': ('The Guardian', 'https://www.theguardian.com/world', 'https://www.theguardian.com/world/rss'),
     'bleepingcomputer.com': ('BleepingComputer', 'https://www.bleepingcomputer.com/', 'https://www.bleepingcomputer.com/feed/'),
     'arstechnica.com': ('Ars Technica', 'https://arstechnica.com/', 'https://arstechnica.com/feed/'),
     'simonwillison.net': ('Simon Willison’s Weblog', 'https://simonwillison.net/', 'https://simonwillison.net/atom/everything/'),
@@ -39,7 +40,7 @@ PUBLISHERS = {
 }
 FOCUS = {'space': ('nasa.gov','universetoday.com','space.com','spacenews.com'),
          'technology': ('techcrunch.com','reuters.com','arstechnica.com','servethehome.com'),
-         'ai': ('techcrunch.com','reuters.com','simonwillison.net','arstechnica.com'), 'cybersecurity': ('techcrunch.com','reuters.com','bleepingcomputer.com','arstechnica.com'), 'world': ('apnews.com','bbc.co.uk')}
+         'ai': ('techcrunch.com','reuters.com','simonwillison.net','arstechnica.com'), 'cybersecurity': ('techcrunch.com','reuters.com','bleepingcomputer.com','arstechnica.com'), 'world': ('apnews.com', 'bbc.co.uk', 'theguardian.com')}
 
 HYPE = re.compile(r"\b(you won.t believe|must.read|jaw.dropping|mind.blowing|game.chang(?:er|ing)|ultimate guide|top \d+|what to stream|changes everything|shocking truth)\b", re.I)
 ROUTINE = re.compile(r'\b(photo of the day|image of the day|webinar|call for papers|registration open|watch live|weekly roundup|meet the team|podcast)\b', re.I)
