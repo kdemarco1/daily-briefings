@@ -1,0 +1,12 @@
+/* SIGNAL: spacious cards, loaded after responsive and Midnight Slate CSS */
+:root { --signal-card:#192233; --signal-border:#34435b; }
+#articles { gap: 2rem; }
+#articles > section { padding: clamp(1rem,2vw,1.75rem); border:1px solid var(--signal-border); border-radius:18px; background:rgba(25,34,51,.62); margin-block:1.4rem; min-width:0; }
+#articles > section > h2 { margin:0 0 1.25rem; padding-bottom:.75rem; border-bottom:1px solid var(--signal-border); }
+#articles > section > article { box-sizing:border-box; min-width:0; padding:1.1rem 1.2rem; border:1px solid var(--signal-border); border-radius:13px; background:var(--signal-card); margin:0; overflow-wrap:anywhere; }
+#articles > section > article + article { margin-top:0; }
+#articles > section > article a { line-height:1.45; }
+#articles > section > article p { line-height:1.55; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+#articles > section > article img { max-width:100%; height:auto; border-radius:9px; object-fit:cover; }
+nav button, #articles button { min-height:44px; }
+@media(max-width:639px) { #articles > section { padding:.85rem; margin-block:1rem; border-radius:13px; } #articles > section > article { padding:1rem; } }
