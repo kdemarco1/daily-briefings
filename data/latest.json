@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T21:03:27.059405+00:00",
-  "window_start": "2026-12-17T21:03:27.059405+00:00",
-  "window_end": "2026-12-18T21:03:27.059405+00:00",
+  "generated_at": "2026-12-18T21:08:49.650563+00:00",
+  "window_start": "2026-12-17T21:08:49.650563+00:00",
+  "window_end": "2026-12-18T21:08:49.650563+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -325,13 +325,30 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
         "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
         "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
         "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
-        "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan",
         "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)"
       ],
       "developments": [
+        {
+          "headline": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
+          "what_happened": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Hanneke Weitering (2026-12-18). On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T21:02:34+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
           "what_happened": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
@@ -385,23 +402,6 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-18T19:00:00+00:00",
           "coverage": "saved"
-        },
-        {
-          "headline": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan",
-          "what_happened": "Saturn's largest moon Titan is the only moon in the solar system known to have an atmosphere, and ALMA has found some chemistry essential to life going on there.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Keith Cooper (2026-12-18). A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T18:00:00+00:00",
-          "coverage": "fresh"
         },
         {
           "headline": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
