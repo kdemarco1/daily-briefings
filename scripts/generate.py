@@ -1,65 +1,530 @@
-"""One-time local SIGNAL installer. Do not upload as scripts/generate.py."""
+#!/usr/bin/env python3
+"""SIGNAL: keyless source-feed selection for the existing GitHub Pages dashboard."""
+import concurrent.futures as futures
+import datetime as dt
+from email.utils import parsedate_to_datetime
+import html
+from html.parser import HTMLParser
+import json
+from pathlib import Path
 import re
 import sys
-from pathlib import Path
+from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qsl, urlencode, quote, unquote
+from urllib.request import Request, urlopen
+import xml.etree.ElementTree as ET
 
-MARK = '/* SIGNAL all-view preview */'
-ANCHOR = 'const rows = list(briefing?.developments).map(makeArticle).filter(Boolean);'
-PATCH = """const allPreview = selected === 'all';
-      const rows = list(briefing?.developments).map(makeArticle).filter(Boolean);
-      if (allPreview) {
-        /* SIGNAL all-view preview */
-        rows.splice(2);
-        for (const row of rows) {
-          row.querySelector('p')?.remove();
-          row.querySelector('details')?.remove();
-        }
-        const tab = buttons.find(button => button.dataset.category === key);
-        if (tab) {
-          const more = node('button', 'See all');
-          more.type = 'button';
-          more.style.marginInlineStart = '0.6em';
-          more.setAttribute('aria-label', `See all ${label} stories`);
-          more.addEventListener('click', () => {
-            tab.click();
-            tab.focus();
-            tab.scrollIntoView({ block: 'nearest' });
-          });
-          section.querySelector('h2')?.append(more);
-        }
-        if (!rows.length) {
-          const unavailable = briefing?.status === 'unavailable';
-          if (unavailable) missing = true;
-          section.append(node('p', unavailable ? 'Source feeds unavailable.' : 'No articles selected.', 'empty'));
-          root.append(section);
-          continue;
-        }
-      }"""
+ROOT = Path(__file__).resolve().parents[1]
+UTC = dt.timezone.utc
+TITLES = {
+    'space': 'SPACE | Daily Scientific Intelligence Briefing',
+    'technology': 'TECHNOLOGY | Daily Technology & Cybersecurity Briefing',
+    'ai': 'AI | News',
+    'cybersecurity': 'CYBERSECURITY | News and Advisories',
+    'world': 'WORLD EVENTS | Daily Geopolitical & Economic Briefing',
+}
+# Publisher pages are used only to discover publisher-advertised RSS/Atom links.
+PUBLISHERS = {
+    'bbc.co.uk': ('BBC News', 'https://www.bbc.co.uk/news/world', 'https://feeds.bbci.co.uk/news/world/rss.xml'),
+    'theguardian.com': ('The Guardian', 'https://www.theguardian.com/world', 'https://www.theguardian.com/world/rss'),
+    'bleepingcomputer.com': ('BleepingComputer', 'https://www.bleepingcomputer.com/', 'https://www.bleepingcomputer.com/feed/'),
+    'arstechnica.com': ('Ars Technica', 'https://arstechnica.com/', 'https://arstechnica.com/feed/'),
+    'simonwillison.net': ('Simon Willison’s Weblog', 'https://simonwillison.net/', 'https://simonwillison.net/atom/everything/'),
+    'servethehome.com': ('ServeTheHome', 'https://www.servethehome.com/', 'https://www.servethehome.com/feed/'),
+    'techcrunch.com': ('TechCrunch', 'https://techcrunch.com/', 'https://techcrunch.com/feed/'),
+    'nasa.gov': ('NASA', 'https://www.nasa.gov/', 'https://www.nasa.gov/feed/'),
+    'universetoday.com': ('Universe Today', 'https://www.universetoday.com/', 'https://www.universetoday.com/feed/'),
+    'space.com': ('Space.com', 'https://www.space.com/', 'https://www.space.com/feeds/all'),
+    'spacenews.com': ('SpaceNews', 'https://spacenews.com/', 'https://spacenews.com/feed/'),
+    'reuters.com': ('Reuters', 'https://www.reuters.com/technology/', None),
+    'apnews.com': ('Associated Press', 'https://apnews.com/', None),
+}
+FOCUS = {'space': ('nasa.gov','universetoday.com','space.com','spacenews.com'),
+         'technology': ('techcrunch.com','reuters.com','arstechnica.com','servethehome.com'),
+         'ai': ('techcrunch.com','reuters.com','simonwillison.net','arstechnica.com'), 'cybersecurity': ('techcrunch.com','reuters.com','bleepingcomputer.com','arstechnica.com'), 'world': ('apnews.com', 'bbc.co.uk', 'theguardian.com')}
+
+HYPE = re.compile(r"\b(you won.t believe|must.read|jaw.dropping|mind.blowing|game.chang(?:er|ing)|ultimate guide|top \d+|what to stream|changes everything|shocking truth)\b", re.I)
+ROUTINE = re.compile(r'\b(photo of the day|image of the day|webinar|call for papers|registration open|watch live|weekly roundup|meet the team|podcast)\b', re.I)
+PROMO = re.compile(r'\b(sponsored|advertorial|affiliate links?|press kit|limited.time offer)\b', re.I)
+RESEARCH = r'\b(first detection|direct detection|detect\w*|measur\w*|constraint\w*|characteriz\w*|observed|spectroscop\w*|observational evidence)\b'
+ASTRO = r'\b(exoplanet\w*|black holes?|neutron stars?|gravitational waves?|galax\w*|asteroid\w*|dark matter|dark energy|supernova\w*|cosmolog\w*|planetary atmosphere\w*|protoplanetary di(?:sk|sc)s?)\b'
+METHOD = r'\b(spectra|spectroscopy|photometr\w*|telescope\w*|observatory|dataset\w*|experiment\w*|simulation\w*|survey data)\b'
+MILESTONE = r'\b(successfully launched|launched into orbit|landed|docked|orbit insertion|first light|returned samples|completed (?:its |the )?flyby|spacecraft launch(?:es|ed)?|entered orbit)\b'
+CVE = r'\bCVE-\d{4}-\d{4,}\b'
+EXPLOIT = r'\b(actively exploited|active exploitation|known exploited|exploitation in the wild|exploited in the wild)\b'
+NEGATIVE = r'\b(no (?:known |observed |confirmed |evidence of )?exploitation|no evidence (?:of|that)|not (?:known to be |being )?exploited|not confirmed|not been (?:observed|confirmed|exploited)|no active exploitation)\b'
+DEFENSE = r'\b(patch\w*|fixed|workaround\w*|mitigation\w*)\b'
+SEC_IMPACT = r'\b(remote code execution|privilege escalation|authentication bypass|critical vulnerability|arbitrary code execution)\b'
+RESEARCH_TECH = r'\b(benchmark\w*|evaluation dataset|ablation|replicat\w*|technical report|research paper|open weights|model weights)\b'
+ACTION = r'\b(adopt\w*|issu\w*|publish\w*|impos\w*|approv\w*|enact\w*|block\w*|uphold\w*|upheld|overturn\w*|suspend\w*|lift\w*|sign\w*|implement\w*|enters? into force|takes? effect|releases?|released)\b'
+REG = r'\b(final rule|court ruling|court order|export controls?|antitrust|data protection|ai regulation|binding regulation)\b'
+ECON = r'\b(interest rates?|policy rates?|inflation|consumer price index|gdp|gross domestic product|monetary policy decision)\b'
+ECON_MOVE = r'\b(rose|fell|unchanged|held|holds|cut\w*|rais\w*|revis\w*|recorded|increas\w*|decreas\w*|basis points?|percentage points?)\b|\d+(?:\.\d+)?\s*%'
+WORLD = r'\b(sanctions?|tariffs?|trade restrictions?|treaty|trade agreement|emergency financing)\b'
+CONFLICT = r'\b(ceasefires?|air\s?strikes?|casualt\w*|territorial (?:gains?|control)|battlefield|death toll|military operations?|troop movements?)\b'
+COMMENTARY = r'\b(opinion|editorial|explainer|what to know|everything you need to know|week in review|live blog)\b'
 
 
-def update(app, page):
-    if MARK not in app:
-        if app.count(ANCHOR) != 1 or "const buttons =" not in app or "section.append(node('h2', label));" not in app:
-            raise ValueError('This app.js does not match the compact SIGNAL reader. No files changed.')
-        app = app.replace(ANCHOR, PATCH, 1)
-    page, n = re.subn(r'''(<script\b[^>]*\bsrc\s*=\s*["'])app\.js(?:\?[^"']*)?(["'])''', r'\g<1>app.js?v=allview1\2', page, flags=re.I)
-    if n != 1:
-        raise ValueError('Could not identify exactly one app.js script tag. No files changed.')
-    return app, page
+def has(pattern, value):
+    return bool(re.search(pattern, value, re.I))
+
+
+def clean(text):
+    return ' '.join(re.sub(r'<[^>]+>', ' ', html.unescape(text or '')).split())
+
+
+def lname(tag):
+    return tag.rsplit('}', 1)[-1]
+
+
+def text(el, *names):
+    for name in names:
+        for child in el:
+            if lname(child.tag) == name:
+                value = clean(' '.join(child.itertext()))
+                if value:
+                    return value
+    return ''
+
+
+def timestamp(value):
+    for parse in (lambda s: dt.datetime.fromisoformat(s.replace('Z', '+00:00')), parsedate_to_datetime):
+        try:
+            d = parse(value)
+            return (d if d.tzinfo else d.replace(tzinfo=UTC)).astimezone(UTC)
+        except (TypeError, ValueError, OverflowError, AttributeError):
+            pass
+    return None
+
+
+def canonical(url):
+    try:
+        p = urlsplit(url)
+        hostname = p.hostname
+    except ValueError:
+        return ''
+    if p.scheme not in ('https', 'http') or not hostname or p.username or p.password:
+        return ''
+    query = [(k,v) for k,v in parse_qsl(p.query, keep_blank_values=True)
+             if not k.lower().startswith('utm_') and k.lower() not in ('fbclid','gclid')]
+    return urlunsplit((p.scheme.lower(),p.netloc.lower(),p.path.rstrip('/'),urlencode(query),''))
+
+
+def publisher_domain(url):
+    host=(urlsplit(url).hostname or '').lower()
+    if host=='bbc.com' or host.endswith('.bbc.com'): return 'bbc.co.uk'
+    return next((domain for domain in PUBLISHERS if host==domain or host.endswith('.'+domain)), '')
+
+
+class FeedLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.urls=[]
+
+    def handle_starttag(self, tag, attrs):
+        fields=dict(attrs)
+        if (tag=='link' and 'alternate' in (fields.get('rel') or '').lower().split()
+                and (fields.get('type') or '').lower().split(';')[0].strip() in ('application/rss+xml','application/atom+xml')
+                and fields.get('href')):
+            self.urls.append(fields['href'])
+
+
+def publisher_items(domain, start, end, configured):
+    name, page, candidate=PUBLISHERS[domain]
+    trials=list(dict.fromkeys([*configured,*([candidate] if candidate else [])]))
+    failures=[]
+    def attempt(urls):
+        for url in urls:
+            try:
+                rows=collect(url,start,end)
+                return [i for i in rows if publisher_domain(i['url'])==domain]
+            except Exception as exc:
+                failures.append(f'{type(exc).__name__}: {exc}')
+        return None
+    rows=attempt(trials)
+    if rows is not None: return rows
+    req=Request(page,headers={'User-Agent':'SIGNAL-RSS/3.0','Accept':'text/html'})
+    try:
+        with urlopen(req,timeout=12) as response:
+            base=response.geturl()
+            raw=response.read(800_000).decode('utf-8',errors='replace')
+        parser=FeedLinks(); parser.feed(raw)
+        advertised=list(dict.fromkeys(urljoin(base,url) for url in parser.urls))
+        valid=[u for u in advertised if u not in trials and canonical(u) and publisher_domain(u)==domain]
+        rows=attempt(valid[:3])
+        if rows is not None: return rows
+    except Exception as exc:
+        failures.append(f'{type(exc).__name__}: {exc}')
+    explanation=failures[-1] if failures else 'No publisher-hosted RSS or Atom feed advertised on the supplied page'
+    raise ValueError(f'{name}: {explanation}')
+
+
+def classify(feed):
+    host = (urlsplit(feed).hostname or '').removeprefix('www.')
+    path = urlsplit(feed).path.lower()
+    domain = 'bbc.co.uk' if host == 'feeds.bbci.co.uk' else publisher_domain(feed)
+    if domain=='simonwillison.net':
+        return PUBLISHERS[domain][0], 'Practitioner blog', 1
+    if domain and domain!='nasa.gov':
+        return PUBLISHERS[domain][0], 'Publisher reporting', 2
+    if host == 'nature.com':
+        if 'natastron' in path: return 'Nature Astronomy', 'Journal feed', 4
+        if 'natmachintell' in path: return 'Nature Machine Intelligence', 'Journal feed', 4
+    hosts = {'aanda.org': ('Astronomy & Astrophysics','Journal feed',4),
+             'arxiv.org': ('arXiv','Preprint repository',1),
+             'nasa.gov': ('NASA','Agency publication',3),
+             'esa.int': ('ESA','Agency publication',3),
+             'cisa.gov': ('CISA','Official security source',4),
+             'nist.gov': ('NIST','Agency publication',3),
+             'microsoft.com': ('Microsoft','Vendor publication',2),
+             'federalreserve.gov': ('Federal Reserve','Central bank publication',4),
+             'ecb.europa.eu': ('European Central Bank','Central bank publication',4),
+             'imf.org': ('International Monetary Fund','Institutional publication',3),
+             'worldbank.org': ('World Bank','Institutional publication',3),
+             'un.org': ('United Nations','Institutional publication',3)}
+    for domain, meta in hosts.items():
+        if host == domain or host.endswith('.'+domain): return meta
+    return host, 'Source publication', 0
+
+
+def doi_for(entry, url):
+    candidates = [text(entry, 'doi'), url if (urlsplit(url).hostname or '').lower() in ('doi.org','dx.doi.org') else '', text(entry, 'identifier','guid','id')]
+    for value in candidates:
+        value = unquote(value.strip())
+        value = re.sub(r'^(?:https?://(?:dx\.)?doi\.org/|doi:\s*)', '', value, flags=re.I)
+        if re.fullmatch(r'10\.\d{4,9}/[^\s<>"?#]+', value, re.I):
+            return value
+    return ''
+
+
+def attribution(entry):
+    names=[]
+    for child in entry:
+        tag=lname(child.tag)
+        if tag not in ('author','creator'): continue
+        name=(text(child,'name') or clean(child.text)) if tag=='author' else clean(' '.join(child.itertext()))
+        if not name: continue
+        # RSS author may be an email with a display name; do not publish private addresses.
+        if '@' in name:
+            match=re.search(r'\(([^()@]+)\)\s*$',name)
+            name=match.group(1).strip() if match else ''
+        if name and name not in names: names.append(name)
+    return names
+
+
+def collect(feed, start, end):
+    req = Request(feed, headers={'User-Agent':'SIGNAL-RSS/2.0','Accept':'application/rss+xml, application/atom+xml, application/xml, text/xml, */*'})
+    limit=16_000_000 if (urlsplit(feed).hostname or '') in ('cisa.gov','www.cisa.gov') else 2_000_000
+    with urlopen(req, timeout=15) as response:
+        body = response.read(limit+1)
+    if len(body)>limit: raise ValueError(f'Feed exceeds {limit:,}-byte size limit')
+    root = ET.fromstring(body)
+    if lname(root.tag).lower() not in ('rss','feed','rdf'): raise ValueError('Not an RSS/Atom feed')
+    org, kind, weight = classify(feed)
+    out = []
+    for el in root.iter():
+        if lname(el.tag) not in ('item','entry'): continue
+        published = timestamp(text(el,'pubDate','published','date'))
+        # An update timestamp is not evidence of a material new development.
+        if not published or published > end or (start is not None and published < start): continue
+        title = text(el,'title')
+        url = text(el,'link')
+        if not url:
+            url = next((ch.get('href','') for ch in el if lname(ch.tag)=='link' and ch.get('rel','alternate')=='alternate' and ch.get('href')), '')
+        if not url or not title: continue
+        url = urljoin(feed,url)
+        if not canonical(url) or not urlsplit(url).path.strip('/'): continue
+        out.append(dict(title=title, url=url, published=published,
+                        excerpt=text(el,'description','summary','encoded','content')[:1400],
+                        org=org, kind=kind, weight=weight, authors=attribution(el), doi=doi_for(el,url),
+                        venue=text(el,'publicationName','journalTitle') or org))
+    return out
+
+
+# News readers need reported outcomes, not academic wording or promotional claims.
+TECH_AI = r'\b(ai|artificial intelligence|language models?|openai|anthropic|chatgpt|gemini|claude|llms?|copilot)\b'
+TECH_RELEASE = r'\b(launch(?:es|ed)?|releas(?:e|es|ed)|rolls? out|rolled out|open.sourc(?:es|ed)|now available|ships?)\b'
+TECH_RELEASE_SUBJECT = r'\b(models?|weights|agents?|apis?|tools?|platforms?|chips?|assistants?|features?)\b'
+TECH_SECURITY = r'\b(data breach|cyberattack|ransomware|stolen data|data leak|security breach|hack(?:ed|ing)?|unauthorized access|customer data)\b'
+TECH_SECURITY_ACTION = r'\b(confirm(?:s|ed)?|disclos(?:es|ed)|report(?:s|ed)?|expos(?:es|ed)|stole|stolen|disrupt(?:s|ed)|notifi(?:es|ed)|investigat(?:es|ed|ing)|affected|hack(?:ed)|breached)\b'
+TECH_POLICY = r'\b(antitrust|export (?:controls?|restrictions?)|privacy|data protection|ai (?:law|regulation)|court|lawsuit|regulator\w*|competition (?:watchdog|authority))\b'
+TECH_POLICY_ACTION = r'\b(fines?|fined|sues?|sued|files?|filed|blocks?|blocked|adopts?|adopted|bans?|banned|approves?|approved|opens? (?:an? )?(?:formal )?(?:investigation|probe)|orders?|ordered|rules?|ruled|settles?|settled)\b'
+TECH_INFRA = r'\b(data cent(?:er|re)s?|semiconductor\w*|ai chips?|gpu\w*|chip factories|cloud infrastructure|fabrication plant)\b'
+TECH_INFRA_ACTION = r'\b(invest(?:s|ed)?|build(?:s|ing)?|opens?|opened|halts?|halted|expands?|expanded|acquires?|acquired|signs?|signed|award(?:s|ed)?)\b'
+TECH_CONCRETE = r'\b(gpu\w*|megawatts?|gigawatts?|chips?|capacity|construction|contract|production|investment|availability|api|open weights|released|launch(?:es|ed)?|rollout)\b|[$€£]\s*\d'
+TECH_SPECULATION = r'\b(rumou?rs?|reportedly (?:plans?|could|may|mulls?)|could launch|may launch|in talks|teases?|previews?|expected to (?:launch|release)|is planning to)\b'
+TECH_LOW_VALUE = r'\b(deals? of the day|discounts?|best (?:laptops|phones|gadgets|apps)|buying guide|hands.on review|coupon\w*|gift guide|giveaway\w*|funding roundup)\b'
+
+
+def tech_news_priority(title, excerpt):
+    lead=title+' '+excerpt[:800]
+    if has(TECH_LOW_VALUE,title) or has(TECH_SPECULATION,title): return 0,''
+    # Headline signals avoid promoting unrelated CVEs and keywords in article boilerplate.
+    if has(TECH_SECURITY,title) and has(TECH_SECURITY_ACTION,lead):
+        return 11,'Reported cyber incident, disclosure, or response'
+    if has(TECH_POLICY,title) and has(TECH_POLICY_ACTION,title):
+        return 10,'Reported court, regulatory, or enforcement action'
+    if has(TECH_AI,lead) and has(TECH_RELEASE_SUBJECT,title) and has(TECH_RELEASE,title) and not has(TECH_SPECULATION,lead):
+        return 9,'Reported AI model, product, or developer-tool release'
+    if has(TECH_INFRA,title) and has(TECH_INFRA_ACTION,title) and has(TECH_CONCRETE,lead):
+        return 8,'Reported chip, data center, or cloud infrastructure development'
+    return 0,''
+
+
+TECH_FAMILY = ('technology', 'ai', 'cybersecurity')
+
+
+def tech_section(i):
+    title, excerpt = i['title'], i['excerpt']
+    lead = title+' '+excerpt[:800]
+    if (has(TECH_SECURITY,title) and has(TECH_SECURITY_ACTION,lead)) or (
+        has(CVE,lead) and has(r'\b(CVE|vulnerabilit\w*|security advisory|security update|patch\w*)\b',title)
+    ):
+        return 'cybersecurity'
+    if publisher_domain(i['url'])=='simonwillison.net': return 'ai'
+    if (has(TECH_AI,title) and not has(TECH_INFRA,title)) or (
+        has(TECH_AI,excerpt) and has(TECH_RELEASE_SUBJECT,title) and has(TECH_RELEASE,title) and not has(TECH_INFRA,title)
+    ):
+        return 'ai'
+    return 'technology'
+
+
+def priority(category,i):
+    title, excerpt = i['title'], i['excerpt']
+    lead=title+' '+excerpt[:800]
+    journal=i['kind']=='Journal feed'
+    authoritative=i['weight']>=3
+    domain=publisher_domain(i['url'])
+    specialist=domain in FOCUS['space']
+    reporting=i['kind']=='Publisher reporting' and bool(domain)
+    if PROMO.search(title) or ROUTINE.search(title) or has(COMMENTARY,title): return 0,''
+    score=0
+    reason=''
+    if category=='space':
+        research_signal=has(RESEARCH,title) or (has(ASTRO,title) and has(RESEARCH,excerpt) and has(METHOD,excerpt))
+        if has(ASTRO,lead) and research_signal and (journal or authoritative or specialist or i['kind']=='Preprint repository'):
+            score=10 if journal else 8 if authoritative else 6
+            if has(r'\b(first detection|direct detection|first measurement)\b',title): score+=2
+            reason='Astronomy finding or measurement'
+        elif (authoritative or specialist) and has(MILESTONE,title): score,reason=10,'Reported mission milestone'
+        elif domain=='spacenews.com' and has(r'\b(contract award\w*|launch contract|launch license|spectrum allocation|satellite procurement)\b',lead) and has(ACTION,lead): score,reason=8,'Reported space industry or regulatory action'
+    elif category in TECH_FAMILY:
+        if tech_section(i)!=category: return 0,''
+        if i['kind'] in ('Journal feed','Preprint repository'):
+            return 0,''
+        if reporting:
+            score,reason=tech_news_priority(title,excerpt)
+            if has(TECH_LOW_VALUE,title) or has(TECH_SPECULATION,title): return 0,''
+        if not score and domain=='simonwillison.net' and category=='ai' and i['kind']=='Practitioner blog':
+            if (has(r'\b(local inference|locally|open.weight|open models?|quantiz\w*|gguf|llama\.cpp|ollama|vram|mlx)\b',lead)
+                and has(r'\b(model\w*|inference|benchmark\w*|llm\w*|weights|tokens?|vram)\b',lead)
+                and has(r'\b(releases?|released|tests?|tested|benchmarks?|measured|results?|tokens/sec|runs? on)\b',lead)
+                and not has(TECH_SPECULATION,title) and not has(TECH_LOW_VALUE,title)):
+                score,reason=8,'Practitioner coverage of a local or open-model development'
+        if not score and category=='technology' and domain=='servethehome.com':
+            if (has(r'\b(mini.?pcs?|workstation\w*|nas|servers?|storage|ssd\w*|networking|switch\w*|ethernet)\b',title)
+                and has(r'\b(review|test\w*|benchmark\w*|measur\w*)\b',lead)
+                and has(r'\b(throughput|idle power|power consumption|watts?|temperature\w*|latency|[0-9.]+\s*(gbps|gbe|mb/s|gb/s))\b',lead)
+                and not has(TECH_LOW_VALUE,title) and not has(TECH_SPECULATION,title)):
+                score,reason=8,'Hands-on hardware coverage with performance or power details'
+        if not score and category=='technology' and domain=='arstechnica.com':
+            if (has(r'\b(windows|linux|macos|operating system\w*|networking|enterprise software|filesystems?)\b',title)
+                and has(r'\b(releases?|released|ships?|rolls? out|gains?|drops? support|ends? support|removes?|deprecates?)\b',title)
+                and not has(TECH_LOW_VALUE,title) and not has(TECH_SPECULATION,title)):
+                score,reason=8,'Reported operating-system or infrastructure change'
+        advisory=i['kind'] in ('Vendor publication','Official security source','Agency publication') or reporting
+        if advisory and has(CVE,lead) and (has(CVE,title) or has(r'\b(vulnerabilit\w*|security advisory|security update|patch\w*)\b',title)):
+            if has(EXPLOIT,lead) and not has(NEGATIVE,lead): score,reason=13,'CVE with reported active exploitation'
+            elif has(SEC_IMPACT,lead) and has(DEFENSE,lead) and score<10: score,reason=10,'CVE with stated impact and remediation'
+        if not score and category=='ai' and reporting and has(TECH_AI,title) and has(r'\b(open weights|model weights|benchmark|evaluation|dataset)\b',lead) and has(r'\b(publishes|published|releases|released|finds|found|evaluates)\b',title):
+            score,reason=8,'Reported AI evaluation or release of research materials'
+        if not score and (authoritative or reporting) and has(REG,title) and has(ACTION,title):
+            score,reason=10,'Reported regulatory or court action'
+    else:
+        if has(CONFLICT,lead): return 0,''  # No independent corroboration in this digest.
+        if (authoritative or reporting) and has(ECON,title) and has(ECON_MOVE,lead) and not has(r'\b(forecasts?|projections?|preview|speeches?|remarks|minutes)\b',title):
+            score,reason=10,'Reported economic release or rate decision'
+        elif (authoritative or reporting) and has(WORLD,title) and has(ACTION,lead): score,reason=10,'Reported official trade or policy action'
+    if not score: return 0,''
+    # Style is a penalty, not evidence that the reporting is false.
+    score-=4 if HYPE.search(title) else 0
+    if has(r'\b(curiosity blog|mission diary|weekly mission update)\b',title): score-=4
+    if score<6: return 0,''
+    return score,reason
+
+
+def browse_priority(category, item):
+    """Limited secondary rule: recognizable topic plus a usable source excerpt."""
+    title, excerpt = item['title'], item['excerpt']
+    domain = publisher_domain(item['url'])
+    if domain not in FOCUS[category] or len(excerpt.strip()) < 45:
+        return 0,''
+    if item['kind'] not in ('Publisher reporting','Practitioner blog','Agency publication'):
+        return 0,''
+    if any(rx.search(title) for rx in (HYPE, PROMO, ROUTINE)) or has(COMMENTARY,title) or has(TECH_LOW_VALUE,title) or has(TECH_SPECULATION,title):
+        return 0,''
+    lead=title+' '+excerpt[:800]
+    if category in TECH_FAMILY and tech_section(item)!=category:
+        return 0,''
+    if category=='space' and has(r'\b(spacecraft|mission|satellites?|moon|mars|telescope\w*|asteroid\w*|comet\w*|astronom\w*|planet\w*|rockets?|orbit\w*|galax\w*)\b',title):
+        return 5,'Additional space reporting'
+    if category=='ai' and has(TECH_AI,lead) and has(r'\b(models?|agents?|inference|benchmark\w*|weights|tools?|training|deployment|regulation)\b',lead):
+        return 5,'Additional AI reporting'
+    if category=='technology' and has(r'\b(software|hardware|cloud|network\w*|storage|chips?|linux|windows|macos|browsers?|platforms?|smartphones?|startups?|data cent(?:er|re)s?|operating systems?)\b',lead):
+        return 5,'Additional technology reporting'
+    if category=='world' and not has(CONFLICT,lead) and has(r'\b(economic|trade|diplomac\w*|sanction\w*|treat\w*|government\w*|inflation|energy|elections?|international|humanitarian)\b',lead):
+        return 5,'Additional world reporting'
+    return 0,''
+
+
+def select(category,items,excluded=None,ranker=priority):
+    def order(pair):
+        (score,_),item=pair
+        domain=publisher_domain(item['url'])
+        news_first=category in TECH_FAMILY and domain in FOCUS[category] and item['kind']=='Publisher reporting'
+        return (news_first,score+(2 if score and domain in FOCUS[category] else 0),item['weight'],item['published'])
+    ranked=sorted(((ranker(category,i),i) for i in items),key=order,reverse=True)
+    seen_urls,seen_titles,seen_dois,counts,selected = set(),set(),set(),{},[]
+    for (score,reason),i in ranked:
+        key=canonical(i['url']); title=re.sub(r'\W+',' ',i['title'].casefold()).strip()
+        doi=i.get('doi','').casefold()
+        if excluded and (key in excluded[0] or title in excluded[1] or (doi and doi in excluded[2])): continue
+        if not score or not key or key in seen_urls or title in seen_titles or (doi and doi in seen_dois) or counts.get(i['org'],0)>=3: continue
+        seen_urls.add(key); seen_titles.add(title)
+        if doi: seen_dois.add(doi)
+        counts[i['org']]=counts.get(i['org'],0)+1
+        selected.append(dict(i,selection_reason=reason))
+        if len(selected)==7: break
+    return selected
+
+
+def development(i):
+    author=', '.join(i.get('authors',[])[:8])
+    if len(i.get('authors',[]))>8: author+=' et al.'
+    venue=i.get('venue') or i['org']; date=i['published'].date().isoformat()
+    citation=f"{author or i['org']} ({date}). {i['title'].rstrip('.')}."
+    if author or venue!=i['org']: citation+=f' {venue}.'
+    links=[i['url']]; doi=i.get('doi','')
+    if doi:
+        resolver='https://doi.org/'+quote(doi,safe='/()[]:;._-+')
+        citation+=f' DOI: {doi}.'
+        if (urlsplit(i['url']).hostname or '').lower() not in ('doi.org','dx.doi.org'):
+            links.append(resolver)
+        else:
+            links=[resolver]
+    note=('Preprint: the feed does not establish peer review.' if i['kind']=='Preprint repository'
+          else 'Source-feed metadata only; no independent verification or significance assessment.')
+    excerpt=i['excerpt']
+    if len(excerpt)>520: excerpt=excerpt[:517].rsplit(' ',1)[0]+'...'
+    return {'headline':i['title'], 'what_happened':excerpt or 'The feed supplied a headline only. Open the source for details.',
+            'why_it_matters':note, 'key_details':['Citation: '+citation,'Date basis: feed publication date (UTC).',
+            'Source type: '+i['kind'],'Selected for: '+i['selection_reason']],
+            'sources':links, 'confidence':'Preliminary'}
 
 
 def main():
-    paths = [Path('app.js'), Path('index.html')]
+    now=dt.datetime.now(UTC); start=now-dt.timedelta(hours=24)
+    dest=ROOT/'data'/'latest.json'
     try:
-        previous = [path.read_text(encoding='utf-8-sig') for path in paths]
-        changed = update(*previous)
-        for path, old, new in zip(paths, previous, changed):
-            if old != new:
-                path.write_text(new, encoding='utf-8')
-        print('Ready. Commit app.js and index.html only.')
-    except (OSError, ValueError) as error:
-        sys.exit(str(error))
+        prior=json.loads(dest.read_text(encoding='utf-8'))
+        prior=prior.get('briefings',{}) if isinstance(prior,dict) else {}
+        if not isinstance(prior,dict): prior={}
+    except (OSError, ValueError):
+        prior={}
+    used=(set(),set(),set())
+    def remember(url,title,doi=''):
+        used[0].add(canonical(url))
+        used[1].add(re.sub(r'\W+',' ',title.casefold()).strip())
+        if doi: used[2].add(doi.casefold())
+    def carry_forward(category, count):
+        tab=prior.get(category,{})
+        if not isinstance(tab,dict): return []
+        rows=tab.get('developments',[])
+        if not isinstance(rows,list): return []
+        kept=[]
+        for old in rows:
+            if len(kept)>=count: break
+            if not isinstance(old,dict): continue
+            title=old.get('headline'); urls=old.get('sources'); keys=old.get('key_details',[])
+            if not isinstance(title,str) or not isinstance(urls,list) or not urls or not isinstance(urls[0],str): continue
+            key=canonical(urls[0]); title_key=re.sub(r'\W+',' ',title.casefold()).strip()
+            keys=[x for x in keys if isinstance(x,str)] if isinstance(keys,list) else []
+            dois=[unquote(urlsplit(u).path.lstrip('/')).casefold() for u in urls if isinstance(u,str) and canonical(u) and (urlsplit(u).hostname or '') in ('doi.org','dx.doi.org')]
+            if not key or key in used[0] or title_key in used[1] or any(d in used[2] for d in dois): continue
+            if PROMO.search(title) or ROUTINE.search(title) or has(COMMENTARY,title) or (category in TECH_FAMILY and (has(TECH_LOW_VALUE,title) or has(TECH_SPECULATION,title) or any(x in ('Source type: Journal feed','Source type: Preprint repository') for x in keys))): continue
+            remember(urls[0],title)
+            used[2].update(dois)
+            kept.append(dict(old,key_details=list(dict.fromkeys(keys+['Earlier coverage: saved from an earlier update.'])),coverage='saved'))
+        return kept
+    feeds=json.loads((ROOT/'feeds.json').read_text(encoding='utf-8'))
+    results={}; errors={}
+    paused={
+        'https://www.esa.int/rssfeed/Our_Activities/Space_Exploration',
+        'https://export.arxiv.org/rss/astro-ph',
+        'https://www.imf.org/en/News/RSS',
+        'https://www.worldbank.org/en/news/all?format=rss',
+    }
+    def supports(c):
+        sources=list(feeds.get(c,[]))
+        if c in ('ai','cybersecurity'):
+            sources+=feeds.get('technology',[])
+        return [u for u in dict.fromkeys(sources) if u not in paused and not publisher_domain(u)
+                and (c not in TECH_FAMILY or classify(u)[1] not in ('Journal feed','Preprint repository'))]
+    urls={u for c in TITLES for u in supports(c)}
+    overrides={d:[u for c in TITLES for u in feeds.get(c,[]) if publisher_domain(u)==d] for d in PUBLISHERS}
+    with futures.ThreadPoolExecutor(max_workers=8) as pool:
+        tasks={pool.submit(collect,u,None,now):u for u in urls}
+        tasks.update({pool.submit(publisher_items,d,None,now,overrides[d]):d for d in PUBLISHERS})
+        for f in futures.as_completed(tasks):
+            u=tasks[f]
+            try: results[u]=f.result()
+            except Exception as exc: errors[u]=f'{u}: {type(exc).__name__}: {exc}'
+    output=dict(generated_at=now.isoformat(),window_start=start.isoformat(),window_end=now.isoformat(),briefings={})
+    for c in ('cybersecurity','ai','technology','space','world'):
+        title=TITLES[c]
+        configured=list(dict.fromkeys([*FOCUS[c],*supports(c)]))
+        entries=[i for u in configured for i in results.get(u,[])]
+        fresh=[i for i in entries if start <= i['published'] <= now]
+        selected=select(c,fresh,used)
+        for item in selected: remember(item['url'],item['title'],item.get('doi',''))
+        older=[]
+        if len(selected)<3:
+            candidates=[i for i in entries if i['published'] < start]
+            older=select(c,candidates,used)[:3-len(selected)]
+            for item in older: remember(item['url'],item['title'],item.get('doi',''))
+        developments=[dict(development(i),published_at=i['published'].isoformat(),coverage='fresh') for i in selected]
+        developments += [dict(development(i),published_at=i['published'].isoformat(),coverage='earlier') for i in older]
+        saved=carry_forward(c,max(0,3-len(developments)))
+        developments += saved
+        extra=[]
+        # Only use the broader news rule when this tab would otherwise be empty.
+        if not developments:
+            for pool,label in ((fresh,'fresh'),([x for x in entries if x['published'] < start],'earlier')):
+                for item in select(c,pool,used,ranker=browse_priority)[:3-len(extra)]:
+                    remember(item['url'],item['title'],item.get('doi',''))
+                    extra.append(dict(development(item),published_at=item['published'].isoformat(),coverage=label))
+            developments+=extra
+        status='published' if developments else 'no_new_feed_items' if any(u in results for u in configured) else 'unavailable'
+        note={'published':'Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified.',
+              'no_new_feed_items':'No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened.',
+              'unavailable':'No configured feeds could be read for this category.'}[status]
+        if older or saved or any(x['coverage']=='earlier' for x in extra): note+=' Includes earlier coverage; see original publication dates.'
+        issues=[errors[u] for u in configured if u in errors]
+        missing=[PUBLISHERS[d][0] for d in FOCUS[c] if d in errors]
+        if missing: note+=' Preferred feeds unavailable: '+', '.join(missing)+'.'
+        if any(u in errors for u in configured if u not in FOCUS[c]): note+=' Some supporting feeds did not load.'
+        output['briefings'][c]=dict(title=title,status=status,summary=[i['headline'] for i in developments[:5]],
+            developments=developments,monitoring=[],research=[],editorial_note=note,feed_errors=issues)
+        print(c,status,len(entries),'feed candidates;',len(selected),'priority fresh;',len(older),'earlier;',len(saved),'saved;',len(extra),'additional;',len(issues),'feed errors')
+        for u in configured:
+            if u in results: print('  ',u,':',len(results[u]),'usable dated entries')
+        for issue in issues: print(issue)
+    if not results and not any(v['developments'] for v in output['briefings'].values()):
+        print('No feeds or saved articles available; preserving the existing file.',file=sys.stderr)
+        return 1
+    dest.parent.mkdir(exist_ok=True)
+    tmp=dest.with_suffix('.tmp'); tmp.write_text(json.dumps(output,indent=2,ensure_ascii=False)+'\n',encoding='utf-8'); tmp.replace(dest)
+    return 0
 
 
-if __name__ == '__main__':
-    main()
+if __name__=='__main__':
+    sys.exit(main())
