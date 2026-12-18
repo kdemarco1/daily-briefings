@@ -1,63 +1,208 @@
-"""Local patch for SIGNAL's compact reader and feed-repair generator."""
-BACKEND="def add_reader_status(output, prior_document, feed_rows):\n    old=prior_document.get('briefings',{}) if isinstance(prior_document,dict) else {}\n    if not isinstance(old,dict): old={}\n    history=prior_document.get('seen_article_urls',[]) if isinstance(prior_document,dict) else []\n    if not isinstance(history,list): history=[]\n    baseline=bool(old) or bool(history)\n    def keys(story):\n        links=story.get('sources',[])\n        return [canonical(u) for u in links if isinstance(u,str) and canonical(u)] if isinstance(links,list) else []\n    seen=dict.fromkeys(x for x in history if isinstance(x,str))\n    for tab in old.values():\n        if isinstance(tab,dict):\n            for story in tab.get('developments',[]):\n                if isinstance(story,dict): seen.update(dict.fromkeys(keys(story)))\n    current={}\n    first_new=[]\n    for category, tab in output['briefings'].items():\n        sources=feed_rows[category]\n        selected={k for story in tab['developments'] if story.get('coverage')!='saved' for k in keys(story)[:1]}\n        tab['feed_status']=[dict(name=row['name'],state=row['state'],received=len(row['urls']),\n                                 selected=len(selected & row['urls']),error=row['error']) for row in sources]\n        for story in tab['developments']:\n            ids=keys(story)\n            story['is_new']=bool(baseline and ids and not any(k in seen or k in current for k in ids)\n                                 and story.get('coverage')!='saved')\n            if story['is_new']: first_new.append(story)\n            current.update(dict.fromkeys(ids))\n        tab['developments'].sort(key=lambda x:(x.get('coverage')=='fresh',x['is_new']),reverse=True)\n        tab['summary']=[x['headline'] for x in tab['developments'][:5]]\n    # Keep URL identities, including DOI links, so a returning story is not marked new again.\n    output['seen_article_urls']=list(dict.fromkeys([*seen,*current]))\n    output['last_checked_at']=output['generated_at']\n    old_new=prior_document.get('last_new_story_at') if isinstance(prior_document,dict) else None\n    output['last_new_story_at']=output['generated_at'] if first_new else old_new\n\n\n"
-JS_HELPERS="  const stamp = (label, value) => date(value) ? label + ' ' + date(value) : label + ' —';\n  function feedStatus(root) {\n    const panels = Object.entries(categories).filter(([k]) => selected === 'all' || selected === k);\n    if (!panels.some(([k]) => Array.isArray(data.briefings?.[k]?.feed_status))) return;\n    const details = node('details'); details.append(node('summary', 'Feed status'));\n    for (const [key, label] of panels) {\n      const feeds = list(data.briefings?.[key]?.feed_status);\n      if (!feeds.length) continue;\n      details.append(node('strong', label));\n      const rows = node('ul');\n      for (const feed of feeds) {\n        const desc = feed.state === 'unavailable' ? 'Unavailable' : `${feed.received} usable · ${feed.selected} shown`;\n        const li = node('li', `${feed.name}: ${desc}`);\n        if (feed.error) li.append(node('div', feed.error));\n        rows.append(li);\n      }\n      details.append(rows);\n    }\n    root.append(details);\n  }\n\n"
-JS_ROWS="      const feeds = list(briefing?.feed_status);\n      const failed = feeds.filter(f => f.state === 'unavailable').length;\n      const total = feeds.length;\n      const health = total ? ` · ${total} feed${total === 1 ? '' : 's'} checked${failed ? ` · ${failed} unavailable` : ''}` : '';\n      if (rows.length) {\n        const savedOnly = list(briefing.developments).every(row => row?.coverage === 'saved');\n        if (savedOnly) section.append(node('p', 'Showing saved stories' + health, 'empty'));\n        section.append(...rows); root.append(section); shown += rows.length;\n      } else if (selected !== 'all' || total) {\n        if (briefing?.status === 'unavailable') missing = true;\n        section.append(node('p', (briefing?.status === 'unavailable' ? 'Source feeds unavailable' : 'No matching stories') + health, 'empty'));\n        root.append(section);\n      }"
+"""Run from the SIGNAL repo: py signal-local.py. Python 3.10+, standard library only."""
 import argparse
-import ast
+from datetime import datetime, timezone
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import json
 from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+import threading
+import time
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+
+BUTTON_JS = """
+  const fetchLatest = node('button', 'Fetch latest');
+  fetchLatest.type = 'button';
+  byId('refresh').after(fetchLatest);
+  fetchLatest.addEventListener('click', async () => {
+    if (loading || fetchLatest.disabled) return;
+    fetchLatest.disabled = true;
+    byId('refresh').disabled = true;
+    byId('status').textContent = 'Checking feeds…';
+    try {
+      const res = await fetch('/api/fetch-latest', {
+        method: 'POST', headers: {'X-Signal-Refresh': '1'}, cache: 'no-store'
+      });
+      if (!res.ok) throw new Error('Check failed: ' + res.status);
+      const result = await res.json();
+      data = result.snapshot;
+      error = result.message || '';
+      render();
+    } catch {
+      error = 'Could not reach the local service. Keeping the current articles.';
+      render();
+    } finally {
+      fetchLatest.disabled = false;
+      byId('refresh').disabled = false;
+    }
+  });
+"""
+INSERT_AT = "  byId('refresh').addEventListener('click', load); load();"
 
 
-def replace_once(source, old, new):
-    if source.count(old)!=1: raise ValueError('A required version marker did not match. No files changed.')
-    return source.replace(old,new,1)
+def utc_now():
+    return datetime.now(timezone.utc).isoformat()
 
 
-def update_generator(s):
-    if 'def add_reader_status(' in s: return s
-    s=replace_once(s,'def main():',BACKEND+'def main():')
-    s=replace_once(s,"        prior=prior.get('briefings',{}) if isinstance(prior,dict) else {}", "        prior_document=prior\n        prior=prior.get('briefings',{}) if isinstance(prior,dict) else {}")
-    s=replace_once(s,'    used=(set(),set(),set())','    prior_document=locals().get(\'prior_document\',{})\n    used=(set(),set(),set())')
-    start="    output=dict(generated_at=now.isoformat(),window_start=start.isoformat(),window_end=now.isoformat(),briefings={})"
-    s=replace_once(s,start,start+'\n    feed_rows={}')
-    marker='        entries=[i for u in configured for i in results.get(u,[])]'
-    s=replace_once(s,marker,marker+"\n        feed_rows[c]=[dict(name=PUBLISHERS[u][0] if u in PUBLISHERS else u,\n                           state='unavailable' if u not in results else 'loaded',\n                           urls={canonical(i['url']) for i in results.get(u,[])},\n                           error=errors.get(u,'')[:240]) for u in configured]")
-    marker="    tmp=dest.with_suffix('.tmp')"
-    s=replace_once(s,marker,'    add_reader_status(output,prior_document,feed_rows)\n'+marker)
-    # Publish diagnostics even when the first run has no usable sources.
-    old="    if not results and not any(v['developments'] for v in output['briefings'].values()):\n        print('No feeds or saved articles available; preserving the existing file.',file=sys.stderr)\n        return 1\n"
-    if old in s: s=s.replace(old,'',1)
-    ast.parse(s); return s
+def read_snapshot(path):
+    data=json.loads(path.read_text(encoding='utf-8'))
+    if not isinstance(data,dict) or not isinstance(data.get('briefings'),dict):
+        raise ValueError('Invalid SIGNAL snapshot')
+    return data
 
 
-def update_app(s):
-    if 'function feedStatus(' in s: return s
-    s=replace_once(s,'  function render() {',JS_HELPERS+'  function render() {')
-    a="    byId('updated').textContent = updated ? 'Updated ' + updated : '';"
-    s=replace_once(s,a,"    byId('updated').textContent = updated ? stamp('Last checked', data.last_checked_at || data.generated_at) + (data.last_checked_at ? ' · ' + stamp('Last new story',data.last_new_story_at) : '') : '';")
-    s=replace_once(s,"[host, day,", "[host, day, entry.is_new ? 'New' : '',")
-    a=s.index('      if (rows.length) { section.append(...rows);'); b=s.index('\n    }',a)
-    s=s[:a]+JS_ROWS+s[b:]
-    s=replace_once(s,"    if (selected === 'all' && !shown && !loading && !error) byId('status').textContent = missing ? 'No articles to show. Some feeds were unavailable.' : 'No articles selected.';", "    if (selected === 'all' && !shown && !loading && !error) byId('status').textContent = missing ? 'Some feeds were unavailable.' : '';\n    feedStatus(root);")
-    return s
+def canonical(url):
+    if not isinstance(url,str): return ''
+    try: p=urlsplit(url)
+    except ValueError: return ''
+    if p.scheme not in ('http','https') or not p.hostname or p.username or p.password: return ''
+    query=sorted((k,v) for k,v in parse_qsl(p.query,keep_blank_values=True)
+                 if not k.lower().startswith('utm_') and k.lower() not in ('fbclid','gclid'))
+    host=p.hostname.lower().removeprefix('www.')
+    return urlunsplit(('https',host,p.path.rstrip('/'),urlencode(query),''))
+
+
+def ids(story):
+    links=story.get('sources',[])
+    if not isinstance(links,list): return set()
+    return {key for raw in links if (key:=canonical(raw))}
+
+
+def combine(old, candidate, checked, error=''):
+    previous=old.get('briefings',{})
+    incoming=candidate.get('briefings',{}) if candidate else {}
+    history={key for raw in old.get('seen_article_urls',[]) if (key:=canonical(raw))}
+    for section in previous.values():
+        for article in section.get('developments',[]): history.update(ids(article))
+    seen=set(history)
+    changed=0
+    degraded=False
+    sections={}
+    for key in dict.fromkeys([*previous,*incoming]):
+        before=previous.get(key,{})
+        after=incoming.get(key,{})
+        existing=[dict(x,is_new=False) for x in before.get('developments',[])]
+        new=[]
+        # Keep all currently visible stories if any feed serving this tab failed.
+        partial=bool(after.get('feed_errors') or after.get('status')=='unavailable')
+        degraded |= partial
+        room=5
+        for story in after.get('developments',[]):
+            keys=ids(story)
+            if len(new)>=room: break
+            if not keys or keys & seen or story.get('coverage')=='saved': continue
+            seen.update(keys)
+            new.append(dict(story,is_new=True))
+        changed+=len(new)
+        articles=new+existing
+        if new: articles=articles[:25 if partial else 5]
+        tab={**before,**after,'developments':articles}
+        if articles: tab['status']='published'
+        sections[key]=tab
+    data={**old,'briefings':sections,'generated_at':old.get('generated_at') or checked,'last_checked_at':checked,
+          'last_new_story_at':checked if changed else old.get('last_new_story_at'),
+          'seen_article_urls':sorted(seen)}
+    if error: message='Feed check failed. Kept existing articles.'
+    elif changed: message=f'{changed} new article'+('s' if changed!=1 else '')+(' · some feeds unavailable' if degraded else '')
+    else: message='No new articles. Kept existing stories.'+(' Some feeds were unavailable.' if degraded else '')
+    return data,message
+
+
+def refresh(root, old):
+    try:
+        with tempfile.TemporaryDirectory(prefix='signal-fetch-') as temp:
+            work=Path(temp)
+            (work/'scripts').mkdir(); (work/'data').mkdir()
+            shutil.copyfile(root/'scripts/generate.py',work/'scripts/generate.py')
+            shutil.copyfile(root/'feeds.json',work/'feeds.json')
+            seed=work/'data/latest.json'
+            seed.write_text(json.dumps(old),encoding='utf-8')
+            proc=subprocess.run([sys.executable,str(work/'scripts/generate.py')],cwd=work,
+                                capture_output=True,text=True,encoding='utf-8',errors='replace',timeout=120)
+            if proc.returncode:
+                print('Generator failed:',proc.stderr[-1000:],file=sys.stderr)
+                return combine(old,None,utc_now(),'generator failed')
+            checked=read_snapshot(seed)
+            if checked.get('generated_at')==old.get('generated_at'):
+                return combine(old,None,utc_now(),'no new snapshot')
+            return combine(old,checked,utc_now())
+    except (OSError,ValueError,subprocess.TimeoutExpired) as exc:
+        print('Local fetch failed:',exc,file=sys.stderr)
+        return combine(old,None,utc_now(),'generator unavailable')
+
+
+def launch(root, port, state_path):
+    app=(root/'app.js').read_text(encoding='utf-8')
+    if app.count(INSERT_AT)!=1 or 'function feedStatus(' not in app:
+        raise ValueError('Expected the compact reader with the Feed status / New patch installed.')
+    app=app.replace(INSERT_AT,BUTTON_JS+INSERT_AT,1)
+    disk=root/'data/latest.json'
+    try: snapshot=read_snapshot(state_path)
+    except (OSError,ValueError): snapshot=read_snapshot(disk)
+    lock=threading.Lock(); completed=0.0; message=''
+    host=f'127.0.0.1:{port}'; origin='http://'+host
+    allowed={'/':('index.html','text/html'),'/index.html':('index.html','text/html'),'/style.css':('style.css','text/css')}
+
+    class Handler(BaseHTTPRequestHandler):
+        def permitted(self): return self.headers.get('Host')==host
+        def send_bytes(self,status,body,mime):
+            self.send_response(status)
+            self.send_header('Content-Type',mime+'; charset=utf-8')
+            self.send_header('Content-Length',str(len(body)))
+            self.send_header('Cache-Control','no-store')
+            self.send_header('X-Content-Type-Options','nosniff')
+            self.send_header('Referrer-Policy','no-referrer')
+            self.send_header('Content-Security-Policy',"default-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'")
+            self.end_headers()
+            try: self.wfile.write(body)
+            except (BrokenPipeError,ConnectionResetError): pass
+        def send_json(self,status,data): self.send_bytes(status,json.dumps(data).encode(),'application/json')
+        def do_GET(self):
+            if not self.permitted(): self.send_json(403,{'error':'Local requests only'}); return
+            path=urlsplit(self.path).path
+            if path=='/data/latest.json': self.send_json(200,snapshot); return
+            if path=='/app.js': self.send_bytes(200,app.encode(),'text/javascript'); return
+            if path not in allowed: self.send_json(404,{'error':'Not found'}); return
+            name,mime=allowed[path]
+            try: payload=(root/name).read_bytes()
+            except OSError: self.send_json(404,{'error':'File not found'}); return
+            self.send_bytes(200,payload,mime)
+        def do_POST(self):
+            nonlocal snapshot,completed,message
+            if (not self.permitted() or self.headers.get('Origin')!=origin
+                    or self.headers.get('X-Signal-Refresh')!='1'
+                    or self.headers.get('Content-Length','0')!='0' or self.headers.get('Transfer-Encoding')):
+                self.send_json(403,{'error':'Same-origin requests only'}); return
+            if self.path!='/api/fetch-latest': self.send_json(404,{'error':'Not found'}); return
+            if not lock.acquire(blocking=False):
+                self.send_json(200,{'snapshot':snapshot,'message':'Another check is already running.'}); return
+            try:
+                if time.monotonic()-completed>=30:
+                    snapshot,message=refresh(root,snapshot)
+                    completed=time.monotonic()
+                    try:
+                        state_path.parent.mkdir(parents=True,exist_ok=True)
+                        tmp=state_path.with_suffix('.tmp')
+                        tmp.write_text(json.dumps(snapshot),encoding='utf-8'); tmp.replace(state_path)
+                    except OSError as exc: print('Could not save the local snapshot:',exc,file=sys.stderr)
+                self.send_json(200,{'snapshot':snapshot,'message':message})
+            finally: lock.release()
+    with ThreadingHTTPServer(('127.0.0.1',port),Handler) as server:
+        print(f'SIGNAL local reader: {origin}/ (Ctrl+C to stop)',flush=True)
+        try: server.serve_forever()
+        except KeyboardInterrupt: pass
 
 
 def main():
-    parser=argparse.ArgumentParser(description='Apply SIGNAL feed status and New indicators.')
-    parser.add_argument('repo',nargs='?',type=Path,default=Path('.'))
-    opts=parser.parse_args(); root=opts.repo
-    try:
-        gen,app,page=[root/n for n in ('scripts/generate.py','app.js','index.html')]
-        old={p:p.read_text(encoding='utf-8') for p in (gen,app,page)}
-        html=old[page]
-        if 'app.js?v=feedstatus4' not in html:
-            import re
-            html,n=re.subn(r'(?<=src=")app\.js(?:\?[^"\s]*)?(?=")','app.js?v=feedstatus4',html)
-            if n!=1: raise ValueError('The compact index.html script tag did not match. No files changed.')
-        updates={gen:update_generator(old[gen]),app:update_app(old[app]),page:html}
-        for path,value in updates.items():
-            if value!=old[path]: path.write_text(value,encoding='utf-8')
-    except (OSError,ValueError,SyntaxError) as exc:
-        parser.exit(1,str(exc)+'\n')
-    print('Updated scripts/generate.py, app.js and index.html. Commit those files only.')
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--repo',type=Path,default=Path('.'))
+    parser.add_argument('--port',type=int,default=8765)
+    parser.add_argument('--state',type=Path,default=Path.home()/'.signal-local'/'latest.json')
+    args=parser.parse_args()
+    if not 1024<=args.port<=65535: parser.error('Use a port from 1024 to 65535')
+    try: launch(args.repo.resolve(),args.port,args.state.resolve())
+    except (OSError,ValueError) as exc: parser.exit(1,f'{exc}\n')
 
 if __name__=='__main__':main()
