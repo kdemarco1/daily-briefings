@@ -503,6 +503,34 @@ def main():
                     remember(item['url'],item['title'],item.get('doi',''))
                     extra.append(dict(development(item),published_at=item['published'].isoformat(),coverage=label))
             developments+=extra
+                    # Fill to five using the existing article filters.
+        earlier_entries = [i for i in entries if i['published'] < start]
+        for pool, label in ((fresh, 'fresh'), (earlier_entries, 'earlier')):
+            for ranker in (priority, browse_priority):
+                while len(developments) < 5:
+                    batch = select(c, pool, used, ranker=ranker)[:5-len(developments)]
+                    if not batch:
+                        break
+                    for item in batch:
+                        remember(item['url'], item['title'], item.get('doi', ''))
+                        row = dict(
+                            development(item),
+                            published_at=item['published'].isoformat(),
+                            coverage=label,
+                        )
+                        developments.append(row)
+                        extra.append(row)
+
+        if len(developments) < 5:
+            more_saved = carry_forward(c, 5-len(developments))
+            saved.extend(more_saved)
+            developments.extend(more_saved)
+
+        developments.sort(
+            key=lambda row: timestamp(row.get('published_at') or '')
+            or dt.datetime.min.replace(tzinfo=UTC),
+            reverse=True,
+        )
         status='published' if developments else 'no_new_feed_items' if any(u in results for u in configured) else 'unavailable'
         note={'published':'Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified.',
               'no_new_feed_items':'No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened.',
