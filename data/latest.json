@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T21:01:38.716219+00:00",
-  "window_start": "2026-12-17T21:01:38.716219+00:00",
-  "window_end": "2026-12-18T21:01:38.716219+00:00",
+  "generated_at": "2026-12-18T21:03:27.059405+00:00",
+  "window_start": "2026-12-17T21:03:27.059405+00:00",
+  "window_end": "2026-12-18T21:03:27.059405+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -162,14 +162,15 @@
             "Citation: Simon Willison’s Weblog (2026-12-18). llm-openai-via-codex 0.1a1.",
             "Date basis: feed publication date (UTC).",
             "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
+            "Selected for: Additional AI reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T07:10:13+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "UK mountains in the Grand Canyon",
@@ -179,15 +180,14 @@
             "Citation: Simon Willison’s Weblog (2026-12-17). UK mountains in the Grand Canyon.",
             "Date basis: feed publication date (UTC).",
             "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional AI reporting"
           ],
           "sources": [
             "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T22:32:19+00:00",
-          "coverage": "saved"
+          "coverage": "fresh"
         },
         {
           "headline": "Mistral takes aim at China’s open AI dominance with 2 new models",
@@ -269,14 +269,15 @@
             "Citation: Jagmeet Singh (2026-12-18). India’s deep tech ambitions collide with its VCs’ risk appetite. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
+            "Selected for: Additional technology reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T01:02:00+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Mercor acknowledges customers paused projects after security incident",
@@ -286,15 +287,14 @@
             "Citation: Jagmeet Singh (2026-12-17). Mercor acknowledges customers paused projects after security incident. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional technology reporting"
           ],
           "sources": [
             "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T20:58:38+00:00",
-          "coverage": "saved"
+          "coverage": "earlier"
         },
         {
           "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -328,8 +328,8 @@
         "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
         "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
         "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
-        "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-        "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control"
+        "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan",
+        "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)"
       ],
       "developments": [
         {
@@ -340,14 +340,15 @@
             "Citation: Tariq Malik (2026-12-18). What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline). Space.com.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T20:51:42+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -375,13 +376,31 @@
             "Citation: Robert Lea (2026-12-18). The James Webb Space Telescope is finally leading astronomers to the universe's first stars. Space.com.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T19:00:00+00:00",
+          "coverage": "saved"
+        },
+        {
+          "headline": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan",
+          "what_happened": "Saturn's largest moon Titan is the only moon in the solar system known to have an atmosphere, and ALMA has found some chemistry essential to life going on there.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Keith Cooper (2026-12-18). A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T18:00:00+00:00",
           "coverage": "fresh"
         },
         {
@@ -392,33 +411,14 @@
             "Citation: Loura Hall (2026-12-18). Mars Aerial and Ground Global Intelligent Explorer (MAGGIE). NASA.",
             "Date basis: feed publication date (UTC).",
             "Source type: Agency publication",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional space reporting"
           ],
           "sources": [
             "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T15:23:15+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-          "what_happened": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Jennifer M. Dooren (2026-12-17). NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control. NASA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-17T23:11:51+00:00",
-          "coverage": "saved"
+          "coverage": "fresh"
         }
       ],
       "monitoring": [],
