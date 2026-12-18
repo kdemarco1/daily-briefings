@@ -1,0 +1,64 @@
+/* SIGNAL responsive layout. Load after the existing theme stylesheets. */
+body > main {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  padding-inline: clamp(0.75rem, 2.2vw, 3rem);
+}
+body > main > header, body > main > nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+body > main > header { justify-content: space-between; }
+body > main > header .tools { min-width: 0; flex-wrap: wrap; }
+body > main > nav :is(button, a), #refresh, #articles h2 button {
+  min-height: 44px;
+  box-sizing: border-box;
+}
+body > main > nav a { display: inline-flex; align-items: center; }
+#articles, #articles > section, #articles article { min-width: 0; }
+#articles :is(h2, h3, a, p, .meta, details, figcaption) { overflow-wrap: anywhere; }
+#articles img { max-inline-size: 100%; }
+#articles > section { max-inline-size: 78ch; }
+
+/* The selected tab already exposes its state through aria-pressed. */
+body:has(nav [data-category="all"][aria-pressed="true"]) #articles {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(0.75rem, 1.2vw, 1.5rem);
+  align-items: start;
+  margin-block-start: 1rem;
+}
+body:has(nav [data-category="all"][aria-pressed="true"]) #articles > section {
+  max-inline-size: none;
+  padding: clamp(0.75rem, 1.2vw, 1.5rem);
+  background: var(--surface, #192233);
+  border: 1px solid var(--line, #2c394e);
+  border-radius: 0.75rem;
+}
+body:has(nav [data-category="all"][aria-pressed="true"]) #articles > section > h2 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  justify-content: space-between;
+  margin-block: 0 0.375rem;
+}
+#articles > :not(section) { grid-column: 1 / -1; }
+
+@media (min-width: 720px) {
+  body:has(nav [data-category="all"][aria-pressed="true"]) #articles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1100px) {
+  body:has(nav [data-category="all"][aria-pressed="true"]) #articles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1700px) {
+  body:has(nav [data-category="all"][aria-pressed="true"]) #articles {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
