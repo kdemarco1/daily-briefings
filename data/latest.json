@@ -1,17 +1,36 @@
 {
-  "generated_at": "2026-12-18T20:49:06.455067+00:00",
-  "window_start": "2026-12-17T20:49:06.455067+00:00",
-  "window_end": "2026-12-18T20:49:06.455067+00:00",
+  "generated_at": "2026-12-18T20:54:52.729978+00:00",
+  "window_start": "2026-12-17T20:54:52.729978+00:00",
+  "window_end": "2026-12-18T20:54:52.729978+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
         "Deloitte data breach exposed info of nearly 390,000 employees",
         "1Password links November security breach to fake job interview",
-        "CISA Adds 10 Known Exploited Vulnerabilities to Catalog"
+        "Redis suffers security breach exposing customer database backups",
+        "CISA Adds Three Known Exploited Vulnerabilities to Catalog"
       ],
       "developments": [
+        {
+          "headline": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "what_happened": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: CISA (2026-12-18). CISA Adds 10 Known Exploited Vulnerabilities to Catalog. CISA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Official security source",
+            "Selected for: CVE with reported active exploitation"
+          ],
+          "sources": [
+            "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T12:00:00+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "Deloitte data breach exposed info of nearly 390,000 employees",
           "what_happened": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
@@ -47,26 +66,43 @@
           "coverage": "fresh"
         },
         {
-          "headline": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-          "what_happened": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability...",
+          "headline": "Redis suffers security breach exposing customer database backups",
+          "what_happened": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: CISA (2026-12-18). CISA Adds 10 Known Exploited Vulnerabilities to Catalog. CISA.",
+            "Citation: Bill Toulas (2026-12-17). Redis suffers security breach exposing customer database backups. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-17T19:24:00+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "what_happened": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise....",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: CISA (2026-12-17). CISA Adds Three Known Exploited Vulnerabilities to Catalog. CISA.",
             "Date basis: feed publication date (UTC).",
             "Source type: Official security source",
             "Selected for: CVE with reported active exploitation"
           ],
           "sources": [
-            "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+            "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
           ],
           "confidence": "Preliminary",
-          "published_at": "2026-12-18T12:00:00+00:00",
-          "coverage": "fresh"
+          "published_at": "2026-12-17T12:00:00+00:00",
+          "coverage": "earlier"
         }
       ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Preferred feeds unavailable: Reuters.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters.",
       "feed_errors": [
         "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
@@ -75,28 +111,46 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
-        "Mistral takes aim at China’s open AI dominance with two new models",
+        "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "Quoting Hang Xu",
         "UK mountains in the Grand Canyon",
+        "Mistral takes aim at China’s open AI dominance with two new models",
         "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools"
       ],
       "developments": [
         {
-          "headline": "Mistral takes aim at China’s open AI dominance with two new models",
-          "what_happened": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+          "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "what_happened": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Rebecca Bellan (2026-12-17). Mistral takes aim at China’s open AI dominance with two new models. TechCrunch.",
+            "Citation: Rebecca Bellan (2026-12-18). Anthropic wants to pace AI development. Wall Street is betting on acceleration. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional AI reporting"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+            "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
           ],
           "confidence": "Preliminary",
-          "published_at": "2026-12-17T18:29:37+00:00",
-          "coverage": "saved"
+          "published_at": "2026-12-18T20:48:26+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Quoting Hang Xu",
+          "what_happened": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Simon Willison’s Weblog (2026-12-18). Quoting Hang Xu.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Practitioner blog",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://simonwillison.net/2026/Dec/18/hang-xu/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T08:03:51+00:00",
+          "coverage": "fresh"
         },
         {
           "headline": "UK mountains in the Grand Canyon",
@@ -114,6 +168,24 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T22:32:19+00:00",
+          "coverage": "saved"
+        },
+        {
+          "headline": "Mistral takes aim at China’s open AI dominance with two new models",
+          "what_happened": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Rebecca Bellan (2026-12-17). Mistral takes aim at China’s open AI dominance with two new models. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting",
+            "Earlier coverage: saved from an earlier update."
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-17T18:29:37+00:00",
           "coverage": "saved"
         },
         {
@@ -146,11 +218,47 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "State Department takes systems offline amid cybersecurity investigation",
+        "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
         "Mercor acknowledges customers paused projects after security incident",
         "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
         "Small pipes could be a big business—if Autofac can automate it"
       ],
       "developments": [
+        {
+          "headline": "State Department takes systems offline amid cybersecurity investigation",
+          "what_happened": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Nick Indge (2026-12-18). State Department takes systems offline amid cybersecurity investigation. Ars Technica.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T20:48:59+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+          "what_happened": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sarah Perez (2026-12-18). AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T17:04:15+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "Mercor acknowledges customers paused projects after security incident",
           "what_happened": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
@@ -217,11 +325,47 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+        "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
         "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
         "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
         "Most Small Near-Earth Asteroids Are Spinning Wildly Fast"
       ],
       "developments": [
+        {
+          "headline": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+          "what_happened": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Daniel Boyette (2026-12-18). NASA-Supported Mission to Test Cryogenic Propellant Technologies. NASA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T20:21:49+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+          "what_happened": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Loura Hall (2026-12-18). Mars Aerial and Ground Global Intelligent Explorer (MAGGIE). NASA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T15:23:15+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
           "what_happened": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
@@ -286,11 +430,30 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
+        "DoJ charges five people in alleged scheme to sell US security clearances",
         "Guardian publishes US government records on RFK Jr’s trip to Samoa",
         "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-        "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention"
+        "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+        "Miliband warns US against renewing hostilities against Iran"
       ],
       "developments": [
+        {
+          "headline": "DoJ charges five people in alleged scheme to sell US security clearances",
+          "what_happened": "Two US navy employees allegedly led a yearslong scheme selling high-level security clearances to over 1,000 people Prosecutors said on Thursday they had uncovered a “massive breach” of US national security that allowed people to pay for access to classified information and land jobs throughout the federal government. A pair of US navy employees led a years-long scheme selling high-level security clearances to more than 1,000 people, the federal justice department alleges. Hundreds of those buyers used...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Associated Press (2026-12-18). DoJ charges five people in alleged scheme to sell US security clearances. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/us-news/2026/dec/18/us-security-clearance-scheme"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T20:30:41+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
           "what_happened": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not...",
@@ -344,6 +507,23 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-18T17:47:02+00:00",
           "coverage": "saved"
+        },
+        {
+          "headline": "Miliband warns US against renewing hostilities against Iran",
+          "what_happened": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the US that renewed military hostilities would not be welcomed. Speaking at a meeting of eight foreign ministers in Berlin on Friday, Miliband underlined the continuing impact of the war on the cost of...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Patrick Wintour Diplomatic editor (2026-12-18). Miliband warns US against renewing hostilities against Iran. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T17:17:44+00:00",
+          "coverage": "fresh"
         }
       ],
       "monitoring": [],
