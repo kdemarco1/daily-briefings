@@ -59,6 +59,23 @@
       const section = node('section');
       section.append(node('h2', label));
       const rows = list(briefing?.developments).map(makeArticle).filter(Boolean);
+      if (selected === 'all') {
+  for (const row of rows) {
+    const summary = row.querySelector('p');
+
+    if (!summary) continue;
+
+    const original = summary.textContent.trim();
+    const sentence = original.match(/^.+?[.!?](?);
+
+    summary.textContent = sentence
+      ? sentence[0]
+      : original.length <= 160
+        ? original
+        : original.slice(0, 157).trimEnd() + '...';
+  }
+}
+
 
 if (selected === 'all') {
   rows.splice(5);
