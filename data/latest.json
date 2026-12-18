@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T20:37:00.526345+00:00",
-  "window_start": "2026-12-17T20:37:00.526345+00:00",
-  "window_end": "2026-12-18T20:37:00.526345+00:00",
+  "generated_at": "2026-12-18T20:49:06.455067+00:00",
+  "window_start": "2026-12-17T20:49:06.455067+00:00",
+  "window_end": "2026-12-18T20:49:06.455067+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -9,7 +9,7 @@
       "summary": [
         "Deloitte data breach exposed info of nearly 390,000 employees",
         "1Password links November security breach to fake job interview",
-        "Redis suffers security breach exposing customer database backups"
+        "CISA Adds 10 Known Exploited Vulnerabilities to Catalog"
       ],
       "developments": [
         {
@@ -47,26 +47,26 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Redis suffers security breach exposing customer database backups",
-          "what_happened": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+          "headline": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "what_happened": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Bill Toulas (2026-12-17). Redis suffers security breach exposing customer database backups. BleepingComputer.",
+            "Citation: CISA (2026-12-18). CISA Adds 10 Known Exploited Vulnerabilities to Catalog. CISA.",
             "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
+            "Source type: Official security source",
+            "Selected for: CVE with reported active exploitation"
           ],
           "sources": [
-            "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+            "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
           ],
           "confidence": "Preliminary",
-          "published_at": "2026-12-17T19:24:00+00:00",
-          "coverage": "earlier"
+          "published_at": "2026-12-18T12:00:00+00:00",
+          "coverage": "fresh"
         }
       ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Preferred feeds unavailable: Reuters.",
       "feed_errors": [
         "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
