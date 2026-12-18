@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T16:31:20.302025+00:00",
-  "window_start": "2026-12-17T16:31:20.302025+00:00",
-  "window_end": "2026-12-18T16:31:20.302025+00:00",
+  "generated_at": "2026-12-18T19:31:56.159437+00:00",
+  "window_start": "2026-12-17T19:31:56.159437+00:00",
+  "window_end": "2026-12-18T19:31:56.159437+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -61,12 +61,12 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T19:24:00+00:00",
-          "coverage": "fresh"
+          "coverage": "earlier"
         }
       ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Preferred feeds unavailable: Reuters.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters.",
       "feed_errors": [
         "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
@@ -284,12 +284,68 @@
     },
     "world": {
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
-      "status": "no_new_feed_items",
-      "summary": [],
-      "developments": [],
+      "status": "published",
+      "summary": [
+        "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+        "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+        "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention"
+      ],
+      "developments": [
+        {
+          "headline": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+          "what_happened": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Michelle R Smith (2026-12-18). Guardian publishes US government records on RFK Jr’s trip to Samoa. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T17:58:54+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+          "what_happened": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was undergoing chemotherapy – because she was carrying headphones, which Israel bans from entering the territory. Amal Rifi, a mother of 12, was evacuated in early October for urgent care in Egypt, where doctors...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Lorenzo Tondo (2026-12-18). Palestinian woman with terminal cancer held by Israel for two months for carrying headphones. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T17:51:44+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+          "what_happened": "Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals The UK cannot become “a museum state”, Andy Burnham has said, as government officials and constitutional experts rounded on King Charles for publicly intervening in plans to abolish the House of Lords . Sources in Whitehall said they were taken aback at the royal intervention, but insisted the prime minister had not been put off his proposals for radical constitutional reform. Continue reading...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Peter Walker, Caroline Davies, Aletha Adu and Alexandra Topping (2026-12-18). Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T17:47:02+00:00",
+          "coverage": "fresh"
+        }
+      ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened. Preferred feeds unavailable: Associated Press.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Preferred feeds unavailable: Associated Press.",
       "feed_errors": [
         "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
