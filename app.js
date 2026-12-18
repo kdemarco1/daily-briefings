@@ -4,6 +4,9 @@
   const byId = id => document.getElementById(id);
   const buttons = Array.from(document.querySelectorAll('[data-category]'));
   let selected = 'all', data = null, loading = false, error = '';
+  const ABBR = new Set(['jan','feb','mar','apr','jun','jul','aug','sep','sept','oct','nov','dec',
+    'inc','corp','co','ltd','mr','mrs','ms','dr','st','vs','no','u.s','u.k','e.g','i.e','etc']);
+
   function node(tag, value, className) {
     const el = document.createElement(tag);
     if (value) el.textContent = value;
@@ -23,6 +26,23 @@
     const d = new Date(value);
     return Number.isNaN(d.getTime()) ? '' : d.toLocaleString(undefined, {month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
   }
+
+  // One complete sentence from the feed description; skips abbreviations like "Dec." and "Inc."
+  function firstSentence(raw) {
+    const text = raw.replace(/\s+/g, ' ').trim();
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (ch !== '.' && ch !== '!' && ch !== '?') continue;
+      const next = text[i + 1];
+      if (next !== undefined && next !== ' ') continue;
+      const word = text.slice(0, i).split(' ').pop().toLowerCase();
+      if (ch === '.' && (ABBR.has(word) || word.length === 1 || /^\d+$/.test(word))) continue;
+      const candidate = text.slice(0, i + 1);
+      if (candidate.length >= 40) return candidate;
+    }
+    return text.length <= 220 ? text : text.slice(0, 220).replace(/\s+\S*$/, '') + '…';
+  }
+
   function makeArticle(entry) {
     if (!entry || typeof entry.headline !== 'string' || !entry.headline.trim()) return null;
     const urls = list(entry.sources).map(webUrl).filter(Boolean);
@@ -36,8 +56,7 @@
     article.append(node('div', [host, day, entry.coverage === 'saved' ? 'Previously published' : entry.coverage === 'earlier' ? 'Earlier coverage' : '', keys.some(x => x.includes('Preprint repository')) ? 'Preprint' : ''].filter(Boolean).join(' · '), 'meta'));
     const excerpt = typeof entry.what_happened === 'string' ? entry.what_happened.trim() : '';
     if (excerpt && !/^(the feed supplied|the source published)/i.test(excerpt)) {
-      const snippet = excerpt.length <= 150 ? excerpt : excerpt.slice(0, 151).replace(/\s+\S*$/, '').trimEnd() + '…';
-      article.append(node('p', snippet));
+      article.append(node('p', firstSentence(excerpt)));
     }
     const details = node('details'); details.append(node('summary', 'Citation & links'));
     if (citation) details.append(node('p', citation));
@@ -45,6 +64,7 @@
     urls.forEach((url, i) => { const item = node('li'); item.append(anchor(url, /^(dx\.)?doi\.org$/.test(url.hostname) ? 'DOI record' : i === 0 ? 'Original article' : url.hostname)); links.append(item); });
     details.append(links); article.append(details); return article;
   }
+
   function render() {
     for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.category === selected));
     const root = byId('articles'); root.replaceChildren();
@@ -57,67 +77,35 @@
       if (selected !== 'all' && selected !== key) continue;
       const briefing = data.briefings[key];
       const section = node('section');
-      section.append(node('h2', label));
+      const heading = node('h2', label);
+      section.append(heading);
       const rows = list(briefing?.developments).map(makeArticle).filter(Boolean);
+
       if (selected === 'all') {
-  for (const row of rows) {
-    const summary = row.querySelector('p');
+        rows.splice(3);
+        for (const row of rows) row.querySelector('details')?.remove();
+        const tab = buttons.find(button => button.dataset.category === key);
+        if (tab) {
+          const more = node('button', 'See all');
+          more.type = 'button';
+          more.setAttribute('aria-label', `See all ${label} stories`);
+          more.addEventListener('click', () => { tab.click(); tab.focus(); window.scrollTo({ top: 0 }); });
+          heading.append(more);
+        }
+      }
 
-    if (!summary) continue;
-
-    const original = summary.textContent.trim();
-    const sentence = original.match(/^.*?[.!?](?=\s|$)/);
-
-    summary.textContent = sentence
-      ? sentence[0]
-      : original.length <= 160
-        ? original
-        : original.slice(0, 157).trimEnd() + '...';
-  }
-}
-
-
-if (selected === 'all') {
-  const ABBR = new Set(['jan','feb','mar','apr','jun','jul','aug','sep','sept','oct','nov','dec',
-    'inc','corp','co','ltd','mr','mrs','ms','dr','st','vs','no','u.s','u.k','e.g','i.e','etc']);
-
-  const firstSentence = text => {
-    for (let i = 0; i < text.length; i++) {
-      const ch = text[i];
-      if (ch !== '.' && ch !== '!' && ch !== '?') continue;
-      const next = text[i + 1];
-      if (next !== undefined && next !== ' ') continue;
-      const word = text.slice(0, i).split(' ').pop().toLowerCase();
-      if (ch === '.' && (ABBR.has(word) || word.length === 1 || /^\d+$/.test(word))) continue;
-      const candidate = text.slice(0, i + 1);
-      if (candidate.length >= 40) return candidate;
-    }
-    return text;
-  };
-
-  for (const row of rows) {
-    const summary = row.querySelector('p');
-    if (!summary) continue;
-    const text = summary.textContent.replace(/\s+/g, ' ').trim();
-    summary.textContent = firstSentence(text);
-  }
-}
-
-  if (!rows.length) {
-    const message = briefing?.status === 'unavailable'
-      ? 'Source feeds unavailable.'
-      : 'No articles selected.';
-    section.append(node('p', message, 'empty'));
-    root.append(section);
-    continue;
-  }
-}
-      if (rows.length) { section.append(...rows); root.append(section); shown += rows.length; }
-      else if (selected !== 'all') { section.append(node('p', briefing?.status === 'unavailable' ? 'Source feeds unavailable.' : 'No articles selected.', 'empty')); root.append(section); }
-      else if (briefing?.status === 'unavailable') missing = true;
+      if (rows.length) {
+        section.append(...rows);
+        shown += rows.length;
+      } else {
+        if (briefing?.status === 'unavailable') missing = true;
+        section.append(node('p', briefing?.status === 'unavailable' ? 'Source feeds unavailable.' : 'No articles selected.', 'empty'));
+      }
+      root.append(section);
     }
     if (selected === 'all' && !shown && !loading && !error) byId('status').textContent = missing ? 'No articles to show. Some feeds were unavailable.' : 'No articles selected.';
   }
+
   async function load() {
     if (loading) return;
     loading = true; error = ''; byId('refresh').disabled = true; render();
@@ -130,6 +118,7 @@ if (selected === 'all') {
     } catch { error = data ? 'Could not refresh. Showing the last loaded articles.' : 'Could not load published articles.'; }
     finally { loading = false; byId('refresh').disabled = false; render(); }
   }
+
   buttons.forEach(btn => btn.addEventListener('click', () => { selected = btn.dataset.category; render(); }));
   byId('refresh').addEventListener('click', load); load();
 })();
