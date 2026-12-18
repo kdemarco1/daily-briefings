@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T21:16:12.894840+00:00",
-  "window_start": "2026-12-17T21:16:12.894840+00:00",
-  "window_end": "2026-12-18T21:16:12.894840+00:00",
+  "generated_at": "2026-12-18T21:40:02.920843+00:00",
+  "window_start": "2026-12-17T21:40:02.920843+00:00",
+  "window_end": "2026-12-18T21:40:02.920843+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -358,14 +358,15 @@
             "Citation: Elizabeth Howell (2026-12-18). NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video). Space.com.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T21:00:00+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
@@ -393,15 +394,14 @@
             "Citation: Daniel Boyette (2026-12-18). NASA-Supported Mission to Test Cryogenic Propellant Technologies. NASA.",
             "Date basis: feed publication date (UTC).",
             "Source type: Agency publication",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional space reporting"
           ],
           "sources": [
             "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T20:21:49+00:00",
-          "coverage": "saved"
+          "coverage": "fresh"
         },
         {
           "headline": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
