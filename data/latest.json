@@ -1,17 +1,34 @@
 {
-  "generated_at": "2026-12-18T09:16:51.041484+00:00",
-  "window_start": "2026-12-17T09:16:51.041484+00:00",
-  "window_end": "2026-12-18T09:16:51.041484+00:00",
+  "generated_at": "2026-12-18T15:22:38.633845+00:00",
+  "window_start": "2026-12-17T15:22:38.633845+00:00",
+  "window_end": "2026-12-18T15:22:38.633845+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "Deloitte data breach exposed info of nearly 390,000 employees",
         "1Password links November security breach to fake job interview",
-        "Redis suffers security breach exposing customer database backups",
-        "CISA Adds Three Known Exploited Vulnerabilities to Catalog"
+        "Redis suffers security breach exposing customer database backups"
       ],
       "developments": [
+        {
+          "headline": "Deloitte data breach exposed info of nearly 390,000 employees",
+          "what_happened": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sergiu Gatlan (2026-12-18). Deloitte data breach exposed info of nearly 390,000 employees. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T10:20:40+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "1Password links November security breach to fake job interview",
           "what_happened": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
@@ -44,23 +61,6 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T19:24:00+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "what_happened": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise....",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: CISA (2026-12-17). CISA Adds Three Known Exploited Vulnerabilities to Catalog. CISA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Official security source",
-            "Selected for: CVE with reported active exploitation"
-          ],
-          "sources": [
-            "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-17T12:00:00+00:00",
           "coverage": "fresh"
         }
       ],
