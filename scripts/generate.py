@@ -160,7 +160,7 @@ def publisher_items(domain, start, end, configured):
 def classify(feed):
     host = (urlsplit(feed).hostname or '').removeprefix('www.')
     path = urlsplit(feed).path.lower()
-        domain = 'bbc.co.uk' if host == 'feeds.bbci.co.uk' else publisher_domain(feed)
+    domain = 'bbc.co.uk' if host == 'feeds.bbci.co.uk' else publisher_domain(feed)
     if domain=='simonwillison.net':
         return PUBLISHERS[domain][0], 'Practitioner blog', 1
     if domain and domain!='nasa.gov':
