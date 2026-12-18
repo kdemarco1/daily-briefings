@@ -1,17 +1,34 @@
 {
-  "generated_at": "2026-12-17T23:31:07.612407+00:00",
-  "window_start": "2026-12-16T23:31:07.612407+00:00",
-  "window_end": "2026-12-17T23:31:07.612407+00:00",
+  "generated_at": "2026-12-18T09:16:51.041484+00:00",
+  "window_start": "2026-12-17T09:16:51.041484+00:00",
+  "window_end": "2026-12-18T09:16:51.041484+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "1Password links November security breach to fake job interview",
         "Redis suffers security breach exposing customer database backups",
-        "US Justice Department confirms cyberattack amid AI hacking wave",
         "CISA Adds Three Known Exploited Vulnerabilities to Catalog"
       ],
       "developments": [
+        {
+          "headline": "1Password links November security breach to fake job interview",
+          "what_happened": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sergiu Gatlan (2026-12-18). 1Password links November security breach to fake job interview. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T08:13:51+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "Redis suffers security breach exposing customer database backups",
           "what_happened": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
@@ -27,23 +44,6 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T19:24:00+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "US Justice Department confirms cyberattack amid AI hacking wave",
-          "what_happened": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Lawrence Abrams (2026-12-17). US Justice Department confirms cyberattack amid AI hacking wave. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-17T01:34:34+00:00",
           "coverage": "fresh"
         },
         {
@@ -88,14 +88,15 @@
             "Citation: Rebecca Bellan (2026-12-17). Mistral takes aim at China’s open AI dominance with two new models. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
+            "Selected for: Additional AI reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T18:29:37+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "UK mountains in the Grand Canyon",
@@ -105,14 +106,15 @@
             "Citation: Simon Willison’s Weblog (2026-12-17). UK mountains in the Grand Canyon.",
             "Date basis: feed publication date (UTC).",
             "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
+            "Selected for: Additional AI reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T22:32:19+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
@@ -122,14 +124,15 @@
             "Citation: Jeremy Hsu (2026-12-16). Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools. Ars Technica.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
+            "Selected for: Additional AI reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-16T18:47:34+00:00",
-          "coverage": "earlier"
+          "coverage": "saved"
         }
       ],
       "monitoring": [],
@@ -156,14 +159,15 @@
             "Citation: Jagmeet Singh (2026-12-17). Mercor acknowledges customers paused projects after security incident. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
+            "Selected for: Additional technology reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T20:58:38+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -173,14 +177,15 @@
             "Citation: Julie Bort (2026-12-17). Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
+            "Selected for: Additional technology reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T19:55:41+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Small pipes could be a big business—if Autofac can automate it",
@@ -190,19 +195,20 @@
             "Citation: Tim Fernholz (2026-12-17). Small pipes could be a big business—if Autofac can automate it. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
+            "Selected for: Additional technology reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T19:30:32+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         }
       ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Preferred feeds unavailable: Reuters.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters.",
       "feed_errors": [
         "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
@@ -224,14 +230,15 @@
             "Citation: Jennifer M. Dooren (2026-12-17). NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control. NASA.",
             "Date basis: feed publication date (UTC).",
             "Source type: Agency publication",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T23:11:51+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
@@ -241,14 +248,15 @@
             "Citation: Hanneke Weitering (2026-12-17). On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel. Space.com.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T21:57:09+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
@@ -258,19 +266,20 @@
             "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-17). Most Small Near-Earth Asteroids Are Spinning Wildly Fast. Universe Today.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T20:39:47+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         }
       ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates.",
       "feed_errors": []
     },
     "world": {
