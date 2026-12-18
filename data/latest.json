@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T21:08:49.650563+00:00",
-  "window_start": "2026-12-17T21:08:49.650563+00:00",
-  "window_end": "2026-12-18T21:08:49.650563+00:00",
+  "generated_at": "2026-12-18T21:16:12.894840+00:00",
+  "window_start": "2026-12-17T21:16:12.894840+00:00",
+  "window_end": "2026-12-18T21:16:12.894840+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -326,9 +326,9 @@
       "status": "published",
       "summary": [
         "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
+        "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
         "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
         "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-        "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
         "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)"
       ],
       "developments": [
@@ -340,13 +340,31 @@
             "Citation: Hanneke Weitering (2026-12-18). On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space. Space.com.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T21:02:34+00:00",
+          "coverage": "saved"
+        },
+        {
+          "headline": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
+          "what_happened": "SkyFall aims to take the Ingenuity helicopter's design to soar further on Mars, with three helicopters soaring in Red Planet skies.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Elizabeth Howell (2026-12-18). NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video). Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T21:00:00+00:00",
           "coverage": "fresh"
         },
         {
@@ -383,24 +401,6 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T20:21:49+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
-          "what_happened": "The James Webb Space Telescope has observed a \"pristine\" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Robert Lea (2026-12-18). The James Webb Space Telescope is finally leading astronomers to the universe's first stars. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T19:00:00+00:00",
           "coverage": "saved"
         },
         {
