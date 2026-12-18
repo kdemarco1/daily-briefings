@@ -78,24 +78,27 @@
 
 
 if (selected === 'all') {
-  rows.splice(5);
-
+  const ABBR = /\b(?:jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|inc|corp|co|ltd|mr|mrs|ms|dr|st|vs|u\.s|u\.k|e\.g|i\.e)\.$/i;
   for (const row of rows) {
-    row.querySelector('details')?.remove();
+    const summary = row.querySelector('p');
+    if (!summary) continue;
+    const text = summary.textContent.replace(/\s+/g, ' ').trim();
+    const ends = /[.!?](?=\s+["'“‘(]?[A-Z0-9]|$)/g;
+    let cut = '';
+    let match;
+    while ((match = ends.exec(text))) {
+      const candidate = text.slice(0, match.index + 1);
+      if (candidate.length >= 40 && !ABBR.test(candidate)) {
+        cut = candidate;
+        break;
+      }
+    }
+    if (!cut || cut.length > 220) {
+      cut = text.length <= 180 ? text : text.slice(0, 180).replace(/\s+\S*$/, '') + '…';
+    }
+    summary.textContent = cut;
   }
-
-  const tab = buttons.find(button => button.dataset.category === key);
-  if (tab) {
-    const more = node('button', 'See all');
-    more.type = 'button';
-    more.style.marginInlineStart = '0.6em';
-    more.setAttribute('aria-label', `See all ${label} stories`);
-    more.addEventListener('click', () => {
-      tab.click();
-      tab.focus();
-    });
-    section.querySelector('h2')?.append(more);
-  }
+}
 
   if (!rows.length) {
     const message = briefing?.status === 'unavailable'
