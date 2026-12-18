@@ -66,7 +66,7 @@
     if (!summary) continue;
 
     const original = summary.textContent.trim();
-    const sentence = original.match(/^.+?[.!?](?);
+    const sentence = original.match(/^.*?[.!?](?=\s|$)/);
 
     summary.textContent = sentence
       ? sentence[0]
