@@ -78,25 +78,28 @@
 
 
 if (selected === 'all') {
-  const ABBR = /\b(?:jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|inc|corp|co|ltd|mr|mrs|ms|dr|st|vs|u\.s|u\.k|e\.g|i\.e)\.$/i;
+  const ABBR = new Set(['jan','feb','mar','apr','jun','jul','aug','sep','sept','oct','nov','dec',
+    'inc','corp','co','ltd','mr','mrs','ms','dr','st','vs','no','u.s','u.k','e.g','i.e','etc']);
+
+  const firstSentence = text => {
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (ch !== '.' && ch !== '!' && ch !== '?') continue;
+      const next = text[i + 1];
+      if (next !== undefined && next !== ' ') continue;
+      const word = text.slice(0, i).split(' ').pop().toLowerCase();
+      if (ch === '.' && (ABBR.has(word) || word.length === 1 || /^\d+$/.test(word))) continue;
+      const candidate = text.slice(0, i + 1);
+      if (candidate.length >= 40) return candidate;
+    }
+    return text;
+  };
+
   for (const row of rows) {
     const summary = row.querySelector('p');
     if (!summary) continue;
     const text = summary.textContent.replace(/\s+/g, ' ').trim();
-    const ends = /[.!?](?=\s+["'“‘(]?[A-Z0-9]|$)/g;
-    let cut = '';
-    let match;
-    while ((match = ends.exec(text))) {
-      const candidate = text.slice(0, match.index + 1);
-      if (candidate.length >= 40 && !ABBR.test(candidate)) {
-        cut = candidate;
-        break;
-      }
-    }
-    if (!cut || cut.length > 220) {
-      cut = text.length <= 180 ? text : text.slice(0, 180).replace(/\s+\S*$/, '') + '…';
-    }
-    summary.textContent = cut;
+    summary.textContent = firstSentence(text);
   }
 }
 
