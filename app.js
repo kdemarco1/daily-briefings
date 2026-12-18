@@ -59,6 +59,37 @@
       const section = node('section');
       section.append(node('h2', label));
       const rows = list(briefing?.developments).map(makeArticle).filter(Boolean);
+
+if (selected === 'all') {
+  rows.splice(2);
+
+  for (const row of rows) {
+    row.querySelector('p')?.remove();
+    row.querySelector('details')?.remove();
+  }
+
+  const tab = buttons.find(button => button.dataset.category === key);
+  if (tab) {
+    const more = node('button', 'See all');
+    more.type = 'button';
+    more.style.marginInlineStart = '0.6em';
+    more.setAttribute('aria-label', `See all ${label} stories`);
+    more.addEventListener('click', () => {
+      tab.click();
+      tab.focus();
+    });
+    section.querySelector('h2')?.append(more);
+  }
+
+  if (!rows.length) {
+    const message = briefing?.status === 'unavailable'
+      ? 'Source feeds unavailable.'
+      : 'No articles selected.';
+    section.append(node('p', message, 'empty'));
+    root.append(section);
+    continue;
+  }
+}
       if (rows.length) { section.append(...rows); root.append(section); shown += rows.length; }
       else if (selected !== 'all') { section.append(node('p', briefing?.status === 'unavailable' ? 'Source feeds unavailable.' : 'No articles selected.', 'empty')); root.append(section); }
       else if (briefing?.status === 'unavailable') missing = true;
