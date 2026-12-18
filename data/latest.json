@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T20:54:52.729978+00:00",
-  "window_start": "2026-12-17T20:54:52.729978+00:00",
-  "window_end": "2026-12-18T20:54:52.729978+00:00",
+  "generated_at": "2026-12-18T21:01:38.716219+00:00",
+  "window_start": "2026-12-17T21:01:38.716219+00:00",
+  "window_end": "2026-12-18T21:01:38.716219+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -113,9 +113,9 @@
       "summary": [
         "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
         "Quoting Hang Xu",
+        "llm-openai-via-codex 0.1a1",
         "UK mountains in the Grand Canyon",
-        "Mistral takes aim at China’s open AI dominance with two new models",
-        "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools"
+        "Mistral takes aim at China’s open AI dominance with 2 new models"
       ],
       "developments": [
         {
@@ -126,14 +126,15 @@
             "Citation: Rebecca Bellan (2026-12-18). Anthropic wants to pace AI development. Wall Street is betting on acceleration. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
+            "Selected for: Additional AI reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T20:48:26+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Quoting Hang Xu",
@@ -143,13 +144,31 @@
             "Citation: Simon Willison’s Weblog (2026-12-18). Quoting Hang Xu.",
             "Date basis: feed publication date (UTC).",
             "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
+            "Selected for: Additional AI reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://simonwillison.net/2026/Dec/18/hang-xu/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T08:03:51+00:00",
+          "coverage": "saved"
+        },
+        {
+          "headline": "llm-openai-via-codex 0.1a1",
+          "what_happened": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Simon Willison’s Weblog (2026-12-18). llm-openai-via-codex 0.1a1.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Practitioner blog",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T07:10:13+00:00",
           "coverage": "fresh"
         },
         {
@@ -171,40 +190,21 @@
           "coverage": "saved"
         },
         {
-          "headline": "Mistral takes aim at China’s open AI dominance with two new models",
+          "headline": "Mistral takes aim at China’s open AI dominance with 2 new models",
           "what_happened": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Rebecca Bellan (2026-12-17). Mistral takes aim at China’s open AI dominance with two new models. TechCrunch.",
+            "Citation: Rebecca Bellan (2026-12-17). Mistral takes aim at China’s open AI dominance with 2 new models. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional AI reporting"
           ],
           "sources": [
             "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T18:29:37+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-          "what_happened": "US tech firms found Russian recruiters using their AI and social media tools.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Jeremy Hsu (2026-12-16). Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools. Ars Technica.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-16T18:47:34+00:00",
-          "coverage": "saved"
+          "coverage": "earlier"
         }
       ],
       "monitoring": [],
@@ -220,9 +220,9 @@
       "summary": [
         "State Department takes systems offline amid cybersecurity investigation",
         "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+        "India’s deep tech ambitions collide with its VCs’ risk appetite",
         "Mercor acknowledges customers paused projects after security incident",
-        "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-        "Small pipes could be a big business—if Autofac can automate it"
+        "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
       ],
       "developments": [
         {
@@ -233,14 +233,15 @@
             "Citation: Nick Indge (2026-12-18). State Department takes systems offline amid cybersecurity investigation. Ars Technica.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
+            "Selected for: Additional technology reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T20:48:59+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
@@ -250,13 +251,31 @@
             "Citation: Sarah Perez (2026-12-18). AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
+            "Selected for: Additional technology reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T17:04:15+00:00",
+          "coverage": "saved"
+        },
+        {
+          "headline": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "what_happened": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jagmeet Singh (2026-12-18). India’s deep tech ambitions collide with its VCs’ risk appetite. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T01:02:00+00:00",
           "coverage": "fresh"
         },
         {
@@ -279,39 +298,20 @@
         },
         {
           "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-          "what_happened": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+          "what_happened": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
             "Citation: Julie Bort (2026-12-17). Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional technology reporting"
           ],
           "sources": [
             "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T19:55:41+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Small pipes could be a big business—if Autofac can automate it",
-          "what_happened": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Tim Fernholz (2026-12-17). Small pipes could be a big business—if Autofac can automate it. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-17T19:30:32+00:00",
-          "coverage": "saved"
+          "coverage": "earlier"
         }
       ],
       "monitoring": [],
@@ -325,13 +325,30 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
         "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+        "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
         "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-        "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-        "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
-        "Most Small Near-Earth Asteroids Are Spinning Wildly Fast"
+        "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control"
       ],
       "developments": [
+        {
+          "headline": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+          "what_happened": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Tariq Malik (2026-12-18). What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline). Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T20:51:42+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
           "what_happened": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
@@ -340,13 +357,31 @@
             "Citation: Daniel Boyette (2026-12-18). NASA-Supported Mission to Test Cryogenic Propellant Technologies. NASA.",
             "Date basis: feed publication date (UTC).",
             "Source type: Agency publication",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T20:21:49+00:00",
+          "coverage": "saved"
+        },
+        {
+          "headline": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
+          "what_happened": "The James Webb Space Telescope has observed a \"pristine\" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Robert Lea (2026-12-18). The James Webb Space Telescope is finally leading astronomers to the universe's first stars. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T19:00:00+00:00",
           "coverage": "fresh"
         },
         {
@@ -357,14 +392,15 @@
             "Citation: Loura Hall (2026-12-18). Mars Aerial and Ground Global Intelligent Explorer (MAGGIE). NASA.",
             "Date basis: feed publication date (UTC).",
             "Source type: Agency publication",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T15:23:15+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
@@ -382,42 +418,6 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T23:11:51+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
-          "what_happened": "On Dec. 17, 2012, NASA's twin GRAIL spacecraft crashed into the moon after running out of fuel. Here's why it mattered.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Hanneke Weitering (2026-12-17). On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-17T21:57:09+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
-          "what_happened": "Traditionally, people think of asteroids as stoic pieces of rock slowly moving through space. They’re often depicted that way in videos, and for the bigger examples of them in the solar system, that image is largely correct. But at smaller scales, the rules change completely, at least according to a study published in Astronomy & Astrophysics earlier this year by astronomers using the newly commissioned Two-meter Twin Telescope (TTT) at the Teide Observatory in Spain. According to the paper, the vast majority...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-17). Most Small Near-Earth Asteroids Are Spinning Wildly Fast. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-17T20:39:47+00:00",
           "coverage": "saved"
         }
       ],
@@ -445,14 +445,15 @@
             "Citation: Associated Press (2026-12-18). DoJ charges five people in alleged scheme to sell US security clearances. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.theguardian.com/us-news/2026/dec/18/us-security-clearance-scheme"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T20:30:41+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
@@ -498,15 +499,14 @@
             "Citation: Peter Walker, Caroline Davies, Aletha Adu and Alexandra Topping (2026-12-18). Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional world reporting"
           ],
           "sources": [
             "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T17:47:02+00:00",
-          "coverage": "saved"
+          "coverage": "fresh"
         },
         {
           "headline": "Miliband warns US against renewing hostilities against Iran",
