@@ -61,7 +61,7 @@
       const rows = list(briefing?.developments).map(makeArticle).filter(Boolean);
 
 if (selected === 'all') {
-  rows.splice(2);
+  rows.splice(5);
 
   for (const row of rows) {
     row.querySelector('p')?.remove();
