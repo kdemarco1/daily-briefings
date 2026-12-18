@@ -1,7 +1,22 @@
-/* SIGNAL polish: load last */
-#articles > section { margin: .9rem 0 1.25rem; padding-bottom:1rem; }
-#articles > section > h2 { margin-bottom:.65rem; padding-bottom:.65rem; }
-#articles > section > article { padding:.35rem clamp(.7rem,1.15vw,1.15rem); }
-#articles > section > article a { font-size:clamp(.86rem,.9vw,.98rem); font-weight:650; line-height:1.52; overflow-wrap:break-word; }
-#articles > section > article p { font-size:.88rem; line-height:1.55; margin:.45rem 0 0; display:block; overflow:visible; }
-@media(max-width:639px) { #articles > section > article { padding:.8rem 0; } #articles > section > article a { font-size:1rem; } }
+/* SIGNAL polish v2: load last */
+body:has(nav [data-category="all"][aria-pressed="true"]) #articles > section {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #34435b;
+  border-radius: 0;
+  padding: 0 0 1.25rem;
+  margin: 0 0 1.25rem;
+}
+
+body:has(nav [data-category="all"][aria-pressed="true"]) #articles article h3 {
+  font-size: clamp(.9rem, .95vw, 1rem);
+  line-height: 1.45;
+}
+
+body:has(nav [data-category="all"][aria-pressed="true"]) #articles article > p {
+  display: block;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+  font-size: .88rem;
+  line-height: 1.55;
+}
