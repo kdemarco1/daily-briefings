@@ -64,7 +64,6 @@ if (selected === 'all') {
   rows.splice(5);
 
   for (const row of rows) {
-    row.querySelector('p')?.remove();
     row.querySelector('details')?.remove();
   }
 
