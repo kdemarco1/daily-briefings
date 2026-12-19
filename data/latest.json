@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T22:25:26.721286+00:00",
-  "window_start": "2026-12-17T22:25:26.721286+00:00",
-  "window_end": "2026-12-18T22:25:26.721286+00:00",
+  "generated_at": "2026-12-19T08:58:19.977728+00:00",
+  "window_start": "2026-12-18T08:58:19.977728+00:00",
+  "window_end": "2026-12-19T08:58:19.977728+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -63,7 +63,7 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T08:13:51+00:00",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Redis suffers security breach exposing customer database backups",
@@ -187,7 +187,7 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T22:32:19+00:00",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Mistral takes aim at China’s open AI dominance with 2 new models",
@@ -218,13 +218,30 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "PBS station learned “important lessons” after losing access to 50TB of data",
         "State Department takes systems offline amid cybersecurity investigation",
         "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
         "India’s deep tech ambitions collide with its VCs’ risk appetite",
-        "Mercor acknowledges customers paused projects after security incident",
-        "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
+        "Mercor acknowledges customers paused projects after security incident"
       ],
       "developments": [
+        {
+          "headline": "PBS station learned “important lessons” after losing access to 50TB of data",
+          "what_happened": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Scharon Harding (2026-12-18). PBS station learned “important lessons” after losing access to 50TB of data. Ars Technica.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T22:55:08+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "State Department takes systems offline amid cybersecurity investigation",
           "what_happened": "The shutdown comes amid active exploitation of a critical Windows flaw.",
@@ -295,23 +312,6 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-17T20:58:38+00:00",
           "coverage": "earlier"
-        },
-        {
-          "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-          "what_happened": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Julie Bort (2026-12-17). Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-17T19:55:41+00:00",
-          "coverage": "earlier"
         }
       ],
       "monitoring": [],
@@ -325,13 +325,30 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
         "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
         "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
         "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
-        "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-        "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)"
+        "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
       ],
       "developments": [
+        {
+          "headline": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
+          "what_happened": "One day, far in the future, the Andromeda Galaxy is going to collide with our home, the Milky Way. It's one of the four horsemen of existential dread for many astronomy lovers, alongside the Sun’s predicted swallowing of the Earth, the eventual Heat Death of the Universe, and the chance of vacuum decay. But unlike those other eventualities, galactic collisions with the Milky Way have happened before, and a new study has revealed some juicy details about what it was like.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Scott Johnston, Scott Johnston (https://www.universetoday.com/authors/sajohnston1989) (2026-12-19). Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T01:21:05+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
           "what_happened": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
@@ -402,23 +419,6 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-18T20:21:49+00:00",
           "coverage": "fresh"
-        },
-        {
-          "headline": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-          "what_happened": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Loura Hall (2026-12-18). Mars Aerial and Ground Global Intelligent Explorer (MAGGIE). NASA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T15:23:15+00:00",
-          "coverage": "fresh"
         }
       ],
       "monitoring": [],
@@ -430,13 +430,47 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
+        "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+        "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
         "DoJ charges five people in alleged scheme to sell US security clearances",
         "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-        "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-        "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-        "Miliband warns US against renewing hostilities against Iran"
+        "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones"
       ],
       "developments": [
+        {
+          "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "what_happened": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Guardian staff and agencies (2026-12-19). Trump tells South Korean president US troops will be pulled unless trade deficit reduced. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T01:17:07+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+          "what_happened": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The mission, which was slated for 2028, would have marked the first time a qualified astronaut has flown to space under the Australian flag. Continue...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Guardian staff (2026-12-19). European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T00:16:00+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "DoJ charges five people in alleged scheme to sell US security clearances",
           "what_happened": "Two US navy employees allegedly led a yearslong scheme selling high-level security clearances to over 1,000 people Prosecutors said on Thursday they had uncovered a “massive breach” of US national security that allowed people to pay for access to classified information and land jobs throughout the federal government. A pair of US navy employees led a years-long scheme selling high-level security clearances to more than 1,000 people, the federal justice department alleges. Hundreds of those buyers used...",
@@ -490,40 +524,6 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-18T17:51:44+00:00",
           "coverage": "saved"
-        },
-        {
-          "headline": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-          "what_happened": "Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals The UK cannot become “a museum state”, Andy Burnham has said, as government officials and constitutional experts rounded on King Charles for publicly intervening in plans to abolish the House of Lords . Sources in Whitehall said they were taken aback at the royal intervention, but insisted the prime minister had not been put off his proposals for radical constitutional reform. Continue reading...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Peter Walker, Caroline Davies, Aletha Adu and Alexandra Topping (2026-12-18). Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T17:47:02+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Miliband warns US against renewing hostilities against Iran",
-          "what_happened": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the US that renewed military hostilities would not be welcomed. Speaking at a meeting of eight foreign ministers in Berlin on Friday, Miliband underlined the continuing impact of the war on the cost of...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Patrick Wintour Diplomatic editor (2026-12-18). Miliband warns US against renewing hostilities against Iran. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T17:17:44+00:00",
-          "coverage": "fresh"
         }
       ],
       "monitoring": [],
