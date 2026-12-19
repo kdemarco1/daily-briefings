@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T08:58:19.977728+00:00",
-  "window_start": "2026-12-18T08:58:19.977728+00:00",
-  "window_end": "2026-12-19T08:58:19.977728+00:00",
+  "generated_at": "2026-12-19T19:01:41.864551+00:00",
+  "window_start": "2026-12-18T19:01:41.864551+00:00",
+  "window_end": "2026-12-19T19:01:41.864551+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -29,7 +29,7 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T12:00:00+00:00",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Deloitte data breach exposed info of nearly 390,000 employees",
@@ -46,7 +46,7 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T10:20:40+00:00",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "1Password links November security breach to fake job interview",
@@ -115,7 +115,7 @@
         "Quoting Hang Xu",
         "llm-openai-via-codex 0.1a1",
         "UK mountains in the Grand Canyon",
-        "Mistral takes aim at China’s open AI dominance with 2 new models"
+        "Quoting Sarah Drasner"
       ],
       "developments": [
         {
@@ -190,20 +190,20 @@
           "coverage": "earlier"
         },
         {
-          "headline": "Mistral takes aim at China’s open AI dominance with 2 new models",
-          "what_happened": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+          "headline": "Quoting Sarah Drasner",
+          "what_happened": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Rebecca Bellan (2026-12-17). Mistral takes aim at China’s open AI dominance with 2 new models. TechCrunch.",
+            "Citation: Simon Willison’s Weblog (2026-12-14). Quoting Sarah Drasner.",
             "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
+            "Source type: Practitioner blog",
             "Selected for: Additional AI reporting"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+            "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
           ],
           "confidence": "Preliminary",
-          "published_at": "2026-12-17T18:29:37+00:00",
+          "published_at": "2026-12-14T23:01:10+00:00",
           "coverage": "earlier"
         }
       ],
@@ -218,13 +218,30 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
         "PBS station learned “important lessons” after losing access to 50TB of data",
         "State Department takes systems offline amid cybersecurity investigation",
         "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-        "India’s deep tech ambitions collide with its VCs’ risk appetite",
-        "Mercor acknowledges customers paused projects after security incident"
+        "India’s deep tech ambitions collide with its VCs’ risk appetite"
       ],
       "developments": [
+        {
+          "headline": "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
+          "what_happened": "The Dynatron A49 is a 4U cooler for AMD’s AM5 platform. This is one of those interesting ones because it means you can use it both for an AMD Ryzen system and an AMD EPYC 4004/4005 series platform. We bought one recently, and thought we would at least show it off since Ryzen/ EPYC 4000 […] The post Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look appeared first on ServeTheHome .",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: John Lee (2026-12-19). Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look. ServeTheHome.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T13:07:48+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "PBS station learned “important lessons” after losing access to 50TB of data",
           "what_happened": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
@@ -233,14 +250,15 @@
             "Citation: Scharon Harding (2026-12-18). PBS station learned “important lessons” after losing access to 50TB of data. Ars Technica.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
+            "Selected for: Additional technology reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T22:55:08+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "State Department takes systems offline amid cybersecurity investigation",
@@ -286,31 +304,13 @@
             "Citation: Jagmeet Singh (2026-12-18). India’s deep tech ambitions collide with its VCs’ risk appetite. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional technology reporting"
           ],
           "sources": [
             "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T01:02:00+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Mercor acknowledges customers paused projects after security incident",
-          "what_happened": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Jagmeet Singh (2026-12-17). Mercor acknowledges customers paused projects after security incident. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-17T20:58:38+00:00",
           "coverage": "earlier"
         }
       ],
@@ -325,13 +325,30 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
         "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
         "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
         "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
-        "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
         "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
       ],
       "developments": [
+        {
+          "headline": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+          "what_happened": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Mike Wall (2026-12-19). SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos). Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T17:45:09+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
           "what_happened": "One day, far in the future, the Andromeda Galaxy is going to collide with our home, the Milky Way. It's one of the four horsemen of existential dread for many astronomy lovers, alongside the Sun’s predicted swallowing of the Earth, the eventual Heat Death of the Universe, and the chance of vacuum decay. But unlike those other eventualities, galactic collisions with the Milky Way have happened before, and a new study has revealed some juicy details about what it was like.",
@@ -340,14 +357,15 @@
             "Citation: Scott Johnston, Scott Johnston (https://www.universetoday.com/authors/sajohnston1989) (2026-12-19). Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way. Universe Today.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T01:21:05+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
@@ -386,24 +404,6 @@
           "coverage": "saved"
         },
         {
-          "headline": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
-          "what_happened": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Tariq Malik (2026-12-18). What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline). Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T20:51:42+00:00",
-          "coverage": "saved"
-        },
-        {
           "headline": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
           "what_happened": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -430,13 +430,47 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
+        "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
+        "Three die in Derry house fire",
         "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
         "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-        "DoJ charges five people in alleged scheme to sell US security clearances",
-        "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-        "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones"
+        "DoJ charges five people in alleged scheme to sell US security clearances"
       ],
       "developments": [
+        {
+          "headline": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
+          "what_happened": "Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in poverty Federal prosecutors charged a church leader who called himself “New Age Moses” in a $3.3m wire fraud case on Friday, alleging that he spent congregant and donor money on personal expenses, including a $15,000 monthly rent, Tesla vehicles, concert tickets, Las Vegas hotel rooms and expensive restaurants. Matthew Louis Wirgler, 55, is accused of pressuring congregants to donate and live in poverty...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Edward Helmore (2026-12-19). California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T16:50:19+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Three die in Derry house fire",
+          "what_happened": "Two others receiving hospital treatment for smoke inhalation from blaze attended by more than 30 firefighters Three people have died after a house fire broke out in the Creggan area of Derry. At the height of the blaze in the early hours of Saturday, six fire engines and more than 30 firefighters attended the scene. Police said three adults had died and two more were being treated in hospital for smoke inhalation. Continue reading...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Harry Cockburn (2026-12-19). Three die in Derry house fire. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T14:48:23+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
           "what_happened": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his...",
@@ -445,14 +479,15 @@
             "Citation: Guardian staff and agencies (2026-12-19). Trump tells South Korean president US troops will be pulled unless trade deficit reduced. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T01:17:07+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
@@ -462,14 +497,15 @@
             "Citation: Guardian staff (2026-12-19). European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T00:16:00+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "DoJ charges five people in alleged scheme to sell US security clearances",
@@ -487,42 +523,6 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T20:30:41+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-          "what_happened": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Michelle R Smith (2026-12-18). Guardian publishes US government records on RFK Jr’s trip to Samoa. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T17:58:54+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-          "what_happened": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was undergoing chemotherapy – because she was carrying headphones, which Israel bans from entering the territory. Amal Rifi, a mother of 12, was evacuated in early October for urgent care in Egypt, where doctors...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Lorenzo Tondo (2026-12-18). Palestinian woman with terminal cancer held by Israel for two months for carrying headphones. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T17:51:44+00:00",
           "coverage": "saved"
         }
       ],
