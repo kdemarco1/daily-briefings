@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T09:07:46.475512+00:00",
-  "window_start": "2026-12-19T09:07:46.475512+00:00",
-  "window_end": "2026-12-20T09:07:46.475512+00:00",
+  "generated_at": "2026-12-20T19:08:37.786594+00:00",
+  "window_start": "2026-12-19T19:08:37.786594+00:00",
+  "window_end": "2026-12-20T19:08:37.786594+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -126,14 +126,15 @@
             "Citation: Simon Willison’s Weblog (2026-12-19). Quoting Maciej Cegłowski.",
             "Date basis: feed publication date (UTC).",
             "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
+            "Selected for: Additional AI reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T21:53:24+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -143,14 +144,15 @@
             "Citation: Anthony Ha (2026-12-19). FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
+            "Selected for: Additional AI reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T20:43:28+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -178,15 +180,14 @@
             "Citation: Simon Willison’s Weblog (2026-12-18). Quoting Hang Xu.",
             "Date basis: feed publication date (UTC).",
             "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional AI reporting"
           ],
           "sources": [
             "https://simonwillison.net/2026/Dec/18/hang-xu/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T08:03:51+00:00",
-          "coverage": "saved"
+          "coverage": "earlier"
         },
         {
           "headline": "llm-openai-via-codex 0.1a1",
@@ -196,15 +197,14 @@
             "Citation: Simon Willison’s Weblog (2026-12-18). llm-openai-via-codex 0.1a1.",
             "Date basis: feed publication date (UTC).",
             "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional AI reporting"
           ],
           "sources": [
             "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T07:10:13+00:00",
-          "coverage": "saved"
+          "coverage": "earlier"
         }
       ],
       "monitoring": [],
@@ -329,7 +329,7 @@
         "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
         "Future Moon Bases Could Look Like Ancient Pyramids",
         "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
-        "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space"
+        "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
       ],
       "developments": [
         {
@@ -358,14 +358,15 @@
             "Citation: Mike Wall (2026-12-19). SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos). Space.com.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T15:07:51+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Future Moon Bases Could Look Like Ancient Pyramids",
@@ -375,14 +376,15 @@
             "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-19). Future Moon Bases Could Look Like Ancient Pyramids. Universe Today.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T12:33:01+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
@@ -392,33 +394,31 @@
             "Citation: Scott Johnston, Scott Johnston (https://www.universetoday.com/authors/sajohnston1989) (2026-12-19). Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way. Universe Today.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional space reporting"
           ],
           "sources": [
             "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T01:21:05+00:00",
-          "coverage": "saved"
+          "coverage": "earlier"
         },
         {
-          "headline": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
-          "what_happened": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
+          "headline": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+          "what_happened": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Hanneke Weitering (2026-12-18). On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space. Space.com.",
+            "Citation: Daniel Boyette (2026-12-18). NASA-Supported Mission to Test Cryogenic Propellant Technologies. NASA.",
             "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
           ],
           "sources": [
-            "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026"
+            "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
           ],
           "confidence": "Preliminary",
-          "published_at": "2026-12-18T21:02:34+00:00",
-          "coverage": "saved"
+          "published_at": "2026-12-18T20:21:49+00:00",
+          "coverage": "earlier"
         }
       ],
       "monitoring": [],
@@ -430,13 +430,47 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
+        "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+        "Trump claims US report on election fraud and foreign interference submitted",
         "Eisenkot condemns violence at rightwing protests in Israel as 29 police injured",
         "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-        "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
-        "Three die in Derry house fire",
-        "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
+        "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case"
       ],
       "developments": [
+        {
+          "headline": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "what_happened": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: BBC News (2026-12-20). Hezbollah supporters protest in Beirut amid stand-off with Lebanese government.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-20T16:23:27+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Trump claims US report on election fraud and foreign interference submitted",
+          "what_happened": "Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠details Donald Trump said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign election interference had ⁠been submitted ​in ‌a ‌timely manner. “It is ‌both comprehensive and highly accurate and, it is also, at ‌this moment, temporarily classified, ​but will be declassified at the appropriate ⁠time,” the president ​added in ​a ​Truth Social post, ​without ‌giving further ​details. Continue reading...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Guardian staff (2026-12-20). Trump claims US report on election fraud and foreign interference submitted. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-20T16:10:12+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "Eisenkot condemns violence at rightwing protests in Israel as 29 police injured",
           "what_happened": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue reading...",
@@ -445,14 +479,15 @@
             "Citation: Staff and agencies (2026-12-20). Eisenkot condemns violence at rightwing protests in Israel as 29 police injured. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-20T08:58:49+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
@@ -462,14 +497,15 @@
             "Citation: Rebecca Ratcliffe (2026-12-20). Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-20T06:00:59+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
@@ -487,42 +523,6 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T16:50:19+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Three die in Derry house fire",
-          "what_happened": "Two others receiving hospital treatment for smoke inhalation from blaze attended by more than 30 firefighters Three people have died after a house fire broke out in the Creggan area of Derry. At the height of the blaze in the early hours of Saturday, six fire engines and more than 30 firefighters attended the scene. Police said three adults had died and two more were being treated in hospital for smoke inhalation. Continue reading...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Harry Cockburn (2026-12-19). Three die in Derry house fire. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T14:48:23+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-          "what_happened": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un. During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Guardian staff and agencies (2026-12-19). Trump tells South Korean president US troops will be pulled unless trade deficit reduced. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T01:17:07+00:00",
           "coverage": "saved"
         }
       ],
