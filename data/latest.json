@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T19:01:41.864551+00:00",
-  "window_start": "2026-12-18T19:01:41.864551+00:00",
-  "window_end": "2026-12-19T19:01:41.864551+00:00",
+  "generated_at": "2026-12-20T09:07:46.475512+00:00",
+  "window_start": "2026-12-19T09:07:46.475512+00:00",
+  "window_end": "2026-12-20T09:07:46.475512+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -111,13 +111,47 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
+        "Quoting Maciej Cegłowski",
+        "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
         "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
         "Quoting Hang Xu",
-        "llm-openai-via-codex 0.1a1",
-        "UK mountains in the Grand Canyon",
-        "Quoting Sarah Drasner"
+        "llm-openai-via-codex 0.1a1"
       ],
       "developments": [
+        {
+          "headline": "Quoting Maciej Cegłowski",
+          "what_happened": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Simon Willison’s Weblog (2026-12-19). Quoting Maciej Cegłowski.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Practitioner blog",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T21:53:24+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "what_happened": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Anthony Ha (2026-12-19). FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T20:43:28+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
           "what_happened": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
@@ -171,40 +205,6 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-18T07:10:13+00:00",
           "coverage": "saved"
-        },
-        {
-          "headline": "UK mountains in the Grand Canyon",
-          "what_happened": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags: gpt , vibe-coding , tools , geospatial , ai , llms , generative-ai",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-17). UK mountains in the Grand Canyon.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-17T22:32:19+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Quoting Sarah Drasner",
-          "what_happened": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-14). Quoting Sarah Drasner.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-14T23:01:10+00:00",
-          "coverage": "earlier"
         }
       ],
       "monitoring": [],
@@ -233,14 +233,15 @@
             "Citation: John Lee (2026-12-19). Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look. ServeTheHome.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
+            "Selected for: Additional technology reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T13:07:48+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -286,15 +287,14 @@
             "Citation: Sarah Perez (2026-12-18). AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional technology reporting"
           ],
           "sources": [
             "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T17:04:15+00:00",
-          "coverage": "saved"
+          "coverage": "earlier"
         },
         {
           "headline": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -326,10 +326,10 @@
       "status": "published",
       "summary": [
         "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+        "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+        "Future Moon Bases Could Look Like Ancient Pyramids",
         "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
-        "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
-        "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
-        "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
+        "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space"
       ],
       "developments": [
         {
@@ -340,13 +340,48 @@
             "Citation: Mike Wall (2026-12-19). SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos). Space.com.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T17:45:09+00:00",
+          "coverage": "saved"
+        },
+        {
+          "headline": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+          "what_happened": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Mike Wall (2026-12-19). SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos). Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T15:07:51+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Future Moon Bases Could Look Like Ancient Pyramids",
+          "what_happened": "Popular media depictions of future lunar habitats show pristine metallic walls—sometimes they’re even painted white, which is a great visual contrast with the blackness of space behind them. Unfortunately, despite the awesome aesthetics, these lunar habitats suffer from one major flaw—you’d have to ship them from Earth, and that’s really really expensive. Space exploration experts know this, and have long focused on building whatever they possibly can from local resources, known as in-situ resource utilization....",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-19). Future Moon Bases Could Look Like Ancient Pyramids. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T12:33:01+00:00",
           "coverage": "fresh"
         },
         {
@@ -384,41 +419,6 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-18T21:02:34+00:00",
           "coverage": "saved"
-        },
-        {
-          "headline": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video)",
-          "what_happened": "SkyFall aims to take the Ingenuity helicopter's design to soar further on Mars, with three helicopters soaring in Red Planet skies.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Elizabeth Howell (2026-12-18). NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (video). Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T21:00:00+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-          "what_happened": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Daniel Boyette (2026-12-18). NASA-Supported Mission to Test Cryogenic Propellant Technologies. NASA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T20:21:49+00:00",
-          "coverage": "fresh"
         }
       ],
       "monitoring": [],
@@ -430,13 +430,47 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
+        "Eisenkot condemns violence at rightwing protests in Israel as 29 police injured",
+        "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
         "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
         "Three die in Derry house fire",
-        "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-        "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-        "DoJ charges five people in alleged scheme to sell US security clearances"
+        "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
       ],
       "developments": [
+        {
+          "headline": "Eisenkot condemns violence at rightwing protests in Israel as 29 police injured",
+          "what_happened": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue reading...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Staff and agencies (2026-12-20). Eisenkot condemns violence at rightwing protests in Israel as 29 police injured. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-20T08:58:49+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+          "what_happened": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Rebecca Ratcliffe (2026-12-20). Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-20T06:00:59+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
           "what_happened": "Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in poverty Federal prosecutors charged a church leader who called himself “New Age Moses” in a $3.3m wire fraud case on Friday, alleging that he spent congregant and donor money on personal expenses, including a $15,000 monthly rent, Tesla vehicles, concert tickets, Las Vegas hotel rooms and expensive restaurants. Matthew Louis Wirgler, 55, is accused of pressuring congregants to donate and live in poverty...",
@@ -445,14 +479,15 @@
             "Citation: Edward Helmore (2026-12-19). California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T16:50:19+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Three die in Derry house fire",
@@ -462,14 +497,15 @@
             "Citation: Harry Cockburn (2026-12-19). Three die in Derry house fire. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T14:48:23+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
@@ -487,42 +523,6 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T01:17:07+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-          "what_happened": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The mission, which was slated for 2028, would have marked the first time a qualified astronaut has flown to space under the Australian flag. Continue...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Guardian staff (2026-12-19). European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T00:16:00+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "DoJ charges five people in alleged scheme to sell US security clearances",
-          "what_happened": "Two US navy employees allegedly led a yearslong scheme selling high-level security clearances to over 1,000 people Prosecutors said on Thursday they had uncovered a “massive breach” of US national security that allowed people to pay for access to classified information and land jobs throughout the federal government. A pair of US navy employees led a years-long scheme selling high-level security clearances to more than 1,000 people, the federal justice department alleges. Hundreds of those buyers used...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Associated Press (2026-12-18). DoJ charges five people in alleged scheme to sell US security clearances. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.theguardian.com/us-news/2026/dec/18/us-security-clearance-scheme"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T20:30:41+00:00",
           "coverage": "saved"
         }
       ],
