@@ -1,23 +1,26 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SIGNAL · News</title><link rel="stylesheet" href="style.css?v=keepnews3">
-<link rel="stylesheet" href="midnight-slate.css?v=1">
-<link rel="stylesheet" href="signal-responsive.css?v=1">
-<link rel="stylesheet" href="signal-polish.css?v=3">
-<script src="app.js?v=keepnews3" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101521">
+  <title>SIGNAL</title>
+  <link rel="stylesheet" href="style.css?v=feed1">
+  <script src="app.js?v=feed1" defer></script>
 </head>
-<body><main>
-<header><h1>SIGNAL</h1><div class="tools"><span id="updated"></span><button type="button" id="refresh" title="Reload published articles">Refresh</button></div></header>
-<nav aria-label="Filter articles">
-<button type="button" data-category="all" aria-pressed="true">All</button>
-<button type="button" data-category="space" aria-pressed="false">Space</button>
-<button type="button" data-category="technology" aria-pressed="false">Technology</button>
-<button type="button" data-category="ai" aria-pressed="false">AI</button>
-<button type="button" data-category="cybersecurity" aria-pressed="false">Cybersecurity</button>
-<button type="button" data-category="world" aria-pressed="false">World Events</button>
-</nav>
-<p id="status" role="status">Loading articles…</p>
-<div id="articles"></div>
-</main></body></html>
+<body>
+  <main>
+    <header>
+      <h1>SIGNAL</h1>
+      <p id="updated"></p>
+    </header>
+
+    <p id="status" role="status">Loading articles…</p>
+    <div id="feed"></div>
+
+    <footer>
+      <button type="button" id="refresh">Refresh</button>
+    </footer>
+  </main>
+</body>
+</html>
