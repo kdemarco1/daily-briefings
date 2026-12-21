@@ -1,19 +1,70 @@
 {
-  "generated_at": "2026-12-21T10:14:40.557749+00:00",
-  "window_start": "2026-12-20T10:14:40.557749+00:00",
-  "window_end": "2026-12-21T10:14:40.557749+00:00",
+  "generated_at": "2026-12-21T15:35:16.946560+00:00",
+  "window_start": "2026-12-20T15:35:16.946560+00:00",
+  "window_end": "2026-12-21T15:35:16.946560+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "Coinbase data breach exposes customer KYC verification information",
+        "Nestlé data breach exposed information of 1 million accounts",
+        "European railway operator Eurostar discloses data breach",
         "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-        "Deloitte data breach exposed info of nearly 390,000 employees",
-        "1Password links November security breach to fake job interview",
-        "Redis suffers security breach exposing customer database backups",
-        "CISA Adds Three Known Exploited Vulnerabilities to Catalog"
+        "Deloitte data breach exposed info of nearly 390,000 employees"
       ],
       "developments": [
+        {
+          "headline": "Coinbase data breach exposes customer KYC verification information",
+          "what_happened": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sergiu Gatlan (2026-12-21). Coinbase data breach exposes customer KYC verification information. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T15:26:55+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Nestlé data breach exposed information of 1 million accounts",
+          "what_happened": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sergiu Gatlan (2026-12-21). Nestlé data breach exposed information of 1 million accounts. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T12:56:24+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "European railway operator Eurostar discloses data breach",
+          "what_happened": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sergiu Gatlan (2026-12-21). European railway operator Eurostar discloses data breach. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T11:38:02+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
           "what_happened": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability...",
@@ -47,57 +98,6 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-18T10:20:40+00:00",
           "coverage": "earlier"
-        },
-        {
-          "headline": "1Password links November security breach to fake job interview",
-          "what_happened": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sergiu Gatlan (2026-12-18). 1Password links November security breach to fake job interview. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T08:13:51+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Redis suffers security breach exposing customer database backups",
-          "what_happened": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Bill Toulas (2026-12-17). Redis suffers security breach exposing customer database backups. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-17T19:24:00+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "what_happened": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise....",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: CISA (2026-12-17). CISA Adds Three Known Exploited Vulnerabilities to Catalog. CISA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Official security source",
-            "Selected for: CVE with reported active exploitation"
-          ],
-          "sources": [
-            "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-17T12:00:00+00:00",
-          "coverage": "earlier"
         }
       ],
       "monitoring": [],
@@ -111,13 +111,47 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
+        "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+        "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
         "Quoting Maciej Cegłowski",
         "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-        "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-        "Quoting Hang Xu",
-        "llm-openai-via-codex 0.1a1"
+        "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
       ],
       "developments": [
+        {
+          "headline": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "what_happened": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sarah Perez (2026-12-21). AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T14:52:36+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+          "what_happened": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Aditya Mehta (2026-12-21). OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T14:34:10+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "Quoting Maciej Cegłowski",
           "what_happened": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding...",
@@ -171,40 +205,6 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-18T20:48:26+00:00",
           "coverage": "saved"
-        },
-        {
-          "headline": "Quoting Hang Xu",
-          "what_happened": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-18). Quoting Hang Xu.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/18/hang-xu/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T08:03:51+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "llm-openai-via-codex 0.1a1",
-          "what_happened": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-18). llm-openai-via-codex 0.1a1.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T07:10:13+00:00",
-          "coverage": "earlier"
         }
       ],
       "monitoring": [],
@@ -218,13 +218,30 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "“The answer is no”: What comes next after Americans voted against data centers?",
         "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
         "PBS station learned “important lessons” after losing access to 50TB of data",
         "State Department takes systems offline amid cybersecurity investigation",
-        "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
         "Phison Pascari X201P 15.36TB U.2 NVMe SSD Review"
       ],
       "developments": [
+        {
+          "headline": "“The answer is no”: What comes next after Americans voted against data centers?",
+          "what_happened": "Big AI questions loom for 2027 after Americans beat back data centers.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Ashley Belanger (2026-12-21). “The answer is no”: What comes next after Americans voted against data centers?. Ars Technica.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T12:00:51+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
           "what_happened": "The Dynatron A49 is a 4U cooler for AMD’s AM5 platform. This is one of those interesting ones because it means you can use it both for an AMD Ryzen system and an AMD EPYC 4004/4005 series platform. We bought one recently, and thought we would at least show it off since Ryzen/ EPYC 4000 […] The post Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look appeared first on ServeTheHome .",
@@ -280,23 +297,6 @@
           "coverage": "saved"
         },
         {
-          "headline": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-          "what_happened": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sarah Perez (2026-12-18). AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T17:04:15+00:00",
-          "coverage": "earlier"
-        },
-        {
           "headline": "Phison Pascari X201P 15.36TB U.2 NVMe SSD Review",
           "what_happened": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance. The post Phison Pascari X201P 15.36TB U.2 NVMe SSD Review appeared first on ServeTheHome .",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -340,14 +340,15 @@
             "Citation: NASA (2026-12-21). APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy.",
             "Date basis: feed publication date (UTC).",
             "Source type: Agency publication",
-            "Selected for: Additional space reporting"
+            "Selected for: Additional space reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-21T05:05:00+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
@@ -393,15 +394,14 @@
             "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-19). Future Moon Bases Could Look Like Ancient Pyramids. Universe Today.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
+            "Selected for: Additional space reporting"
           ],
           "sources": [
             "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-19T12:33:01+00:00",
-          "coverage": "saved"
+          "coverage": "earlier"
         },
         {
           "headline": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -430,13 +430,64 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
+        "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
+        "EU and UK agree to suspend tariffs on each other’s EV exports",
+        "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
         "Escalating US threats against Cuba raise fears of surprise attack",
-        "Burnham welcomes figures showing 75% rise in accommodation offers to rough sleepers by end of November – UK politics live",
-        "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-        "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-        "Trump claims US report on election fraud and foreign interference submitted"
+        "Burnham welcomes figures showing 75% rise in accommodation offers to rough sleepers by end of November – UK politics live"
       ],
       "developments": [
+        {
+          "headline": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
+          "what_happened": "Rolling coverage of the latest economic and financial news UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze. The latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November. Continue reading...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Graeme Wearden (2026-12-21). Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T15:26:22+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "EU and UK agree to suspend tariffs on each other’s EV exports",
+          "what_happened": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend upcoming tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eating into European markets. A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Lisa O’Carroll Senior correspondent (2026-12-21). EU and UK agree to suspend tariffs on each other’s EV exports. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported official trade or policy action"
+          ],
+          "sources": [
+            "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T15:07:24+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
+          "what_happened": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Millions of people in Victoria, South Australia and Tasmania are facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates catastrophic bushfire conditions. South Australian fire authorities have mobilised 40 firefighting aircraft and the government is warning conditions could be the...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Graham Readfearn Environment and climate correspondent (2026-12-21). Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T14:00:39+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "Escalating US threats against Cuba raise fears of surprise attack",
           "what_happened": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday season modelled on the raid in January to topple Venezuela’s Nicolás Maduro. The US is sending hundreds of troops including marines to Guantánamo Bay for training exercises, defence officials confirmed last week, positioning forces for...",
@@ -445,14 +496,15 @@
             "Citation: Andrew Roth in Washington (2026-12-21). Escalating US threats against Cuba raise fears of surprise attack. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-21T10:00:31+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Burnham welcomes figures showing 75% rise in accommodation offers to rough sleepers by end of November – UK politics live",
@@ -462,66 +514,14 @@
             "Citation: Andrew Sparrow (2026-12-21). Burnham welcomes figures showing 75% rise in accommodation offers to rough sleepers by end of November – UK politics live. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-21T09:59:36+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-          "what_happened": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp summer sun, holding signs and draped in Aboriginal flags, they packed Spring Street – stretching from Collins Street to La Trobe Street – their voices rising in protest. Inside, the new premier, Jess Wilson, was taking part in the...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Cait Kelly and Benita Kolovos (2026-12-21). Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported official trade or policy action"
-          ],
-          "sources": [
-            "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T04:07:50+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-          "what_happened": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: BBC News (2026-12-20). Hezbollah supporters protest in Beirut amid stand-off with Lebanese government.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-20T16:23:27+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Trump claims US report on election fraud and foreign interference submitted",
-          "what_happened": "Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠details Donald Trump said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign election interference had ⁠been submitted ​in ‌a ‌timely manner. “It is ‌both comprehensive and highly accurate and, it is also, at ‌this moment, temporarily classified, ​but will be declassified at the appropriate ⁠time,” the president ​added in ​a ​Truth Social post, ​without ‌giving further ​details. Continue reading...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Guardian staff (2026-12-20). Trump claims US report on election fraud and foreign interference submitted. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-20T16:10:12+00:00",
           "coverage": "saved"
         }
       ],
