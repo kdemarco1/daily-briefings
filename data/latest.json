@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T15:45:40.542524+00:00",
-  "window_start": "2026-12-20T15:45:40.542524+00:00",
-  "window_end": "2026-12-21T15:45:40.542524+00:00",
+  "generated_at": "2026-12-21T16:15:47.273619+00:00",
+  "window_start": "2026-12-20T16:15:47.273619+00:00",
+  "window_end": "2026-12-21T16:15:47.273619+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -11,7 +11,7 @@
         "Nestlé data breach exposed information of 1 million accounts",
         "European railway operator Eurostar discloses data breach",
         "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-        "Deloitte data breach exposed info of nearly 390,000 employees"
+        "CISA Adds Three Known Exploited Vulnerabilities to Catalog"
       ],
       "developments": [
         {
@@ -87,21 +87,21 @@
           "coverage": "earlier"
         },
         {
-          "headline": "Deloitte data breach exposed info of nearly 390,000 employees",
-          "what_happened": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+          "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "what_happened": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise....",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Sergiu Gatlan (2026-12-18). Deloitte data breach exposed info of nearly 390,000 employees. BleepingComputer.",
+            "Citation: CISA (2026-12-17). CISA Adds Three Known Exploited Vulnerabilities to Catalog. CISA.",
             "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
+            "Source type: Official security source",
+            "Selected for: CVE with reported active exploitation"
           ],
           "sources": [
-            "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+            "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
           ],
           "image": "",
           "confidence": "Preliminary",
-          "published_at": "2026-12-18T10:20:40+00:00",
+          "published_at": "2026-12-17T12:00:00+00:00",
           "coverage": "earlier"
         }
       ],
@@ -486,7 +486,7 @@
         },
         {
           "headline": "EU and UK agree to suspend tariffs on each other’s EV exports",
-          "what_happened": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend upcoming tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eating into European markets. A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and...",
+          "what_happened": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eating into European markets. A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
             "Citation: Lisa O’Carroll Senior correspondent (2026-12-21). EU and UK agree to suspend tariffs on each other’s EV exports. The Guardian.",
