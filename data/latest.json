@@ -1,17 +1,426 @@
 {
-  "generated_at": "2026-12-21T16:23:10.433722+00:00",
-  "window_start": "2026-12-20T16:23:10.433722+00:00",
-  "window_end": "2026-12-21T16:23:10.433722+00:00",
+  "generated_at": "2026-12-21T16:44:58.729884+00:00",
+  "window_start": "2026-12-20T16:44:58.729884+00:00",
+  "window_end": "2026-12-21T16:44:58.729884+00:00",
   "briefings": {
-    "cybersecurity": {
-      "title": "CYBERSECURITY | News and Advisories",
+    "ai": {
+      "title": "AI | News",
+      "status": "published",
+      "summary": [
+        "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+        "China vows measures against US laws to restrict AI chip exports",
+        "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+        "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+        "Quoting Maciej Cegłowski"
+      ],
+      "developments": [
+        {
+          "headline": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+          "what_happened": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Rebecca Bellan (2026-12-21). OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T16:42:11+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "China vows measures against US laws to restrict AI chip exports",
+          "what_happened": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: BBC News (2026-12-21). China vows measures against US laws to restrict AI chip exports.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: World reporting with a direct topic overlap"
+          ],
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T15:54:41+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "what_happened": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sarah Perez (2026-12-21). AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T14:52:36+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+          "what_happened": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Aditya Mehta (2026-12-21). OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T14:34:10+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Quoting Maciej Cegłowski",
+          "what_happened": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Simon Willison’s Weblog (2026-12-19). Quoting Maciej Cegłowski.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Practitioner blog",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T21:53:24+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "what_happened": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Anthony Ha (2026-12-19). FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T20:43:28+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Quoting Hang Xu",
+          "what_happened": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Simon Willison’s Weblog (2026-12-18). Quoting Hang Xu.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Practitioner blog",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://simonwillison.net/2026/Dec/18/hang-xu/"
+          ],
+          "image": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp",
+          "images": [
+            "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T08:03:51+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "llm-openai-via-codex 0.1a1",
+          "what_happened": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Simon Willison’s Weblog (2026-12-18). llm-openai-via-codex 0.1a1.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Practitioner blog",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T07:10:13+00:00",
+          "coverage": "earlier"
+        }
+      ],
+      "monitoring": [],
+      "research": [],
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
+      "feed_errors": [
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+      ]
+    },
+    "space": {
+      "title": "SPACE | Daily Scientific Intelligence Briefing",
+      "status": "published",
+      "summary": [
+        "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+        "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+        "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+        "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+        "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)"
+      ],
+      "developments": [
+        {
+          "headline": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+          "what_happened": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jet Propulsion Laboratory (2026-12-21). NASA Odyssey’s Final Images of Mars Show Cratered Landscape. NASA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+          ],
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
+          "images": [
+            "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
+            "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
+            "https://www.nasa.gov/wp-content/uploads/2026/12/e1-pia26845-nasas-odyssey-mission-by-the-numbers.jpg?w=2048",
+            "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/beta-carinae/Roman-Beta-Carina-Thumb.jpg",
+            "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2024/07/pia26344-figa-2500x.jpg",
+            "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2024/03/pia24173-crop.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T16:36:57+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+          "what_happened": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: NASA (2026-12-21). NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"
+          ],
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1024&h=576&fit=clip",
+          "images": [
+            "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1024&h=576&fit=clip",
+            "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSWX9062M7YRWA8PD9P8JS.tif?w=2048&h=2048&fit=clip",
+            "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&h=1536&fit=clip",
+            "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/globular-clusters/Hubble_M30_potm2610a.jpg?w=1536&h=1536&fit=clip",
+            "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2005/02/STScI-01EVT8D2PRXPF512PH8C8DCXXM.tif?w=1536&h=1536&fit=clip",
+            "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2023/07/hubble-space-telescope-hst-6.jpg?w=1536&h=1536&fit=clip"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T15:00:28+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+          "what_happened": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: NASA (2026-12-21). APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
+          ],
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=1024&h=773&fit=clip",
+          "images": [
+            "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=1024&h=773&fit=clip",
+            "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T05:05:00+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+          "what_happened": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Mike Wall (2026-12-19). SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos). Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-2560-80.jpg",
+          "images": [
+            "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-2560-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-1200-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/mXztLGauWS2gNqnTZ5ey3C-1920-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-1920-80.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T17:45:09+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+          "what_happened": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Mike Wall (2026-12-19). SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos). Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-2560-80.jpg",
+          "images": [
+            "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-2560-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1200-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/3F2cT2N5DUnfiiPyGg2aYb-1920-80.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T15:07:51+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Future Moon Bases Could Look Like Ancient Pyramids",
+          "what_happened": "Popular media depictions of future lunar habitats show pristine metallic walls—sometimes they’re even painted white, which is a great visual contrast with the blackness of space behind them. Unfortunately, despite the awesome aesthetics, these lunar habitats suffer from one major flaw—you’d have to ship them from Earth, and that’s really really expensive. Space exploration experts know this, and have long focused on building whatever they possibly can from local resources, known as in-situ resource utilization....",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-19). Future Moon Bases Could Look Like Ancient Pyramids. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids"
+          ],
+          "image": "https://www.universetoday.com/article_images/Artistic_depiction_of_a_NASA_lunar_base_1_20261218_165558.jpg",
+          "images": [
+            "https://www.universetoday.com/article_images/Artistic_depiction_of_a_NASA_lunar_base_1_20261218_165558.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T12:33:01+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
+          "what_happened": "One day, far in the future, the Andromeda Galaxy is going to collide with our home, the Milky Way. It's one of the four horsemen of existential dread for many astronomy lovers, alongside the Sun’s predicted swallowing of the Earth, the eventual Heat Death of the Universe, and the chance of vacuum decay. But unlike those other eventualities, galactic collisions with the Milky Way have happened before, and a new study has revealed some juicy details about what it was like.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Scott Johnston, Scott Johnston (https://www.universetoday.com/authors/sajohnston1989) (2026-12-19). Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way"
+          ],
+          "image": "https://www.universetoday.com/article_images/firework_PR_option2_full_20261218_202423.png",
+          "images": [
+            "https://www.universetoday.com/article_images/firework_PR_option2_full_20261218_202423.png"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T01:21:05+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
+          "what_happened": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Hanneke Weitering (2026-12-18). On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/Esat5sKEjuLrt6V3vmMfGX-2560-80.jpg",
+          "images": [
+            "https://cdn.mos.cms.futurecdn.net/Esat5sKEjuLrt6V3vmMfGX-2560-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/Esat5sKEjuLrt6V3vmMfGX-1200-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/v2/w:1920,t:138,l:0,cw:2560,ch:1440,q:80/Esat5sKEjuLrt6V3vmMfGX.jpg",
+            "https://cdn.mos.cms.futurecdn.net/Esat5sKEjuLrt6V3vmMfGX-1920-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/sfiWevX4EiAwW4kDG3eySd-1920-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/8FB8fJS2MqctUVy8E4EwjX-1920-80.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T21:02:34+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+          "what_happened": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Daniel Boyette (2026-12-18). NASA-Supported Mission to Test Cryogenic Propellant Technologies. NASA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+          ],
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg",
+          "images": [
+            "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg",
+            "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048",
+            "https://www.nasa.gov/wp-content/uploads/2023/11/grc-2023-c-05543.jpg?w=1536",
+            "https://www.nasa.gov/wp-content/uploads/2023/07/deep-space-transport-wide.jpg?w=1536",
+            "https://www.nasa.gov/wp-content/uploads/2026/06/rtmd-3.jpg?w=1017",
+            "https://www.nasa.gov/wp-content/uploads/2022/12/nasa_technology1.png?w=1017"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T20:21:49+00:00",
+          "coverage": "earlier"
+        }
+      ],
+      "monitoring": [],
+      "research": [],
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Some supporting feeds did not load.",
+      "feed_errors": [
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+      ]
+    },
+    "technology": {
+      "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
         "Coinbase data breach exposes customer KYC verification information",
         "Nestlé data breach exposed information of 1 million accounts",
+        "“The answer is no”: What comes next after Americans voted against data centers?",
         "European railway operator Eurostar discloses data breach",
-        "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-        "CISA Adds Three Known Exploited Vulnerabilities to Catalog"
+        "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look"
       ],
       "developments": [
         {
@@ -28,6 +437,7 @@
             "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
           ],
           "image": "",
+          "images": [],
           "confidence": "Preliminary",
           "published_at": "2026-12-21T15:26:55+00:00",
           "coverage": "fresh"
@@ -46,8 +456,31 @@
             "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
           ],
           "image": "",
+          "images": [],
           "confidence": "Preliminary",
           "published_at": "2026-12-21T12:56:24+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "“The answer is no”: What comes next after Americans voted against data centers?",
+          "what_happened": "Big AI questions loom for 2027 after Americans beat back data centers.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Ashley Belanger (2026-12-21). “The answer is no”: What comes next after Americans voted against data centers?. Ars Technica.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
+          ],
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
+          "images": [
+            "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
+            "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-500x500.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T12:00:51+00:00",
           "coverage": "fresh"
         },
         {
@@ -64,9 +497,29 @@
             "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
           ],
           "image": "",
+          "images": [],
           "confidence": "Preliminary",
           "published_at": "2026-12-21T11:38:02+00:00",
           "coverage": "fresh"
+        },
+        {
+          "headline": "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
+          "what_happened": "The Dynatron A49 is a 4U cooler for AMD’s AM5 platform. This is one of those interesting ones because it means you can use it both for an AMD Ryzen system and an AMD EPYC 4004/4005 series platform. We bought one recently, and thought we would at least show it off since Ryzen/ EPYC 4000 […] The post Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look appeared first on ServeTheHome .",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: John Lee (2026-12-19). Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look. ServeTheHome.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-19T13:07:48+00:00",
+          "coverage": "earlier"
         },
         {
           "headline": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -82,6 +535,7 @@
             "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
           ],
           "image": "",
+          "images": [],
           "confidence": "Preliminary",
           "published_at": "2026-12-18T12:00:00+00:00",
           "coverage": "earlier"
@@ -100,448 +554,71 @@
             "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
           ],
           "image": "",
+          "images": [],
           "confidence": "Preliminary",
           "published_at": "2026-12-17T12:00:00+00:00",
           "coverage": "earlier"
+        },
+        {
+          "headline": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "what_happened": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability CVE-2024-25608 Liferay...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: CISA (2026-12-16). CISA Adds 22 Known Exploited Vulnerabilities to Catalog. CISA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Official security source",
+            "Selected for: CVE with reported active exploitation"
+          ],
+          "sources": [
+            "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-16T12:00:00+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+          "what_happened": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jeremiah Jasmin, Microsoft Security Research (2026-12-11). Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance. Microsoft.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Vendor publication",
+            "Selected for: CVE with reported active exploitation"
+          ],
+          "sources": [
+            "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+          ],
+          "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-20.webp",
+          "images": [
+            "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-20.webp",
+            "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-21.webp",
+            "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-22.webp",
+            "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-23.webp"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-11T21:40:18+00:00",
+          "coverage": "earlier"
         }
       ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
-    },
-    "ai": {
-      "title": "AI | News",
-      "status": "published",
-      "summary": [
-        "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-        "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-        "Quoting Maciej Cegłowski",
-        "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-        "Quoting Hang Xu"
-      ],
-      "developments": [
-        {
-          "headline": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-          "what_happened": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sarah Perez (2026-12-21). AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T14:52:36+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-          "what_happened": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Aditya Mehta (2026-12-21). OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T14:34:10+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Quoting Maciej Cegłowski",
-          "what_happened": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-19). Quoting Maciej Cegłowski.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T21:53:24+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "what_happened": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Anthony Ha (2026-12-19). FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
-          ],
-          "image": "",
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T20:43:28+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Quoting Hang Xu",
-          "what_happened": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-18). Quoting Hang Xu.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/18/hang-xu/"
-          ],
-          "image": "",
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T08:03:51+00:00",
-          "coverage": "earlier"
-        }
-      ],
-      "monitoring": [],
-      "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters.",
-      "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
-      ]
-    },
-    "technology": {
-      "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
-      "status": "published",
-      "summary": [
-        "“The answer is no”: What comes next after Americans voted against data centers?",
-        "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
-        "PBS station learned “important lessons” after losing access to 50TB of data",
-        "State Department takes systems offline amid cybersecurity investigation",
-        "Phison Pascari X201P 15.36TB U.2 NVMe SSD Review"
-      ],
-      "developments": [
-        {
-          "headline": "“The answer is no”: What comes next after Americans voted against data centers?",
-          "what_happened": "Big AI questions loom for 2027 after Americans beat back data centers.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Ashley Belanger (2026-12-21). “The answer is no”: What comes next after Americans voted against data centers?. Ars Technica.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T12:00:51+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
-          "what_happened": "The Dynatron A49 is a 4U cooler for AMD’s AM5 platform. This is one of those interesting ones because it means you can use it both for an AMD Ryzen system and an AMD EPYC 4004/4005 series platform. We bought one recently, and thought we would at least show it off since Ryzen/ EPYC 4000 […] The post Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look appeared first on ServeTheHome .",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: John Lee (2026-12-19). Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look. ServeTheHome.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T13:07:48+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "PBS station learned “important lessons” after losing access to 50TB of data",
-          "what_happened": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Scharon Harding (2026-12-18). PBS station learned “important lessons” after losing access to 50TB of data. Ars Technica.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T22:55:08+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "State Department takes systems offline amid cybersecurity investigation",
-          "what_happened": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Nick Indge (2026-12-18). State Department takes systems offline amid cybersecurity investigation. Ars Technica.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
-          ],
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T20:48:59+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Phison Pascari X201P 15.36TB U.2 NVMe SSD Review",
-          "what_happened": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance. The post Phison Pascari X201P 15.36TB U.2 NVMe SSD Review appeared first on ServeTheHome .",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Eric Smith (2026-12-15). Phison Pascari X201P 15.36TB U.2 NVMe SSD Review. ServeTheHome.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.servethehome.com/phison-pascari-x201p-15-36tb-u-2-nvme-ssd-review/"
-          ],
-          "image": "",
-          "confidence": "Preliminary",
-          "published_at": "2026-12-15T23:00:35+00:00",
-          "coverage": "earlier"
-        }
-      ],
-      "monitoring": [],
-      "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters.",
-      "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
-      ]
-    },
-    "space": {
-      "title": "SPACE | Daily Scientific Intelligence Briefing",
-      "status": "published",
-      "summary": [
-        "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-        "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-        "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-        "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-        "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
-      ],
-      "developments": [
-        {
-          "headline": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-          "what_happened": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: NASA (2026-12-21). NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T15:00:28+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-          "what_happened": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: NASA (2026-12-21). APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T05:05:00+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-          "what_happened": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Mike Wall (2026-12-19). SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos). Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T17:45:09+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-          "what_happened": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Mike Wall (2026-12-19). SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos). Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T15:07:51+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-          "what_happened": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Daniel Boyette (2026-12-18). NASA-Supported Mission to Test Cryogenic Propellant Technologies. NASA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
-          ],
-          "image": "",
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T20:21:49+00:00",
-          "coverage": "earlier"
-        }
-      ],
-      "monitoring": [],
-      "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates.",
-      "feed_errors": []
     },
     "world": {
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
-      "status": "published",
-      "summary": [
-        "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
-        "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
-        "EU and UK agree to suspend tariffs on each other’s EV exports",
-        "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
-        "The six bills Jess Wilson wants passed in Victoria before Christmas"
-      ],
-      "developments": [
-        {
-          "headline": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
-          "what_happened": "Rolling coverage of the latest economic and financial news UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze. The latest poll of the sector from the CBI shows that retail sales volumes fell over the last year, following a rebound in November. Continue reading...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Graeme Wearden (2026-12-21). Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T15:26:22+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
-          "what_happened": "PM says investigation under way as No 10 continues to play down rift over scrapping House of Lords Andy Burnham said his pledge to tackle homelessness “isn’t just for Christmas” but acknowledged some rough sleepers might stay on the streets “because you can’t force anybody to come inside”. As the Press Association reports, almost 6,000 rough sleepers had received at least one offer of a route off the streets by the end of November, new government data has shown. (See 9.29am .) This accounts for just under two...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Andrew Sparrow (2026-12-21). Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T15:19:59+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "EU and UK agree to suspend tariffs on each other’s EV exports",
-          "what_happened": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eating into European markets. A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Lisa O’Carroll Senior correspondent (2026-12-21). EU and UK agree to suspend tariffs on each other’s EV exports. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported official trade or policy action"
-          ],
-          "sources": [
-            "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"
-          ],
-          "image": "https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=140&quality=85&auto=format&fit=max&s=e1c43e646e7004ee5a7124a1c917cf57",
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T15:07:24+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
-          "what_happened": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Millions of people in Victoria, South Australia and Tasmania are facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates catastrophic bushfire conditions. South Australian fire authorities have mobilised 40 firefighting aircraft and the government is warning conditions could be the...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Graham Readfearn Environment and climate correspondent (2026-12-21). Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires"
-          ],
-          "image": "https://i.guim.co.uk/img/media/2b475cea8bda1aebf210ef6c447a91f1e4e8d93a/516_0_3859_3090/master/3859.jpg?width=140&quality=85&auto=format&fit=max&s=e9603d518507714cbb4ad8b76d61883c",
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T14:00:39+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-          "what_happened": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily news podcast As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”. In the final days before Christmas, her government will do just that, introducing six pieces of legislation to parliament and committing to working through to Christmas Eve to get...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Benita Kolovos Victorian state correspondent (2026-12-21). The six bills Jess Wilson wants passed in Victoria before Christmas. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax"
-          ],
-          "image": "https://i.guim.co.uk/img/media/f9f84fe68e7ec1cff2f5a73b2838dd34fb8f4b47/0_429_1598_1278/master/1598.jpg?width=140&quality=85&auto=format&fit=max&s=3e0e0454334d8e441ff1971fc92e790c",
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T14:00:38+00:00",
-          "coverage": "fresh"
-        }
-      ],
+      "status": "no_new_feed_items",
+      "summary": [],
+      "developments": [],
       "monitoring": [],
       "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Associated Press.",
+      "editorial_note": "No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened. Preferred feeds unavailable: Associated Press.",
       "feed_errors": [
         "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
