@@ -1,4 +1,26 @@
-
-:root{color-scheme:dark;--bg:#0e1420;--fg:#eaf1fa;--dim:#aab8cb;--line:#2c394b;--accent:#7ce1ce}
-@media(prefers-color-scheme:light){:root{color-scheme:light;--bg:#fafbfd;--fg:#1a2637;--dim:#4c5c70;--line:#d5dfea;--accent:#086e62}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif}main{max-width:780px;margin:auto;padding:12px 16px 36px}header,.tools,nav,.meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:17px;letter-spacing:.13em;margin:0}nav{margin-top:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}button{font:inherit;font-size:13px;background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:5px 9px;cursor:pointer}button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}button:disabled{opacity:.65;cursor:wait}a{color:var(--accent);overflow-wrap:anywhere}a:hover{text-decoration:underline}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}#updated,#status,.meta,details{color:var(--dim);font-size:12px}#status{margin:10px 0}#status:empty{display:none}section h2{font-size:13px;color:var(--dim);margin:14px 0 0}article{padding:12px 0;border-bottom:1px solid var(--line)}article h3{margin:0;font-size:17px;line-height:1.35}article h3 a{text-decoration:none}article p{margin:5px 0;font-size:14px;overflow-wrap:anywhere}summary{cursor:pointer;width:fit-content}details{margin-top:5px}details p{font-size:12px}details ul{padding-left:18px;margin:4px 0}.meta{margin-top:4px}.empty{color:var(--dim);font-size:13px}
+:root{color-scheme:dark;--bg:#101521;--fg:#edf2fa;--dim:#a9b7cb;--line:#2c394e;--accent:#82d9c2;
+--space:#c4b5fd;--technology:#93c5fd;--ai:#f0abda;--cybersecurity:#f6c487;--world:#9ce2b7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:1.25rem 1.1rem 3rem}
+header{border-bottom:1px solid var(--line);padding-bottom:.9rem;margin-bottom:.5rem}
+h1{font-size:1.05rem;letter-spacing:.18em;margin:0}
+#updated,#status,.meta,figcaption{color:var(--dim);font-size:.85rem;margin:.25rem 0 0}
+#status:empty{display:none}
+article{padding:1.6rem 0;border-bottom:1px solid var(--line)}
+.topic{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.topic.space{color:var(--space)}.topic.technology{color:var(--technology)}.topic.ai{color:var(--ai)}
+.topic.cybersecurity{color:var(--cybersecurity)}.topic.world{color:var(--world)}
+h2{font-size:1.2rem;line-height:1.35;margin:.3rem 0 .35rem}
+h2 a{color:var(--fg);text-decoration:none}
+h2 a:hover,h2 a:focus-visible{text-decoration:underline;text-underline-offset:.15em}
+figure{margin:.9rem 0 .2rem}
+figure img{display:block;width:100%;max-height:340px;object-fit:cover;border-radius:10px;background:#192233}
+p.summary{margin:.75rem 0 .5rem}
+a.read{color:var(--accent);font-size:.92rem;font-weight:600;text-decoration:none;display:inline-block;padding:.35rem 0}
+a.read:hover,a.read:focus-visible{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+footer{text-align:center;padding-top:1.5rem}
+button{font:inherit;font-size:.9rem;color:var(--accent);background:#192233;border:1px solid #64748b;border-radius:8px;padding:.6rem 1.1rem;min-height:44px;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+@media (max-width:480px){body{font-size:16px}h2{font-size:1.1rem}figure img{max-height:240px}}
