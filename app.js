@@ -46,7 +46,6 @@ function firstSentence(raw) {
   }
   return sentences[0] || text;
 }
-  }
   function ago(iso) {
     const d = new Date(iso);
     if (Number.isNaN(d.getTime())) return '';
