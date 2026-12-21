@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T19:08:37.786594+00:00",
-  "window_start": "2026-12-19T19:08:37.786594+00:00",
-  "window_end": "2026-12-20T19:08:37.786594+00:00",
+  "generated_at": "2026-12-21T10:14:40.557749+00:00",
+  "window_start": "2026-12-20T10:14:40.557749+00:00",
+  "window_end": "2026-12-21T10:14:40.557749+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -222,7 +222,7 @@
         "PBS station learned “important lessons” after losing access to 50TB of data",
         "State Department takes systems offline amid cybersecurity investigation",
         "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-        "India’s deep tech ambitions collide with its VCs’ risk appetite"
+        "Phison Pascari X201P 15.36TB U.2 NVMe SSD Review"
       ],
       "developments": [
         {
@@ -297,20 +297,20 @@
           "coverage": "earlier"
         },
         {
-          "headline": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-          "what_happened": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+          "headline": "Phison Pascari X201P 15.36TB U.2 NVMe SSD Review",
+          "what_happened": "Today, we are taking a look at Phison's latest-generation data center drive, the Pascari X201P. Based around Phison's X2 controller and SK hynix's V9 NAND, the drive delivers tremendous mixed-workload performance. The post Phison Pascari X201P 15.36TB U.2 NVMe SSD Review appeared first on ServeTheHome .",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Jagmeet Singh (2026-12-18). India’s deep tech ambitions collide with its VCs’ risk appetite. TechCrunch.",
+            "Citation: Eric Smith (2026-12-15). Phison Pascari X201P 15.36TB U.2 NVMe SSD Review. ServeTheHome.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+            "https://www.servethehome.com/phison-pascari-x201p-15-36tb-u-2-nvme-ssd-review/"
           ],
           "confidence": "Preliminary",
-          "published_at": "2026-12-18T01:02:00+00:00",
+          "published_at": "2026-12-15T23:00:35+00:00",
           "coverage": "earlier"
         }
       ],
@@ -325,13 +325,30 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
         "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
         "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
         "Future Moon Bases Could Look Like Ancient Pyramids",
-        "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
         "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
       ],
       "developments": [
+        {
+          "headline": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+          "what_happened": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: NASA (2026-12-21). APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T05:05:00+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
           "what_happened": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
@@ -387,23 +404,6 @@
           "coverage": "saved"
         },
         {
-          "headline": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way",
-          "what_happened": "One day, far in the future, the Andromeda Galaxy is going to collide with our home, the Milky Way. It's one of the four horsemen of existential dread for many astronomy lovers, alongside the Sun’s predicted swallowing of the Earth, the eventual Heat Death of the Universe, and the chance of vacuum decay. But unlike those other eventualities, galactic collisions with the Milky Way have happened before, and a new study has revealed some juicy details about what it was like.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Scott Johnston, Scott Johnston (https://www.universetoday.com/authors/sajohnston1989) (2026-12-19). Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T01:21:05+00:00",
-          "coverage": "earlier"
-        },
-        {
           "headline": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
           "what_happened": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -430,13 +430,64 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
+        "Escalating US threats against Cuba raise fears of surprise attack",
+        "Burnham welcomes figures showing 75% rise in accommodation offers to rough sleepers by end of November – UK politics live",
+        "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
         "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-        "Trump claims US report on election fraud and foreign interference submitted",
-        "Eisenkot condemns violence at rightwing protests in Israel as 29 police injured",
-        "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-        "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case"
+        "Trump claims US report on election fraud and foreign interference submitted"
       ],
       "developments": [
+        {
+          "headline": "Escalating US threats against Cuba raise fears of surprise attack",
+          "what_happened": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday season modelled on the raid in January to topple Venezuela’s Nicolás Maduro. The US is sending hundreds of troops including marines to Guantánamo Bay for training exercises, defence officials confirmed last week, positioning forces for...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Andrew Roth in Washington (2026-12-21). Escalating US threats against Cuba raise fears of surprise attack. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T10:00:31+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Burnham welcomes figures showing 75% rise in accommodation offers to rough sleepers by end of November – UK politics live",
+          "what_happened": "Government ‘confident’ they will be able to provide all rough sleepers with an offer of a route off the street by Christmas Rough sleeping is only one form of homelessness. Figures published by the charity Shelter earlier this month show that there are more than 400,000 people homeless in England when you take into account people living in temporary accommodation. Rough sleepers account for about just 1% of this total. As Ashley Cowburn reports in a story for the Mirror, homelessness charities have written to...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Andrew Sparrow (2026-12-21). Burnham welcomes figures showing 75% rise in accommodation offers to rough sleepers by end of November – UK politics live. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T09:59:36+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+          "what_happened": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament. Battling Melbourne’s sharp summer sun, holding signs and draped in Aboriginal flags, they packed Spring Street – stretching from Collins Street to La Trobe Street – their voices rising in protest. Inside, the new premier, Jess Wilson, was taking part in the...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Cait Kelly and Benita Kolovos (2026-12-21). Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported official trade or policy action"
+          ],
+          "sources": [
+            "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T04:07:50+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
           "what_happened": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
@@ -445,14 +496,15 @@
             "Citation: BBC News (2026-12-20). Hezbollah supporters protest in Beirut amid stand-off with Lebanese government.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-20T16:23:27+00:00",
-          "coverage": "fresh"
+          "coverage": "saved"
         },
         {
           "headline": "Trump claims US report on election fraud and foreign interference submitted",
@@ -462,67 +514,14 @@
             "Citation: Guardian staff (2026-12-20). Trump claims US report on election fraud and foreign interference submitted. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Additional world reporting",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-20T16:10:12+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Eisenkot condemns violence at rightwing protests in Israel as 29 police injured",
-          "what_happened": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. “We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue reading...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Staff and agencies (2026-12-20). Eisenkot condemns violence at rightwing protests in Israel as 29 police injured. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-20T08:58:49+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-          "what_happened": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Rebecca Ratcliffe (2026-12-20). Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-20T06:00:59+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
-          "what_happened": "Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in poverty Federal prosecutors charged a church leader who called himself “New Age Moses” in a $3.3m wire fraud case on Friday, alleging that he spent congregant and donor money on personal expenses, including a $15,000 monthly rent, Tesla vehicles, concert tickets, Las Vegas hotel rooms and expensive restaurants. Matthew Louis Wirgler, 55, is accused of pressuring congregants to donate and live in poverty...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Edward Helmore (2026-12-19). California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T16:50:19+00:00",
           "coverage": "saved"
         }
       ],
