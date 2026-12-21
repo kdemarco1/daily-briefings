@@ -29,3 +29,64 @@ footer{text-align:center;padding-top:1.5rem}
 button{font:inherit;font-size:.9rem;color:var(--accent);background:#192233;border:1px solid #64748b;border-radius:8px;padding:.6rem 1.1rem;min-height:44px;cursor:pointer}
 button:disabled{opacity:.6;cursor:wait}
 @media (max-width:480px){body{font-size:16px}h2{font-size:1.1rem}}
+/* Append to the existing stylesheet. Scoped rules keep the current page controls. */
+:root {
+  color-scheme: dark;
+  --reading-text: #e9eef6;
+  --reading-muted: #b0bed1;
+  --reading-link: #8ae1ce;
+}
+body {
+  background: #101521;
+  color: var(--reading-text);
+  font-family: system-ui, sans-serif;
+}
+#feed {
+  width: min(100%, 48rem);
+  margin-inline: auto;
+  text-align: start;
+}
+#feed article {
+  display: block;
+  padding: clamp(1.25rem, 3vw, 2rem) 0;
+  margin: 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #344155;
+}
+#feed .topic {
+  display: block;
+  font: 700 .75rem/1.4 system-ui, sans-serif;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+#feed h2 {
+  margin: .4rem 0;
+  font: 670 clamp(1.3rem, 1rem + 1vw, 1.8rem)/1.23 system-ui, sans-serif;
+  letter-spacing: -.025em;
+  text-wrap: pretty;
+}
+#feed h2 a { color: #f4f6fb; text-decoration: none; }
+#feed .meta { margin: .45rem 0 .85rem; color: var(--reading-muted); font-size: .875rem; }
+#feed .summary {
+  margin: .8rem 0;
+  max-width: 66ch;
+  color: var(--reading-text);
+  font: 400 1.0625rem/1.65 system-ui, sans-serif;
+}
+#feed .read { color: var(--reading-link); font-weight: 600; }
+#feed a:hover { text-decoration: underline; text-underline-offset: .18em; }
+#feed a:focus-visible { outline: 2px solid var(--reading-link); outline-offset: 4px; }
+#feed figure { margin: 1rem 0; padding: 0; background: transparent; }
+#feed figure img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: min(65vh, 32rem);
+  margin-inline: auto;
+  object-fit: contain;
+  border-radius: .6rem;
+}
+#feed figcaption { color: var(--reading-muted); font-size: .8rem; margin-top: .4rem; }
+
