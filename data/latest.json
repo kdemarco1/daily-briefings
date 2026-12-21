@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T15:44:03.023096+00:00",
-  "window_start": "2026-12-20T15:44:03.023096+00:00",
-  "window_end": "2026-12-21T15:44:03.023096+00:00",
+  "generated_at": "2026-12-21T15:45:40.542524+00:00",
+  "window_start": "2026-12-20T15:45:40.542524+00:00",
+  "window_end": "2026-12-21T15:45:40.542524+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -27,6 +27,7 @@
           "sources": [
             "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
           ],
+          "image": "",
           "confidence": "Preliminary",
           "published_at": "2026-12-21T15:26:55+00:00",
           "coverage": "fresh"
@@ -44,6 +45,7 @@
           "sources": [
             "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
           ],
+          "image": "",
           "confidence": "Preliminary",
           "published_at": "2026-12-21T12:56:24+00:00",
           "coverage": "fresh"
@@ -61,6 +63,7 @@
           "sources": [
             "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
           ],
+          "image": "",
           "confidence": "Preliminary",
           "published_at": "2026-12-21T11:38:02+00:00",
           "coverage": "fresh"
@@ -78,6 +81,7 @@
           "sources": [
             "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
           ],
+          "image": "",
           "confidence": "Preliminary",
           "published_at": "2026-12-18T12:00:00+00:00",
           "coverage": "earlier"
@@ -95,6 +99,7 @@
           "sources": [
             "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
           ],
+          "image": "",
           "confidence": "Preliminary",
           "published_at": "2026-12-18T10:20:40+00:00",
           "coverage": "earlier"
@@ -185,6 +190,7 @@
           "sources": [
             "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
           ],
+          "image": "",
           "confidence": "Preliminary",
           "published_at": "2026-12-19T20:43:28+00:00",
           "coverage": "earlier"
@@ -202,6 +208,7 @@
           "sources": [
             "https://simonwillison.net/2026/Dec/18/hang-xu/"
           ],
+          "image": "",
           "confidence": "Preliminary",
           "published_at": "2026-12-18T08:03:51+00:00",
           "coverage": "earlier"
@@ -292,6 +299,7 @@
           "sources": [
             "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
           ],
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg",
           "confidence": "Preliminary",
           "published_at": "2026-12-18T20:48:59+00:00",
           "coverage": "earlier"
@@ -309,6 +317,7 @@
           "sources": [
             "https://www.servethehome.com/phison-pascari-x201p-15-36tb-u-2-nvme-ssd-review/"
           ],
+          "image": "",
           "confidence": "Preliminary",
           "published_at": "2026-12-15T23:00:35+00:00",
           "coverage": "earlier"
@@ -399,6 +408,7 @@
           "sources": [
             "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
           ],
+          "image": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
           "confidence": "Preliminary",
           "published_at": "2026-12-19T15:07:51+00:00",
           "coverage": "earlier"
@@ -416,6 +426,7 @@
           "sources": [
             "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
           ],
+          "image": "",
           "confidence": "Preliminary",
           "published_at": "2026-12-18T20:21:49+00:00",
           "coverage": "earlier"
@@ -486,6 +497,7 @@
           "sources": [
             "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"
           ],
+          "image": "https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=140&quality=85&auto=format&fit=max&s=e1c43e646e7004ee5a7124a1c917cf57",
           "confidence": "Preliminary",
           "published_at": "2026-12-21T15:07:24+00:00",
           "coverage": "fresh"
@@ -503,6 +515,7 @@
           "sources": [
             "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires"
           ],
+          "image": "https://i.guim.co.uk/img/media/2b475cea8bda1aebf210ef6c447a91f1e4e8d93a/516_0_3859_3090/master/3859.jpg?width=140&quality=85&auto=format&fit=max&s=e9603d518507714cbb4ad8b76d61883c",
           "confidence": "Preliminary",
           "published_at": "2026-12-21T14:00:39+00:00",
           "coverage": "fresh"
@@ -520,6 +533,7 @@
           "sources": [
             "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax"
           ],
+          "image": "https://i.guim.co.uk/img/media/f9f84fe68e7ec1cff2f5a73b2838dd34fb8f4b47/0_429_1598_1278/master/1598.jpg?width=140&quality=85&auto=format&fit=max&s=3e0e0454334d8e441ff1971fc92e790c",
           "confidence": "Preliminary",
           "published_at": "2026-12-21T14:00:38+00:00",
           "coverage": "fresh"
