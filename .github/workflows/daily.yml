@@ -1,5 +1,7 @@
 name: Generate and publish daily briefings
 on:
+  push:
+    branches: [main]
   schedule:
     - cron: '0 8,20 * * *'
       timezone: 'America/Denver'
