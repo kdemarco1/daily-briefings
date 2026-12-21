@@ -17,18 +17,35 @@
     try { const u = new URL(value); return u.protocol === 'https:' || u.protocol === 'http:' ? u : null; }
     catch { return null; }
   }
-  function firstSentence(raw) {
-    const text = String(raw || '').replace(/\s+/g, ' ').trim();
-    for (let i = 0; i < text.length; i++) {
-      const ch = text[i];
-      if (ch !== '.' && ch !== '!' && ch !== '?') continue;
-      if (text[i + 1] !== undefined && text[i + 1] !== ' ') continue;
-      const word = text.slice(0, i).split(' ').pop().toLowerCase();
-      if (ch === '.' && (ABBR.has(word) || word.length === 1 || /^\d+$/.test(word))) continue;
-      const s = text.slice(0, i + 1);
-      if (s.length >= 40) return s;
+function firstSentence(raw) {
+  const text = String(raw || '').replace(/\s+/g, ' ').trim();
+  const sentences = [];
+  let start = 0;
+
+  for (const match of text.matchAll(/([.!?])["'”’)]*(?=\s|$)/g)) {
+    const end = match.index + match[0].length;
+    const before = text.slice(start, match.index).trimEnd();
+    const word = before.split(/\s+/).pop()?.replace(/^[("'“‘]+/, '').toLowerCase();
+
+    if (match[1] === '.' &&
+        (ABBR.has(word) || /^[a-z]$/i.test(word) || text[match.index - 1] === '.')) {
+      continue;
     }
-    return text.length <= 220 ? text : text.slice(0, 220).replace(/\s+\S*$/, '') + '…';
+
+    const sentence = text.slice(start, end).trim();
+    start = end;
+    if (!sentence || /^(?:read more|click here|watch now|here['’]s (?:what|how|why))\b/i.test(sentence)) {
+      continue;
+    }
+    sentences.push(sentence);
+    if (sentences.length === 2) break;
+  }
+
+  if (sentences.length === 2 && sentences.join(' ').length <= 320) {
+    return sentences.join(' ');
+  }
+  return sentences[0] || text;
+}
   }
   function ago(iso) {
     const d = new Date(iso);
@@ -68,6 +85,13 @@
     if (img && img.protocol === 'https:') {
       const fig = el('figure'); const pic = el('img');
       pic.src = img.href; pic.alt = ''; pic.loading = 'lazy'; pic.decoding = 'async'; pic.referrerPolicy = 'no-referrer';
+      pic.addEventListener('load', () => {
+  if (pic.naturalWidth < 400) {
+    fig.remove();
+    return;
+  }
+  pic.style.maxWidth = `${Math.floor(pic.naturalWidth / 1.5)}px`;
+}, { once: true });
       pic.addEventListener('error', () => fig.remove(), { once: true });
       fig.append(pic, el('figcaption', 'Image: ' + host)); art.append(fig);
     }
