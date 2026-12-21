@@ -15,7 +15,12 @@ h2{font-size:1.2rem;line-height:1.35;margin:.3rem 0 .35rem}
 h2 a{color:var(--fg);text-decoration:none}
 h2 a:hover,h2 a:focus-visible{text-decoration:underline;text-underline-offset:.15em}
 figure{margin:.9rem 0 .2rem}
-figure img{display:block;width:100%;max-height:340px;object-fit:cover;border-radius:10px;background:#192233}
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
 p.summary{margin:.75rem 0 .5rem}
 a.read{color:var(--accent);font-size:.92rem;font-weight:600;text-decoration:none;display:inline-block;padding:.35rem 0}
 a.read:hover,a.read:focus-visible{text-decoration:underline}
@@ -23,4 +28,4 @@ a.read:hover,a.read:focus-visible{text-decoration:underline}
 footer{text-align:center;padding-top:1.5rem}
 button{font:inherit;font-size:.9rem;color:var(--accent);background:#192233;border:1px solid #64748b;border-radius:8px;padding:.6rem 1.1rem;min-height:44px;cursor:pointer}
 button:disabled{opacity:.6;cursor:wait}
-@media (max-width:480px){body{font-size:16px}h2{font-size:1.1rem}figure img{max-height:240px}}
+@media (max-width:480px){body{font-size:16px}h2{font-size:1.1rem}}
