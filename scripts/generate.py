@@ -210,6 +210,22 @@ def attribution(entry):
         if name and name not in names: names.append(name)
     return names
 
+def image_for(el):
+    """Return a publisher-supplied https image for a feed item, if one exists."""
+    for child in el.iter():
+        tag = lname(child.tag)
+        url = child.get('url') or child.get('href') or ''
+        kind = (child.get('type') or child.get('medium') or '').lower()
+        if tag in ('content', 'thumbnail', 'enclosure') and url.startswith('https://'):
+            if tag == 'thumbnail' or 'image' in kind or re.search(r'\.(jpe?g|png|webp|gif)(\?|$)', url, re.I):
+                return url
+    for name in ('encoded', 'description', 'summary', 'content'):
+        for child in el:
+            if lname(child.tag) == name:
+                found = re.search(r'<imghttps://[^"\']+', ''.join(child.itertext()), re.I)
+                if found:
+                    return html.unescape(found.group(1))
+    return ''
 
 def collect(feed, start, end):
     req = Request(feed, headers={'User-Agent':'SIGNAL-RSS/2.0','Accept':'application/rss+xml, application/atom+xml, application/xml, text/xml, */*'})
@@ -235,7 +251,7 @@ def collect(feed, start, end):
         if not canonical(url) or not urlsplit(url).path.strip('/'): continue
         out.append(dict(title=title, url=url, published=published,
                         excerpt=text(el,'description','summary','encoded','content')[:1400],
-                        org=org, kind=kind, weight=weight, authors=attribution(el), doi=doi_for(el,url),
+                        org=org, kind=kind, weight=weight, authors=attribution(el), doi=doi_for(el,url), image=image_for(el),
                         venue=text(el,'publicationName','journalTitle') or org))
     return out
 
@@ -418,7 +434,7 @@ def development(i):
     return {'headline':i['title'], 'what_happened':excerpt or 'The feed supplied a headline only. Open the source for details.',
             'why_it_matters':note, 'key_details':['Citation: '+citation,'Date basis: feed publication date (UTC).',
             'Source type: '+i['kind'],'Selected for: '+i['selection_reason']],
-            'sources':links, 'confidence':'Preliminary'}
+            'sources':links, 'image':i.get('image',''), 'confidence':'Preliminary'}
 
 
 def main():
