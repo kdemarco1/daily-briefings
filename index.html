@@ -7,6 +7,116 @@
   <title>Daily Briefings</title>
   <link rel="stylesheet" href="style.css?v=feed1">
   <script src="app.js?v=feed1" defer></script>
+  <style>
+  .theme-control {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    margin-block: .35rem .65rem;
+    color: #b0bed1;
+    font: 500 .875rem/1.4 system-ui, sans-serif;
+  }
+
+  .theme-control select {
+    color-scheme: dark;
+    padding: .3rem .5rem;
+    border: 1px solid #64748b;
+    border-radius: .4rem;
+    background: #192233;
+    color: #edf2fa;
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .theme-control select:focus-visible {
+    outline: 2px solid #82d9c2;
+    outline-offset: 3px;
+  }
+
+  html[data-theme="light"] {
+    color-scheme: light;
+    --reading-text: #202b36;
+    --reading-muted: #526170;
+    --reading-link: #006653;
+    background: #faf9f6;
+    color: var(--reading-text);
+  }
+
+  html[data-theme="light"] body,
+  html[data-theme="light"] :is(header, main, footer, #feed, #feed article) {
+    background: #faf9f6;
+    color: var(--reading-text);
+    border-color: #ccd3d8;
+  }
+
+  html[data-theme="light"] h1,
+  html[data-theme="light"] #feed h2 a {
+    color: #172332;
+  }
+
+  html[data-theme="light"] #feed .summary {
+    color: var(--reading-text);
+  }
+
+  html[data-theme="light"] :is(#updated, #status, #visit-counts, .theme-control),
+  html[data-theme="light"] #feed :is(.meta, figcaption) {
+    color: var(--reading-muted);
+  }
+
+  html[data-theme="light"] #feed :is(.read, .meta a) {
+    color: var(--reading-link);
+  }
+
+  html[data-theme="light"] #feed .topic.space         { color: #64449a; }
+  html[data-theme="light"] #feed .topic.ai            { color: #92386e; }
+  html[data-theme="light"] #feed .topic.technology    { color: #285c98; }
+  html[data-theme="light"] #feed .topic.cybersecurity { color: #8a4c12; }
+  html[data-theme="light"] #feed .topic.world         { color: #28694c; }
+
+  html[data-theme="light"] :is(.theme-control select, #refresh) {
+    color-scheme: light;
+    background: #fff;
+    color: #202b36;
+    border-color: #788694;
+  }
+
+  html[data-theme="light"] :is(a, button, select):focus-visible {
+    outline: 2px solid #006653;
+    outline-offset: 3px;
+  }
+</style>
+
+<script>
+  (() => {
+    const key = 'daily-briefings:theme';
+    const root = document.documentElement;
+    let theme = 'dark';
+
+    try {
+      if (localStorage.getItem(key) === 'light') theme = 'light';
+    } catch {
+      // Dark remains the default when browser storage is unavailable.
+    }
+
+    // Apply the saved colors before the article feed appears.
+    root.dataset.theme = theme;
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const selector = document.getElementById('reader-theme');
+      if (!selector) return;
+
+      selector.value = root.dataset.theme;
+      selector.addEventListener('change', () => {
+        root.dataset.theme = selector.value;
+        try {
+          localStorage.setItem(key, selector.value);
+        } catch {
+          // Switching still works for the current page.
+        }
+      });
+    });
+  })();
+</script>
 </head>
 <body>
   <main>
