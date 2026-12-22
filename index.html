@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
-  <title>Daily Briefings</title>
+  <meta name="theme-color" content="#101521">
+  <title>Kris' Daily Briefings</title>
 
   <script>
+    // Apply the saved theme before the page draws (dark is the default).
     try {
       if (localStorage.getItem('daily-briefings:theme') === 'light') {
         document.documentElement.dataset.theme = 'light';
@@ -16,60 +18,40 @@
     }
   </script>
 
-  <link rel="stylesheet" href="./style.css?v=themes1">
-  <script src="./app.js" defer></script>
+  <link rel="stylesheet" href="./style.css?v=grid3">
+  <script src="./app.js?v=grid3" defer></script>
 </head>
 
 <body>
   <main class="briefings-page">
     <header class="briefings-header">
       <div>
-        <h1>Daily Briefings</h1>
+        <h1>Kris' Daily Briefings</h1>
         <p id="updated"></p>
       </div>
 
-      <div class="reader-controls">
+      <div class="tools reader-controls">
         <button type="button" id="reader-theme">
           <span class="theme-symbol dark-label" aria-hidden="true">☾</span>
           <span class="dark-label">Dark</span>
           <span class="theme-symbol light-label" aria-hidden="true">☀</span>
           <span class="light-label">Light</span>
         </button>
+        <button type="button" id="saved-toggle" aria-pressed="false">☆ Saved</button>
         <button type="button" id="refresh">Refresh</button>
       </div>
     </header>
 
     <p id="status" role="status">Loading articles…</p>
-    <section id="feed" aria-label="Latest articles"></section>
+
+    <section id="top" aria-labelledby="top-title" hidden>
+      <h2 id="top-title">Top stories</h2>
+      <ol id="top-list"></ol>
+    </section>
+
+    <section aria-label="Latest articles">
+      <div id="feed"></div>
+    </section>
   </main>
-
-  <script>
-    (() => {
-      const button = document.getElementById('reader-theme');
-      const root = document.documentElement;
-
-      function updateLabel() {
-        const label = root.dataset.theme === 'dark'
-          ? 'Dark mode. Switch to light mode'
-          : 'Light mode. Switch to dark mode';
-
-        button.setAttribute('aria-label', label);
-        button.title = label;
-      }
-
-      updateLabel();
-
-      button.addEventListener('click', () => {
-        root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-        updateLabel();
-
-        try {
-          localStorage.setItem('daily-briefings:theme', root.dataset.theme);
-        } catch {
-          // The selected theme still works for this visit.
-        }
-      });
-    })();
-  </script>
 </body>
 </html>
