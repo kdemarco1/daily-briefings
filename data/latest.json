@@ -1,25 +1,143 @@
 {
-  "generated_at": "2026-12-21T17:04:06.073410+00:00",
-  "window_start": "2026-12-20T17:04:06.073410+00:00",
-  "window_end": "2026-12-21T17:04:06.073410+00:00",
+  "generated_at": "2026-12-22T15:16:57.061433+00:00",
+  "window_start": "2026-12-21T15:16:57.061433+00:00",
+  "window_end": "2026-12-22T15:16:57.061433+00:00",
   "briefings": {
     "ai": {
       "title": "AI | News",
       "status": "published",
       "summary": [
-        "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-        "China vows measures against US laws to restrict AI chip exports",
-        "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-        "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-        "Quoting Maciej Cegłowski"
+        "China and EU criticise US move to restrict AI chip exports",
+        "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
       ],
       "developments": [
         {
-          "headline": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+          "headline": "China and EU criticise US move to restrict AI chip exports",
+          "what_happened": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: BBC News (2026-12-22). China and EU criticise US move to restrict AI chip exports.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: World reporting with a direct topic overlap"
+          ],
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-22T14:38:28+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+          "what_happened": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jagmeet Singh (2026-12-22). Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported court, regulatory, or enforcement action"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-22T13:33:18+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "what_happened": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Simon Willison’s Weblog (2026-12-21). Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Practitioner blog",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+          ],
+          "image": "https://static.simonwillison.net/static/2026/claude-audio.webp",
+          "images": [
+            "https://static.simonwillison.net/static/2026/claude-audio.webp",
+            "https://static.simonwillison.net/static/2026/sonnet-max.webp",
+            "https://static.simonwillison.net/static/2026/opus-max.webp"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T23:47:39+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "what_happened": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Tim Fernholz (2026-12-21). OpenAI is loosening restrictions on its models for cybersecurity pros. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T21:35:40+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "what_happened": "Pricing will remain the same for both models.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Russell Brandom (2026-12-21). Anthropic releases new Sonnet and Opus models with enhanced 3D skills. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported AI model, product, or developer-tool release"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T19:30:00+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "what_happened": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Tim Fernholz (2026-12-21). OpenAI wants partners for GPT-Ada, a powerful unreleased AI model. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T18:05:35+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
           "what_happened": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Rebecca Bellan (2026-12-21). OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence. TechCrunch.",
+            "Citation: Rebecca Bellan (2026-12-21). OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional AI reporting"
@@ -41,7 +159,8 @@
             "Citation: BBC News (2026-12-21). China vows measures against US laws to restrict AI chip exports.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: World reporting with a direct topic overlap"
+            "Selected for: World reporting with a direct topic overlap",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
             "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
@@ -50,123 +169,7 @@
           "images": [],
           "confidence": "Preliminary",
           "published_at": "2026-12-21T15:54:41+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-          "what_happened": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sarah Perez (2026-12-21). AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T14:52:36+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-          "what_happened": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Aditya Mehta (2026-12-21). OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T14:34:10+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Quoting Maciej Cegłowski",
-          "what_happened": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-19). Quoting Maciej Cegłowski.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T21:53:24+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "what_happened": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Anthony Ha (2026-12-19). FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T20:43:28+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Quoting Hang Xu",
-          "what_happened": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-18). Quoting Hang Xu.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/18/hang-xu/"
-          ],
-          "image": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp",
-          "images": [
-            "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T08:03:51+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "llm-openai-via-codex 0.1a1",
-          "what_happened": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-18). llm-openai-via-codex 0.1a1.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T07:10:13+00:00",
-          "coverage": "earlier"
+          "coverage": "saved"
         }
       ],
       "monitoring": [],
@@ -181,13 +184,194 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
-        "What's the real story behind the infamous 'Face on Mars'?",
-        "Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule",
-        "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-        "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-        "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy"
+        "This newly discovered ancient star is a mysterious Christmas present for astronomers",
+        "SpaceX successfully catches booster after Starship rocket launch",
+        "NASA Awards Contracts to Expand Moon Base Development",
+        "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+        "NASA Looks Ahead to Moon Base Mission Control"
       ],
       "developments": [
+        {
+          "headline": "This newly discovered ancient star is a mysterious Christmas present for astronomers",
+          "what_happened": "Astronomers have been given a mystery Christmas present to unwrap, in the form of a newly detected ancient star that could reveal how the first stars were born and how the universe evolved.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Robert Lea (2026-12-22). This newly discovered ancient star is a mysterious Christmas present for astronomers. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/XEwP5QbJBhnDN2WVe9Dik6-2000-80.png",
+          "images": [
+            "https://cdn.mos.cms.futurecdn.net/XEwP5QbJBhnDN2WVe9Dik6-2000-80.png",
+            "https://cdn.mos.cms.futurecdn.net/XEwP5QbJBhnDN2WVe9Dik6-1200-80.png",
+            "https://cdn.mos.cms.futurecdn.net/XEwP5QbJBhnDN2WVe9Dik6-1920-80.png",
+            "https://cdn.mos.cms.futurecdn.net/tWzyD4wstdX9FaaNgB2NQ8-1920-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/qCYT2kKBJwGZy3vBNwpJPf-1920-80.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-22T13:00:00+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "SpaceX successfully catches booster after Starship rocket launch",
+          "what_happened": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: BBC News (2026-12-21). SpaceX successfully catches booster after Starship rocket launch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: World reporting with a direct topic overlap"
+          ],
+          "sources": [
+            "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss"
+          ],
+          "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
+          "images": [
+            "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T22:13:31+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "NASA Awards Contracts to Expand Moon Base Development",
+          "what_happened": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jessica Taveau (2026-12-21). NASA Awards Contracts to Expand Moon Base Development. NASA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+          ],
+          "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
+          "images": [
+            "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
+            "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T22:06:50+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "what_happened": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Laura Aguiar (2026-12-21). NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers. NASA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
+          ],
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg",
+          "images": [
+            "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg",
+            "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T21:27:20+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "NASA Looks Ahead to Moon Base Mission Control",
+          "what_happened": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Briana R. Zamora (2026-12-21). NASA Looks Ahead to Moon Base Mission Control. NASA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
+          ],
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg",
+          "images": [
+            "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg",
+            "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg?w=2048"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T21:05:16+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
+          "what_happened": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Alan Boyle, Alan Boyle (https://www.universetoday.com/authors/cosmiclog) (2026-12-21). SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone"
+          ],
+          "image": "https://www.universetoday.com/article_images/starship3_20261221_214418.jpg",
+          "images": [
+            "https://www.universetoday.com/article_images/starship3_20261221_214418.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T20:35:00+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+          "what_happened": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: NASA (2026-12-21). NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
+          ],
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a011200/a011271/image1_original.jpg?w=1024&h=576&fit=clip",
+          "images": [
+            "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a011200/a011271/image1_original.jpg?w=1024&h=576&fit=clip",
+            "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T20:28:21+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
+          "what_happened": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Chelsea Gohd (2026-12-21). On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1417-80.jpg",
+          "images": [
+            "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1417-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1200-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/4pRFAqQGyfSEqUiTdKYXKD-1920-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/tXWYjwohK8W8eXrRsHkKQ8-1920-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/v2/w:1920,t:74,l:0,cw:1417,ch:797,q:80/DxLFj8k2yvVGxy8vyZaX8X.jpg",
+            "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1920-80.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T19:59:48+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "What's the real story behind the infamous 'Face on Mars'?",
           "what_happened": "In 1976, NASA's Viking 1 probe spotted what appeared to resemble a human face peering back at it from the surface of Mars. How did the popular legend gain so much traction?",
@@ -260,154 +444,11 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-21T16:36:57+00:00",
           "coverage": "fresh"
-        },
-        {
-          "headline": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-          "what_happened": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: NASA (2026-12-21). NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"
-          ],
-          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1024&h=576&fit=clip",
-          "images": [
-            "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1024&h=576&fit=clip",
-            "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSWX9062M7YRWA8PD9P8JS.tif?w=2048&h=2048&fit=clip",
-            "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&h=1536&fit=clip",
-            "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/globular-clusters/Hubble_M30_potm2610a.jpg?w=1536&h=1536&fit=clip",
-            "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2005/02/STScI-01EVT8D2PRXPF512PH8C8DCXXM.tif?w=1536&h=1536&fit=clip",
-            "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2023/07/hubble-space-telescope-hst-6.jpg?w=1536&h=1536&fit=clip"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T15:00:28+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-          "what_happened": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: NASA (2026-12-21). APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
-          ],
-          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=1024&h=773&fit=clip",
-          "images": [
-            "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=1024&h=773&fit=clip",
-            "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T05:05:00+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-          "what_happened": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Mike Wall (2026-12-19). SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos). Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-2560-80.jpg",
-          "images": [
-            "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-2560-80.jpg",
-            "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-1200-80.jpg",
-            "https://cdn.mos.cms.futurecdn.net/mXztLGauWS2gNqnTZ5ey3C-1920-80.jpg",
-            "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-1920-80.jpg"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T17:45:09+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-          "what_happened": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Mike Wall (2026-12-19). SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos). Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-2560-80.jpg",
-          "images": [
-            "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-2560-80.jpg",
-            "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1200-80.jpg",
-            "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
-            "https://cdn.mos.cms.futurecdn.net/3F2cT2N5DUnfiiPyGg2aYb-1920-80.jpg"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T15:07:51+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Future Moon Bases Could Look Like Ancient Pyramids",
-          "what_happened": "Popular media depictions of future lunar habitats show pristine metallic walls—sometimes they’re even painted white, which is a great visual contrast with the blackness of space behind them. Unfortunately, despite the awesome aesthetics, these lunar habitats suffer from one major flaw—you’d have to ship them from Earth, and that’s really really expensive. Space exploration experts know this, and have long focused on building whatever they possibly can from local resources, known as in-situ resource utilization....",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-19). Future Moon Bases Could Look Like Ancient Pyramids. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids"
-          ],
-          "image": "https://www.universetoday.com/article_images/Artistic_depiction_of_a_NASA_lunar_base_1_20261218_165558.jpg",
-          "images": [
-            "https://www.universetoday.com/article_images/Artistic_depiction_of_a_NASA_lunar_base_1_20261218_165558.jpg"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-19T12:33:01+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-          "what_happened": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Daniel Boyette (2026-12-18). NASA-Supported Mission to Test Cryogenic Propellant Technologies. NASA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
-          ],
-          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg",
-          "images": [
-            "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg",
-            "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048",
-            "https://www.nasa.gov/wp-content/uploads/2023/11/grc-2023-c-05543.jpg?w=1536",
-            "https://www.nasa.gov/wp-content/uploads/2023/07/deep-space-transport-wide.jpg?w=1536",
-            "https://www.nasa.gov/wp-content/uploads/2026/06/rtmd-3.jpg?w=1017",
-            "https://www.nasa.gov/wp-content/uploads/2022/12/nasa_technology1.png?w=1017"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T20:21:49+00:00",
-          "coverage": "earlier"
         }
       ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Some supporting feeds did not load.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Some supporting feeds did not load.",
       "feed_errors": [
         "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
@@ -416,19 +457,98 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
-        "Earendil releases Pi Roam, an open-source agentic operating system",
-        "Coinbase data breach exposes customer KYC verification information",
-        "Nestlé data breach exposed information of 1 million accounts",
-        "“The answer is no”: What comes next after Americans voted against data centers?",
-        "European railway operator Eurostar discloses data breach"
+        "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+        "Yazio data breach exposes personal data of 26.5 million users",
+        "EFF's new browser extension strips Google and Bing down to Just the Links",
+        "Less diligence, smaller stakes — how VC has changed in the last decade",
+        "Earendil releases Pi Roam, an open source agentic operating system"
       ],
       "developments": [
         {
-          "headline": "Earendil releases Pi Roam, an open-source agentic operating system",
-          "what_happened": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+          "headline": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+          "what_happened": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Tim Fernholz (2026-12-21). Earendil releases Pi Roam, an open-source agentic operating system. TechCrunch.",
+            "Citation: Sergiu Gatlan (2026-12-22). Ivanti shuts down ITSM cloud services after AI-driven cyberattack. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-22T11:11:31+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Yazio data breach exposes personal data of 26.5 million users",
+          "what_happened": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Bill Toulas (2026-12-21). Yazio data breach exposes personal data of 26.5 million users. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T23:00:16+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "EFF's new browser extension strips Google and Bing down to Just the Links",
+          "what_happened": "A clever workaround strips AI summaries while preserving useful search tools.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Nick Indge (2026-12-21). EFF's new browser extension strips Google and Bing down to Just the Links. Ars Technica.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
+          ],
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+          "images": [
+            "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+            "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-500x500.png"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T22:11:56+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Less diligence, smaller stakes — how VC has changed in the last decade",
+          "what_happened": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Connie Loizos (2026-12-21). Less diligence, smaller stakes — how VC has changed in the last decade. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-21T21:41:00+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Earendil releases Pi Roam, an open source agentic operating system",
+          "what_happened": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Tim Fernholz (2026-12-21). Earendil releases Pi Roam, an open source agentic operating system. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
@@ -443,17 +563,17 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Coinbase data breach exposes customer KYC verification information",
+          "headline": "Coinbase discloses vendor data breach exposing KYC verification info",
           "what_happened": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Sergiu Gatlan (2026-12-21). Coinbase data breach exposes customer KYC verification information. BleepingComputer.",
+            "Citation: Sergiu Gatlan (2026-12-21). Coinbase discloses vendor data breach exposing KYC verification info. BleepingComputer.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Reported cyber incident, disclosure, or response"
           ],
           "sources": [
-            "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+            "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
           ],
           "image": "",
           "images": [],
@@ -462,64 +582,24 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Nestlé data breach exposed information of 1 million accounts",
-          "what_happened": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+          "headline": "Coinbase data breach exposes customer KYC verification information",
+          "what_happened": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Sergiu Gatlan (2026-12-21). Nestlé data breach exposed information of 1 million accounts. BleepingComputer.",
+            "Citation: Sergiu Gatlan (2026-12-21). Coinbase data breach exposes customer KYC verification information. BleepingComputer.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
+            "Selected for: Reported cyber incident, disclosure, or response",
+            "Earlier coverage: saved from an earlier update."
           ],
           "sources": [
-            "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+            "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
           ],
           "image": "",
           "images": [],
           "confidence": "Preliminary",
-          "published_at": "2026-12-21T12:56:24+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "“The answer is no”: What comes next after Americans voted against data centers?",
-          "what_happened": "Big AI questions loom for 2027 after Americans beat back data centers.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Ashley Belanger (2026-12-21). “The answer is no”: What comes next after Americans voted against data centers?. Ars Technica.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
-          ],
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
-          "images": [
-            "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
-            "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-500x500.jpg"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T12:00:51+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "European railway operator Eurostar discloses data breach",
-          "what_happened": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sergiu Gatlan (2026-12-21). European railway operator Eurostar discloses data breach. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T11:38:02+00:00",
-          "coverage": "fresh"
+          "published_at": "2026-12-21T15:26:55+00:00",
+          "coverage": "saved"
         },
         {
           "headline": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -579,27 +659,22 @@
           "coverage": "earlier"
         },
         {
-          "headline": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-          "what_happened": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
+          "headline": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "what_happened": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Jeremiah Jasmin, Microsoft Security Research (2026-12-11). Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance. Microsoft.",
+            "Citation: CISA (2026-12-15). CISA Adds Two Known Exploited Vulnerabilities to Catalog. CISA.",
             "Date basis: feed publication date (UTC).",
-            "Source type: Vendor publication",
+            "Source type: Official security source",
             "Selected for: CVE with reported active exploitation"
           ],
           "sources": [
-            "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+            "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
           ],
-          "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-20.webp",
-          "images": [
-            "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-20.webp",
-            "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-21.webp",
-            "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-22.webp",
-            "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-23.webp"
-          ],
+          "image": "",
+          "images": [],
           "confidence": "Preliminary",
-          "published_at": "2026-12-11T21:40:18+00:00",
+          "published_at": "2026-12-15T12:00:00+00:00",
           "coverage": "earlier"
         }
       ],
