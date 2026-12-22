@@ -2,13 +2,14 @@
   'use strict';
   const LABELS = { space: 'Space', technology: 'Technology', ai: 'AI', cybersecurity: 'Cybersecurity', world: 'World Events' };
   const SHORT = { space: 'SPACE', technology: 'TECH', ai: 'AI', cybersecurity: 'SEC', world: 'WORLD' };
-  const MAX = 30, SAVE_KEY = 'kdb-saved-v1';
+  const MAX = 30, SAVE_KEY = 'kdb-saved-v1', THEME_KEY = 'daily-briefings:theme';
   const ABBR = new Set(['jan','feb','mar','apr','jun','jul','aug','sep','sept','oct','nov','dec',
     'inc','corp','co','ltd','mr','mrs','ms','dr','st','vs','no','u.s','u.k','e.g','i.e','etc']);
   const $ = id => document.getElementById(id);
+  const setText = (id, t) => { const n = $(id); if (n) n.textContent = t; };
   let loading = false, data = null, showSaved = false;
 
-  // ---- Saved stories (stored only in this browser) ----
+  // ---- Saved stories (kept in this browser) ----
   function readSaved() {
     try { const v = JSON.parse(localStorage.getItem(SAVE_KEY) || '[]'); return Array.isArray(v) ? v : []; }
     catch { return []; }
@@ -63,7 +64,7 @@
   }
   const host = href => { try { return new URL(href).hostname.replace(/^www\./, ''); } catch { return ''; } };
 
-  // ---- Data ----
+  // ---- Data: every story, newest first, no duplicates ----
   function collect(json) {
     const seen = new Set(), items = [];
     for (const [topic, briefing] of Object.entries(json?.briefings || {})) {
@@ -86,29 +87,29 @@
     return items.sort((a, b) => b.time - a.time).slice(0, MAX);
   }
 
-  // ---- Rendering ----
+  // ---- Cards ----
   function thumb(item) {
     const box = el('div', SHORT[item.topic] || '•', 'thumb');
     if (item.image) {
       const img = el('img'); img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
       img.addEventListener('load', () => { if (img.naturalWidth >= 160) { box.textContent = ''; box.append(img); } }, { once: true });
-      img.src = item.image; // stays a colored placeholder until a sharp-enough image loads
+      img.src = item.image;
     }
     return box;
   }
   function starButton(item) {
-  const star = el('button', '', 'star');
-  star.type = 'button';
-  const paint = () => {
-    const on = isSaved(item.href);
-    star.textContent = on ? '★' : '☆';
-    star.setAttribute('aria-pressed', String(on));
-    star.setAttribute('aria-label', (on ? 'Remove from saved: ' : 'Save for later: ') + item.headline);
-  };
-  star.addEventListener('click', () => { toggleSaved(item); paint(); updateSavedButton(); if (showSaved) render(); });
-  paint();
-  return star;
-}
+    const star = el('button', '', 'star');
+    star.type = 'button';
+    const paint = () => {
+      const on = isSaved(item.href);
+      star.textContent = on ? '★' : '☆';
+      star.setAttribute('aria-pressed', String(on));
+      star.setAttribute('aria-label', (on ? 'Remove from saved: ' : 'Save for later: ') + item.headline);
+    };
+    star.addEventListener('click', () => { toggleSaved(item); paint(); updateSavedButton(); if (showSaved) render(); });
+    paint();
+    return star;
+  }
   function card(item) {
     const art = el('article', '', 'card ' + item.topic);
     const body = el('div');
@@ -117,74 +118,55 @@
     body.append(el('div', [host(item.href), ago(item.time)].filter(Boolean).join(' · '), 'meta'));
     if (item.summary) body.append(el('p', item.summary, 'summary'));
     const side = el('div', '', 'side');
-    side.append(thumb(item));
-    const star = el('button', '', 'star'); star.type = 'button';
-    const paint = () => {
-      const on = isSaved(item.href);
-      star.textContent = on ? '★' : '☆';
-      star.setAttribute('aria-pressed', String(on));
-      star.setAttribute('aria-label', (on ? 'Remove from saved: ' : 'Save for later: ') + item.headline);
-    };
-    star.addEventListener('click', () => { toggleSaved(item); paint(); updateSavedButton(); if (showSaved) render(); });
-    paint(); side.append(star);
+    side.append(thumb(item), starButton(item));
     art.append(body, side);
     return art;
   }
-  function topStories(items) {
-    const picks = [], used = new Set();
-    for (const item of items) {
-      if (used.has(item.topic)) continue;
-      used.add(item.topic); picks.push(item);
-      if (picks.length === 5) break;
-    }
-    return picks;
-  }
+
   function updateSavedButton() {
-    const n = readSaved().length, b = $('saved-toggle');
+    const b = $('saved-toggle');
+    if (!b) return;
+    const n = readSaved().length;
     b.textContent = (showSaved ? '★ Saved' : '☆ Saved') + (n ? ` (${n})` : '');
     b.setAttribute('aria-pressed', String(showSaved));
   }
   function render() {
     updateSavedButton();
-    const feed = $('feed'), top = $('top'), list = $('top-list');
+    const feed = $('feed');
+    if (!feed) return;
     if (showSaved) {
       const saved = readSaved();
-      top.hidden = true;
       feed.replaceChildren(...saved.map(card));
-      $('status').textContent = saved.length ? `${saved.length} saved ${saved.length === 1 ? 'story' : 'stories'}` : 'No saved stories yet. Tap ☆ on any story to save it.';
+      setText('status', saved.length ? `${saved.length} saved ${saved.length === 1 ? 'story' : 'stories'}` : 'No saved stories yet. Tap ☆ on any story to save it.');
       return;
     }
     const items = collect(data);
-    const picks = topStories(items), pickSet = new Set(picks.map(p => p.href));
-    list.replaceChildren(...picks.map(item => {
-      const li = el('li', '', item.topic);
-      li.append(el('div', LABELS[item.topic] || item.topic, 'topic'), link(item.href, item.headline),
-          el('div', [host(item.href), ago(item.time)].filter(Boolean).join(' · '), 'meta'), starButton(item));
-      return li;
-    }));
-    top.hidden = true;
-    const rest = top.hidden ? items : items.filter(i => !pickSet.has(i.href));
-    feed.replaceChildren(...rest.map(card));
-    $('status').textContent = items.length ? '' : 'No articles available right now.';
+    feed.replaceChildren(...items.map(card));
+    setText('status', items.length ? '' : 'No articles available right now.');
     const d = new Date(data?.last_checked_at || data?.generated_at || 0);
     const when = Number.isNaN(d.getTime()) || !d.getTime() ? '' : d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' });
-    $('updated').textContent = items.length ? `${items.length} stories${when ? ' · updated ' + when : ''}` : '';
+    setText('updated', items.length ? `${items.length} stories${when ? ' · updated ' + when : ''}` : '');
   }
   async function load() {
     if (loading) return;
-    loading = true; $('refresh').disabled = true;
-    if (!data) $('status').textContent = 'Loading articles…';
+    loading = true;
+    if ($('refresh')) $('refresh').disabled = true;
+    if (!data) setText('status', 'Loading articles…');
     try {
       const res = await fetch('data/latest.json?ts=' + Date.now(), { cache: 'no-store' });
       if (!res.ok) throw new Error('HTTP ' + res.status);
       data = await res.json();
       render();
-    } catch {
-      $('status').textContent = data ? 'Could not refresh. Showing the last loaded articles.' : 'Could not load articles.';
-    } finally { loading = false; $('refresh').disabled = false; }
+    } catch (err) {
+      console.error('Daily Briefings:', err);
+      setText('status', data ? 'Could not refresh. Showing the last loaded articles.' : 'Could not load articles.');
+    } finally {
+      loading = false;
+      if ($('refresh')) $('refresh').disabled = false;
+    }
   }
-  // ---- Light/dark theme (dark is the default; same storage key as before) ----
-  const THEME_KEY = 'daily-briefings:theme';
+
+  // ---- Light/dark theme (dark is the default) ----
   function applyTheme(theme) {
     document.documentElement.dataset.theme = theme;
     const meta = document.querySelector('meta[name="theme-color"]');
@@ -203,7 +185,7 @@
     try { localStorage.setItem(THEME_KEY, next); } catch {}
   });
 
-  $('refresh').addEventListener('click', load);
-  $('saved-toggle').addEventListener('click', () => { showSaved = !showSaved; render(); });
+  $('refresh')?.addEventListener('click', load);
+  $('saved-toggle')?.addEventListener('click', () => { showSaved = !showSaved; render(); });
   load();
 })();
