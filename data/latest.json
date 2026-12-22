@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T15:16:57.061433+00:00",
-  "window_start": "2026-12-21T15:16:57.061433+00:00",
-  "window_end": "2026-12-22T15:16:57.061433+00:00",
+  "generated_at": "2026-12-22T15:30:56.444968+00:00",
+  "window_start": "2026-12-21T15:30:56.444968+00:00",
+  "window_end": "2026-12-22T15:30:56.444968+00:00",
   "briefings": {
     "ai": {
       "title": "AI | News",
@@ -170,6 +170,44 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-21T15:54:41+00:00",
           "coverage": "saved"
+        },
+        {
+          "headline": "What does it mean to be a scientist in a world with AI?",
+          "what_happened": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Adam Zewe | MIT News (2026-12-07). What does it mean to be a scientist in a world with AI?. MIT News.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: University publication",
+            "Selected for: AI research finding described in the headline or feed summary"
+          ],
+          "sources": [
+            "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-07T14:00:00+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Many languages, one common neural code",
+          "what_happened": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Rubina Veerakone | McGovern Institute for Brain Research (2026-11-23). Many languages, one common neural code. MIT News.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: University publication",
+            "Selected for: AI research finding described in the headline or feed summary"
+          ],
+          "sources": [
+            "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-11-23T21:15:00+00:00",
+          "coverage": "earlier"
         }
       ],
       "monitoring": [],
@@ -444,11 +482,95 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-21T16:36:57+00:00",
           "coverage": "fresh"
+        },
+        {
+          "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
+          "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-12-18). Ancient star with unique chemistry gives clues about first stars in the Universe.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Observatory publication",
+            "Selected for: Astronomy result tied to a reported observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2616/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2616a.jpg",
+          "images": [
+            "https://cdn.eso.org/images/screen/eso2616a.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-18T11:00:00+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Dead star and planetary bodies: astronomers spot unique disc of debris that foretells Solar System’s future",
+          "what_happened": "Astronomers using the European Southern Observatory’s Very Large Telescope (ESO’s VLT) have found a rare disc of debris around a dead star that provides a glimpse of what may happen to our Solar System. Unlike in similar systems previously found, the debris — the leftovers of planets that once orbited the star — is organised in a double disc, the two parts separated by a clear gap. The disc appears to be shaped by two planetary bodies, one possibly as big as Pluto, that have survived the violent death of the star.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-10-27). Dead star and planetary bodies: astronomers spot unique disc of debris that foretells Solar System’s future.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Observatory publication",
+            "Selected for: Astronomy result tied to a reported observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2613/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2613a.jpg",
+          "images": [
+            "https://cdn.eso.org/images/screen/eso2613a.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-10-27T13:00:00+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Milky Way's fastest star orbits our supermassive black hole so closely it feels its spin",
+          "what_happened": "Astronomers have discovered the fastest known star in our galaxy, the Milky Way, orbiting the black hole at its centre. The star, named S301, was detected with the European Southern Observatory’s Very Large Telescope Interferometer (ESO’s VLTI) and reaches speeds of 25 000 km/s as it travels around the four-million-Solar-mass black hole. It comes closer to it than any other observed before, so close that it feels the effects of the black hole’s rotation.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-08-19). Milky Way's fastest star orbits our supermassive black hole so closely it feels its spin.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Observatory publication",
+            "Selected for: Astronomy result tied to a reported observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2612/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2612a.jpg",
+          "images": [
+            "https://cdn.eso.org/images/screen/eso2612a.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-08-19T15:00:00+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Astronomers find strongest evidence yet that Betelgeuse has a companion",
+          "what_happened": "At long last, astronomers have firm evidence that Betelgeuse, one of the most famous stars in the night sky, is not alone. Using the European Southern Observatory’s Very Large Telescope (ESO's VLT), a team led by French researcher Miguel Montargès obtained the clearest image ever of what likely is Betelgeuse B, the star orbiting Betelgeuse. “This is the conclusion of a century-long quest,” says Montargès.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-07-28). Astronomers find strongest evidence yet that Betelgeuse has a companion.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Observatory publication",
+            "Selected for: Astronomy result tied to a reported observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2611/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2611a.jpg",
+          "images": [
+            "https://cdn.eso.org/images/screen/eso2611a.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-07-28T12:00:00+00:00",
+          "coverage": "earlier"
         }
       ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Some supporting feeds did not load.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Some supporting feeds did not load.",
       "feed_errors": [
         "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
@@ -561,126 +683,11 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-21T17:00:00+00:00",
           "coverage": "fresh"
-        },
-        {
-          "headline": "Coinbase discloses vendor data breach exposing KYC verification info",
-          "what_happened": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sergiu Gatlan (2026-12-21). Coinbase discloses vendor data breach exposing KYC verification info. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T15:26:55+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Coinbase data breach exposes customer KYC verification information",
-          "what_happened": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sergiu Gatlan (2026-12-21). Coinbase data breach exposes customer KYC verification information. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T15:26:55+00:00",
-          "coverage": "saved"
-        },
-        {
-          "headline": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-          "what_happened": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: CISA (2026-12-18). CISA Adds 10 Known Exploited Vulnerabilities to Catalog. CISA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Official security source",
-            "Selected for: CVE with reported active exploitation"
-          ],
-          "sources": [
-            "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-18T12:00:00+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "what_happened": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise....",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: CISA (2026-12-17). CISA Adds Three Known Exploited Vulnerabilities to Catalog. CISA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Official security source",
-            "Selected for: CVE with reported active exploitation"
-          ],
-          "sources": [
-            "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-17T12:00:00+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-          "what_happened": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability CVE-2024-25608 Liferay...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: CISA (2026-12-16). CISA Adds 22 Known Exploited Vulnerabilities to Catalog. CISA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Official security source",
-            "Selected for: CVE with reported active exploitation"
-          ],
-          "sources": [
-            "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-16T12:00:00+00:00",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-          "what_happened": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: CISA (2026-12-15). CISA Adds Two Known Exploited Vulnerabilities to Catalog. CISA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Official security source",
-            "Selected for: CVE with reported active exploitation"
-          ],
-          "sources": [
-            "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-15T12:00:00+00:00",
-          "coverage": "earlier"
         }
       ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
       "feed_errors": [
         "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
         "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
