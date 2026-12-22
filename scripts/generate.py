@@ -342,7 +342,7 @@ def collect(feed, start, end):
         images = feed_images(el, url)
         out.append(dict(title=title, url=url, published=published,
                         excerpt=text(el,'description','summary','encoded','content')[:1400],
-                        org=org, kind=kind, weight=weight, authors=attribution(el), doi=doi_for(el,url), image=image_for(el), image=next(iter(images), ''), images=images,
+                        org=org, kind=kind, weight=weight, authors=attribution(el), doi=doi_for(el,url), image=image_for(el), images=images,
                         venue=text(el,'publicationName','journalTitle') or org))
     return out
 
