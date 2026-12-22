@@ -25,6 +25,10 @@ TITLES = {
 }
 # Publisher pages are used only to discover publisher-advertised RSS/Atom links.
 PUBLISHERS = {
+    'news.mit.edu': ('MIT News', 'https://news.mit.edu/topic/artificial-intelligence2', 'https://news.mit.edu/rss/topic/artificial-intelligence2'),
+    'eso.org': ('European Southern Observatory', 'https://www.eso.org/public/news/', 'https://www.eso.org/public/news/feed/'),
+    'thenewhumanitarian.org': ('The New Humanitarian', 'https://www.thenewhumanitarian.org/', 'https://www.thenewhumanitarian.org/rss/all.xml'),
+    'quantamagazine.org': ('Quanta Magazine', 'https://www.quantamagazine.org/', 'https://api.quantamagazine.org/feed/'),
     'bbc.co.uk': ('BBC News', 'https://www.bbc.co.uk/news/world', 'https://feeds.bbci.co.uk/news/world/rss.xml'),
     'theguardian.com': ('The Guardian', 'https://www.theguardian.com/world', 'https://www.theguardian.com/world/rss'),
     'bleepingcomputer.com': ('BleepingComputer', 'https://www.bleepingcomputer.com/', 'https://www.bleepingcomputer.com/feed/'),
@@ -39,9 +43,13 @@ PUBLISHERS = {
     'reuters.com': ('Reuters', 'https://www.reuters.com/technology/', None),
     'apnews.com': ('Associated Press', 'https://apnews.com/', None),
 }
-FOCUS = {'space': ('nasa.gov','universetoday.com','space.com','spacenews.com'),
-         'technology': ('techcrunch.com','reuters.com','arstechnica.com','servethehome.com'),
-         'ai': ('techcrunch.com','reuters.com','simonwillison.net','arstechnica.com'), 'cybersecurity': ('techcrunch.com','reuters.com','bleepingcomputer.com','arstechnica.com'), 'world': ('apnews.com', 'bbc.co.uk', 'theguardian.com')}
+FOCUS = {
+    'space': ('nasa.gov', 'universetoday.com', 'space.com', 'spacenews.com', 'eso.org', 'quantamagazine.org'),
+    'technology': ('techcrunch.com', 'reuters.com', 'arstechnica.com', 'servethehome.com', 'quantamagazine.org'),
+    'ai': ('techcrunch.com', 'reuters.com', 'simonwillison.net', 'arstechnica.com', 'news.mit.edu', 'quantamagazine.org'),
+    'cybersecurity': ('techcrunch.com', 'reuters.com', 'bleepingcomputer.com', 'arstechnica.com'),
+    'world': ('apnews.com', 'bbc.co.uk', 'theguardian.com', 'thenewhumanitarian.org'),
+}
 
 HYPE = re.compile(r"\b(you won.t believe|must.read|jaw.dropping|mind.blowing|game.chang(?:er|ing)|ultimate guide|top \d+|what to stream|changes everything|shocking truth)\b", re.I)
 ROUTINE = re.compile(r'\b(photo of the day|image of the day|webinar|call for papers|registration open|watch live|weekly roundup|meet the team|podcast)\b', re.I)
@@ -163,6 +171,10 @@ def classify(feed):
     host = (urlsplit(feed).hostname or '').removeprefix('www.')
     path = urlsplit(feed).path.lower()
     domain = 'bbc.co.uk' if host == 'feeds.bbci.co.uk' else publisher_domain(feed)
+    if domain == 'news.mit.edu':
+        return 'MIT News', 'University publication', 3
+    if domain == 'eso.org':
+        return 'European Southern Observatory', 'Observatory publication', 3
     if domain=='simonwillison.net':
         return PUBLISHERS[domain][0], 'Practitioner blog', 1
     if domain and domain!='nasa.gov':
@@ -385,6 +397,8 @@ def world_route(item):
     relief_action = r"\b(arrives?|arrived|reaches?|reached|delivered|begins?|began|regains?|regained)\b"
     if has(hazard, title) and (has(impact, lead) or has(disruption, lead)):
         return 'world'
+    if has(r'\b(crossings?|corridors?|convoys?)\b', title) and has(disruption, title) and has(relief, item.get('excerpt', '')[:300]):
+        return 'world'
     if has(relief, title) and (has(disruption, title) or has(relief_action, title)):
         return 'world'
     if has(lifeline, title) and (has(disruption, title) or has(r"\b(export ban|embargo)\b", title) and has(IN_FORCE, title)):
@@ -410,6 +424,8 @@ def tech_section(i):
     ):
         return 'technology'
     if has(AI_SUBJECT, title) and has(FINDING, title) and has(EVIDENCE, lead): return 'ai'
+    if publisher_domain(i['url']) in ('news.mit.edu', 'quantamagazine.org') and has(AI_SUBJECT, lead) and has(EVIDENCE, lead):
+        return 'ai'
     if publisher_domain(i['url'])=='simonwillison.net': return 'ai'
     if (has(TECH_AI,title) and not has(TECH_INFRA,title)) or (
         has(TECH_AI,excerpt) and has(TECH_RELEASE_SUBJECT,title) and has(TECH_RELEASE,title) and not has(TECH_INFRA,title)
@@ -438,7 +454,9 @@ def priority(category,i):
     reason=''
     if category=='space':
         research_signal=(has(FINDING,title) and has(EVIDENCE,lead)) or has(RESEARCH,title) or (has(ASTRO,title) and has(RESEARCH,excerpt) and has(METHOD,excerpt))
-        if has(ASTRO,lead) and research_signal and (journal or authoritative or specialist or i['kind']=='Preprint repository'):
+        if domain in ('eso.org', 'quantamagazine.org') and has(r'\b(stars?|astronomers?|cosmos|planets?)\b', title) and has(FINDING, lead) and has(METHOD, lead):
+            score, reason = 15, 'Astronomy result tied to a reported observation'
+        elif has(ASTRO,lead) and research_signal and (journal or authoritative or specialist or i['kind']=='Preprint repository'):
             score=15 if i['kind']!='Preprint repository' else 9
             if has(r'\b(first detection|direct detection|first measurement)\b',title): score+=2
             reason='Astronomy finding or measurement'
@@ -452,6 +470,8 @@ def priority(category,i):
             score,reason=tech_news_priority(title,excerpt)
             if has(TECH_LOW_VALUE,title) or has(TECH_SPECULATION,title): return 0,''
         subject = AI_SUBJECT if category == 'ai' else SCIENCE_SUBJECT
+        if domain in ('news.mit.edu', 'quantamagazine.org') and category == 'ai' and has(subject, lead) and has(EVIDENCE, lead) and has(FINDING, lead) and not has(TECH_SPECULATION, title):
+            score, reason = 15, 'AI research finding described in the headline or feed summary'
         if reporting and has(subject, lead) and has(FINDING, title) and has(EVIDENCE, lead):
             score, reason = 15, 'Reported research result with an evidence signal'
         if not score and domain=='simonwillison.net' and category=='ai' and i['kind']=='Practitioner blog':
