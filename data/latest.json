@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T16:45:29.590678+00:00",
-  "window_start": "2026-12-21T16:45:29.590678+00:00",
-  "window_end": "2026-12-22T16:45:29.590678+00:00",
+  "generated_at": "2026-12-22T16:47:57.161976+00:00",
+  "window_start": "2026-12-21T16:47:57.161976+00:00",
+  "window_end": "2026-12-22T16:47:57.161976+00:00",
   "briefings": {
     "ai": {
       "title": "AI | News",
@@ -417,27 +417,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule",
-          "what_happened": "We’re still getting new news out of Bennu. After the successful return of samples from the asteroid back in September 2023, we’ve reported on a steady stream of research related to those precious 121.6 grams of material. Much of that has focused on ties to astrobiology, and this month there are two more landmark papers reporting on that front - one where researchers found the last piece of the puzzle to make adenosine triphosphate (ATP), and another where they found a class of chemicals called phosphoesters.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-21). Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule"
-          ],
-          "image": "https://www.universetoday.com/article_images/ATP-on-Bennu.jpg_20261221_164723.webp",
-          "images": [
-            "https://www.universetoday.com/article_images/ATP-on-Bennu.jpg_20261221_164723.webp"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T16:47:34+00:00",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -519,6 +498,27 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-07-28T12:00:00+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Faintest planet ever imaged from Earth found after more than 10 years of hide-and-seek",
+          "what_happened": "A team of astronomers have discovered a third planet orbiting the star Beta Pictoris. The new planet, Beta Pictoris d, is 100 times fainter than Beta Pictoris b — the first planet discovered in the same system — and is among the lightest exoplanets ever to be imaged from the ground. After spotting the planet using the European Southern Observatory’s Very Large Telescope (ESO’s VLT), the team found it had been hiding in archive observations spanning more than a decade.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-07-15). Faintest planet ever imaged from Earth found after more than 10 years of hide-and-seek.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Observatory publication",
+            "Selected for: Astronomy result tied to a reported observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2609/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2609a.jpg",
+          "images": [
+            "https://cdn.eso.org/images/screen/eso2609a.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-07-15T12:00:00+00:00",
           "coverage": "earlier"
         }
       ],
