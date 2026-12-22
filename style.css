@@ -204,3 +204,6 @@ h1 { margin: 0; font-size: 1.25rem; line-height: 1.4; letter-spacing: .02em; }
   .card { grid-template-columns: minmax(0, 1fr) 76px; }
   .thumb { width: 76px; height: 76px; }
 }
+#top-list li { position: relative; padding-right: 3rem; }
+#top-list .star { position: absolute; top: .25rem; right: .25rem; }
+
