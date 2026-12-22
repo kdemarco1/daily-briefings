@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T16:47:57.161976+00:00",
-  "window_start": "2026-12-21T16:47:57.161976+00:00",
-  "window_end": "2026-12-22T16:47:57.161976+00:00",
+  "generated_at": "2026-12-22T16:58:18.486221+00:00",
+  "window_start": "2026-12-21T16:58:18.486221+00:00",
+  "window_end": "2026-12-22T16:58:18.486221+00:00",
   "briefings": {
     "ai": {
       "title": "AI | News",
@@ -46,7 +46,7 @@
           "sources": [
             "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
           ],
-          "image": "",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
           "images": [],
           "confidence": "Preliminary",
           "published_at": "2026-12-22T14:38:28+00:00",
@@ -84,7 +84,7 @@
           "sources": [
             "https://simonwillison.net/2026/Dec/21/claude-5-6/"
           ],
-          "image": "https://static.simonwillison.net/static/2026/claude-audio.webp",
+          "image": "",
           "images": [
             "https://static.simonwillison.net/static/2026/claude-audio.webp",
             "https://static.simonwillison.net/static/2026/sonnet-max.webp",
@@ -164,7 +164,7 @@
           "sources": [
             "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
           ],
-          "image": "",
+          "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hassabis-Kornbluth-01-press.jpg?itok=voa8b4st",
           "images": [],
           "confidence": "Preliminary",
           "published_at": "2026-12-07T14:00:00+00:00",
@@ -183,7 +183,7 @@
           "sources": [
             "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123"
           ],
-          "image": "",
+          "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-mcgovern-languages.jpg?itok=wMLbQvpF",
           "images": [],
           "confidence": "Preliminary",
           "published_at": "2026-11-23T21:15:00+00:00",
@@ -249,7 +249,8 @@
           ],
           "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
           "images": [
-            "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg"
+            "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
+            "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-21T22:13:31+00:00",
@@ -381,10 +382,10 @@
           "images": [
             "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1417-80.jpg",
             "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1200-80.jpg",
+            "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1920-80.jpg",
             "https://cdn.mos.cms.futurecdn.net/4pRFAqQGyfSEqUiTdKYXKD-1920-80.jpg",
             "https://cdn.mos.cms.futurecdn.net/tXWYjwohK8W8eXrRsHkKQ8-1920-80.jpg",
-            "https://cdn.mos.cms.futurecdn.net/v2/w:1920,t:74,l:0,cw:1417,ch:797,q:80/DxLFj8k2yvVGxy8vyZaX8X.jpg",
-            "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1920-80.jpg"
+            "https://cdn.mos.cms.futurecdn.net/v2/w:1920,t:74,l:0,cw:1417,ch:797,q:80/DxLFj8k2yvVGxy8vyZaX8X.jpg"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-21T19:59:48+00:00",
