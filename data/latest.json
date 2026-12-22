@@ -1,19 +1,38 @@
 {
-  "generated_at": "2026-12-22T16:39:04.002103+00:00",
-  "window_start": "2026-12-21T16:39:04.002103+00:00",
-  "window_end": "2026-12-22T16:39:04.002103+00:00",
+  "generated_at": "2026-12-22T16:44:36.805597+00:00",
+  "window_start": "2026-12-21T16:44:36.805597+00:00",
+  "window_end": "2026-12-22T16:44:36.805597+00:00",
   "briefings": {
     "ai": {
       "title": "AI | News",
       "status": "published",
       "summary": [
+        "Cognition brings its AI coding agent Devin to iPhone and iPad",
         "China and EU criticise US move to restrict AI chip exports",
         "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
         "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-        "OpenAI is loosening restrictions on its models for cybersecurity pros",
-        "Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
+        "OpenAI is loosening restrictions on its models for cybersecurity pros"
       ],
       "developments": [
+        {
+          "headline": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "what_happened": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sarah Perez (2026-12-22). Cognition brings its AI coding agent Devin to iPhone and iPad. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-22T16:41:50+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "China and EU criticise US move to restrict AI chip exports",
           "what_happened": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
@@ -130,25 +149,6 @@
           "images": [],
           "confidence": "Preliminary",
           "published_at": "2026-12-21T18:05:35+00:00",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-          "what_happened": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Rebecca Bellan (2026-12-21). OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T16:42:11+00:00",
           "coverage": "fresh"
         },
         {
