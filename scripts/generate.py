@@ -293,7 +293,30 @@ def space_images(row):
             pass
     return images[:6]
 
-
+def image_for(el):
+    """Pick the largest https image the publisher put in this feed item."""
+    found = []
+    for child in el.iter():
+        tag = lname(child.tag)
+        url = (child.get('url') or child.get('href') or '').strip()
+        if tag not in ('content', 'thumbnail', 'enclosure', 'link') or not url.startswith('https://'):
+            continue
+        kind = (child.get('type') or child.get('medium') or '').lower()
+        if tag == 'link' and child.get('rel') != 'enclosure':
+            continue
+        if tag == 'thumbnail' or 'image' in kind or re.search(r'\.(jpe?g|png|webp)(\?|$)', url, re.I):
+            try:
+                width = int(child.get('width') or 0)
+            except ValueError:
+                width = 0
+            found.append((width or (150 if tag == 'thumbnail' else 600), url))
+    for name in ('encoded', 'description', 'summary', 'content'):
+        for child in el:
+            if lname(child.tag) == name:
+                for src in re.findall(r'<imghttps://[^"\']+', ''.join(child.itertext()), re.I):
+                    found.append((500, html.unescape(src)))
+    found = [(w, u) for w, u in found if not re.search(r'(pixel|tracking|spacer|1x1|gravatar|avatar|logo)', u, re.I)]
+    return max(found)[1] if found else ''
 def collect(feed, start, end):
     req = Request(feed, headers={'User-Agent':'SIGNAL-RSS/2.0','Accept':'application/rss+xml, application/atom+xml, application/xml, text/xml, */*'})
     limit=16_000_000 if (urlsplit(feed).hostname or '') in ('cisa.gov','www.cisa.gov') else 2_000_000
@@ -319,7 +342,7 @@ def collect(feed, start, end):
         images = feed_images(el, url)
         out.append(dict(title=title, url=url, published=published,
                         excerpt=text(el,'description','summary','encoded','content')[:1400],
-                        org=org, kind=kind, weight=weight, authors=attribution(el), doi=doi_for(el,url), image=next(iter(images), ''), images=images,
+                        org=org, kind=kind, weight=weight, authors=attribution(el), doi=doi_for(el,url), image=image_for(el), image=next(iter(images), ''), images=images,
                         venue=text(el,'publicationName','journalTitle') or org))
     return out
 
