@@ -89,10 +89,21 @@
 
   // ---- Cards ----
   function thumb(item) {
-    const box = el('div', SHORT[item.topic] || '•', 'thumb');
+    const box = el('div', '', 'thumb');
+    const label = el('span', SHORT[item.topic] || '•');
+    box.append(label);
     if (item.image) {
-      const img = el('img'); img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
-      img.addEventListener('load', () => { if (img.naturalWidth >= 160) { box.textContent = ''; box.append(img); } }, { once: true });
+      const img = el('img');
+      img.alt = '';
+      img.decoding = 'async';
+      img.referrerPolicy = 'no-referrer';
+      img.hidden = true;
+      img.addEventListener('load', () => {
+        if (img.naturalWidth >= 160) { img.hidden = false; label.remove(); }
+        else img.remove();
+      }, { once: true });
+      img.addEventListener('error', () => img.remove(), { once: true });
+      box.append(img);
       img.src = item.image;
     }
     return box;
