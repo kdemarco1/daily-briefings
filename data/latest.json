@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T17:02:38.304526+00:00",
-  "window_start": "2026-12-21T17:02:38.304526+00:00",
-  "window_end": "2026-12-22T17:02:38.304526+00:00",
+  "generated_at": "2026-12-22T17:04:35.933557+00:00",
+  "window_start": "2026-12-21T17:04:35.933557+00:00",
+  "window_end": "2026-12-22T17:04:35.933557+00:00",
   "briefings": {
     "ai": {
       "title": "AI | News",
@@ -195,7 +195,8 @@
       "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
       "feed_errors": [
         "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
+        "https://www.federalreserve.gov/feeds/press_all.xml: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     "space": {
@@ -522,7 +523,8 @@
       "research": [],
       "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Some supporting feeds did not load.",
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
+        "https://www.federalreserve.gov/feeds/press_all.xml: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     "technology": {
@@ -678,7 +680,8 @@
       "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
       "feed_errors": [
         "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
+        "https://www.federalreserve.gov/feeds/press_all.xml: HTTPError: HTTP Error 404: Not Found"
       ]
     },
     "world": {
@@ -688,9 +691,10 @@
       "developments": [],
       "monitoring": [],
       "research": [],
-      "editorial_note": "No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened. Preferred feeds unavailable: Associated Press.",
+      "editorial_note": "No items met the priority rules in the feeds that loaded. This is not a claim that nothing important happened. Preferred feeds unavailable: Associated Press. Some supporting feeds did not load.",
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
+        "https://www.federalreserve.gov/feeds/press_all.xml: HTTPError: HTTP Error 404: Not Found"
       ]
     }
   }
