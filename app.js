@@ -162,7 +162,7 @@
           el('div', [host(item.href), ago(item.time)].filter(Boolean).join(' · '), 'meta'), starButton(item));
       return li;
     }));
-    top.hidden = picks.length < 2;
+    top.hidden = true;
     const rest = top.hidden ? items : items.filter(i => !pickSet.has(i.href));
     feed.replaceChildren(...rest.map(card));
     $('status').textContent = items.length ? '' : 'No articles available right now.';
