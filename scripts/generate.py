@@ -575,7 +575,45 @@ def development(i):
             'why_it_matters':note, 'key_details':['Citation: '+citation,'Date basis: feed publication date (UTC).',
             'Source type: '+i['kind'],'Selected for: '+i['selection_reason']],
             'sources':links, 'image':i.get('image',''), 'images':i.get('images', []), 'confidence':'Preliminary'}
+OG_TOPICS = ('space', 'world', 'technology', 'ai', 'cybersecurity')
+OG_LIMIT = 25
 
+
+def page_image(url):
+    """Read the article's own preview image (og:image / twitter:image)."""
+    try:
+        req = Request(url, headers={'User-Agent': 'Mozilla/5.0 (DailyBriefings)', 'Accept': 'text/html'})
+        with urlopen(req, timeout=8) as response:
+            if 'html' not in (response.headers.get('Content-Type') or 'html'):
+                return ''
+            page = response.read(400_000).decode('utf-8', errors='replace')
+    except Exception:
+        return ''
+    for tag in re.findall(r'<meta\b[^>]*>', page, re.I):
+        if re.search(r'(property|name)\s*=\s*["\'](og:image(:secure_url)?|twitter:image(:src)?)["\']', tag, re.I):
+            found = re.search(r'content\s*=\s*["\']([^"\']+)', tag, re.I)
+            if found:
+                src = urljoin(url, html.unescape(found.group(1).strip()))
+                if src.startswith('https://') and not re.search(r'(logo|default|placeholder|1x1|pixel)', src, re.I):
+                    return src
+    return ''
+
+
+def add_page_images(output):
+    """Fill in missing photos from article pages, starting with Space and World Events."""
+    wanted = []
+    for topic in OG_TOPICS:
+        for story in output['briefings'].get(topic, {}).get('developments', []):
+            if not story.get('image') and story.get('sources'):
+                wanted.append(story)
+    wanted = wanted[:OG_LIMIT]
+    if not wanted:
+        return
+    with futures.ThreadPoolExecutor(max_workers=6) as pool:
+        for story, image in zip(wanted, pool.map(lambda s: page_image(s['sources'][0]), wanted)):
+            if image:
+                story['image'] = image
+    print('page images added:', sum(1 for s in wanted if s.get('image')), 'of', len(wanted))
 
 def main():
     now=dt.datetime.now(UTC); start=now-dt.timedelta(hours=24)
@@ -730,6 +768,7 @@ def main():
     if not results and not any(v['developments'] for v in output['briefings'].values()):
         print('No feeds or saved articles available; preserving the existing file.',file=sys.stderr)
         return 1
+            add_page_images(output)
     dest.parent.mkdir(exist_ok=True)
     tmp=dest.with_suffix('.tmp'); tmp.write_text(json.dumps(output,indent=2,ensure_ascii=False)+'\n',encoding='utf-8'); tmp.replace(dest)
     return 0
