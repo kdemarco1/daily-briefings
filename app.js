@@ -1,313 +1,176 @@
 (() => {
   'use strict';
-  const labels = { space: 'Space', technology: 'Technology', ai: 'AI', cybersecurity: 'Cybersecurity', world: 'World Events' };
-  const abbreviations = new Set('jan feb mar apr jun jul aug sep sept oct nov dec inc corp co ltd mr mrs ms dr st vs no u.s u.k e.g i.e etc'.split(' '));
-  const byId = id => document.getElementById(id);
-  let loading = false;
+  const LABELS = { space: 'Space', technology: 'Technology', ai: 'AI', cybersecurity: 'Cybersecurity', world: 'World Events' };
+  const SHORT = { space: 'SPACE', technology: 'TECH', ai: 'AI', cybersecurity: 'SEC', world: 'WORLD' };
+  const MAX = 30, SAVE_KEY = 'kdb-saved-v1';
+  const ABBR = new Set(['jan','feb','mar','apr','jun','jul','aug','sep','sept','oct','nov','dec',
+    'inc','corp','co','ltd','mr','mrs','ms','dr','st','vs','no','u.s','u.k','e.g','i.e','etc']);
+  const $ = id => document.getElementById(id);
+  let loading = false, data = null, showSaved = false;
 
-  function element(tag, text, className) {
-    const node = document.createElement(tag);
-    if (text) node.textContent = text;
-    if (className) node.className = className;
-    return node;
+  // ---- Saved stories (stored only in this browser) ----
+  function readSaved() {
+    try { const v = JSON.parse(localStorage.getItem(SAVE_KEY) || '[]'); return Array.isArray(v) ? v : []; }
+    catch { return []; }
+  }
+  function writeSaved(list) { try { localStorage.setItem(SAVE_KEY, JSON.stringify(list.slice(0, 200))); } catch {} }
+  const isSaved = href => readSaved().some(s => s.href === href);
+  function toggleSaved(item) {
+    const list = readSaved(), i = list.findIndex(s => s.href === item.href);
+    if (i >= 0) list.splice(i, 1);
+    else list.unshift({ href: item.href, headline: item.headline, topic: item.topic, time: item.time, summary: item.summary, image: item.image });
+    writeSaved(list);
   }
 
+  // ---- Helpers ----
+  function el(tag, text, className) {
+    const n = document.createElement(tag);
+    if (text) n.textContent = text;
+    if (className) n.className = className;
+    return n;
+  }
   function safeUrl(value) {
-    try {
-      const url = new URL(value);
-      return ['https:', 'http:'].includes(url.protocol) ? url : null;
-    } catch { return null; }
+    try { const u = new URL(value); return u.protocol === 'https:' || u.protocol === 'http:' ? u : null; }
+    catch { return null; }
   }
-
-  function summary(raw) {
-    const text = raw.replace(/\s+/g, ' ').trim();
-    const sentences = [];
-    let start = 0;
-    for (const match of text.matchAll(/([.!?])["'”’)]*(?=\s|$)/g)) {
-      const end = match.index + match[0].length;
-      const word = text.slice(start, match.index).trimEnd().split(/\s+/).pop().replace(/^[("'“‘]+/, '').toLowerCase();
-      if (match[1] === '.' && (abbreviations.has(word) || /^[a-z]$/i.test(word) || text[match.index - 1] === '.')) continue;
-      const sentence = text.slice(start, end).trim();
-      start = end;
-      if (!sentence || /^(?:read more|click here|watch now|here['’]s (?:what|how|why))\b/i.test(sentence)) continue;
-      sentences.push(sentence);
-      if (sentences.length === 2) break;
+  function link(href, text) {
+    const a = el('a', text); a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a;
+  }
+  function describe(raw) {
+    const text = String(raw || '').replace(/\s+/g, ' ').trim();
+    const out = []; let start = 0;
+    for (let i = 0; i < text.length && out.length < 2; i++) {
+      const ch = text[i];
+      if (ch !== '.' && ch !== '!' && ch !== '?') continue;
+      if (text[i + 1] !== undefined && text[i + 1] !== ' ') continue;
+      const word = text.slice(start, i).trim().split(' ').pop().replace(/^[("'“‘]+/, '').toLowerCase();
+      if (ch === '.' && (ABBR.has(word) || word.length === 1 || /^\d+$/.test(word))) continue;
+      const s = text.slice(start, i + 1).trim(); start = i + 1;
+      if (!s || /^(read more|click here|watch now)\b/i.test(s)) continue;
+      if (out.length === 1 && out[0].length + s.length > 300) break;
+      out.push(s);
     }
-    const joined = sentences.join(' ');
-    return joined && joined.length <= 320 ? joined : sentences[0] || text;
+    if (out.length) return out.join(' ');
+    return text.length <= 220 ? text : text.slice(0, 220).replace(/\s+\S*$/, '') + '…';
   }
-
-  function ago(time) {
-    const minutes = Math.max(1, Math.round((Date.now() - time) / 60000));
-    if (minutes < 60) return minutes + 'm ago';
-    if (minutes < 1440) return Math.round(minutes / 60) + 'h ago';
-    if (minutes < 10080) return Math.round(minutes / 1440) + 'd ago';
-    return new Date(time).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+  function ago(ms) {
+    if (!ms) return '';
+    const mins = Math.round((Date.now() - ms) / 60000);
+    if (mins < 60) return Math.max(mins, 1) + 'm ago';
+    if (mins < 1440) return Math.round(mins / 60) + 'h ago';
+    if (mins < 10080) return Math.round(mins / 1440) + 'd ago';
+    return new Date(ms).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
   }
+  const host = href => { try { return new URL(href).hostname.replace(/^www\./, ''); } catch { return ''; } };
 
-  function collect(data) {
-    const seen = new Set();
-    const items = [];
-    for (const [topic, briefing] of Object.entries(data.briefings || {})) {
+  // ---- Data ----
+  function collect(json) {
+    const seen = new Set(), items = [];
+    for (const [topic, briefing] of Object.entries(json?.briefings || {})) {
       for (const story of Array.isArray(briefing?.developments) ? briefing.developments : []) {
-        const url = safeUrl(story?.sources?.[0]);
+        const url = safeUrl(Array.isArray(story?.sources) ? story.sources[0] : '');
         if (!url || typeof story.headline !== 'string' || !story.headline.trim()) continue;
         const key = url.hostname.replace(/^www\./, '') + url.pathname.replace(/\/$/, '');
         if (seen.has(key)) continue;
         seen.add(key);
-        items.push({ topic, story, url, time: Date.parse(story.published_at) || 0 });
+        const text = typeof story.what_happened === 'string' ? story.what_happened.trim() : '';
+        const img = safeUrl(story.image);
+        items.push({
+          topic, href: url.href, headline: story.headline.trim(),
+          time: new Date(story.published_at || 0).getTime() || 0,
+          summary: text && !/^(the feed supplied|the source published)/i.test(text) ? describe(text) : '',
+          image: img && img.protocol === 'https:' ? img.href : ''
+        });
       }
     }
-    return items.sort((a, b) => b.time - a.time).slice(0, 30);
+    return items.sort((a, b) => b.time - a.time).slice(0, MAX);
   }
 
-  function picture(story, host) {
-    const candidates = [...new Set([story.image, ...(Array.isArray(story.images) ? story.images : [])])]
-      .map(safeUrl).filter(url => url?.protocol === 'https:');
-    if (!candidates.length) return null;
-    const figure = element('figure');
-    const img = element('img');
-    img.alt = '';
-    img.loading = 'lazy';
-    img.decoding = 'async';
-    img.referrerPolicy = 'no-referrer';
-    const next = () => {
-      const candidate = candidates.shift();
-      if (candidate) img.src = candidate.href;
-      else figure.remove();
+  // ---- Rendering ----
+  function thumb(item) {
+    const box = el('div', SHORT[item.topic] || '•', 'thumb');
+    if (item.image) {
+      const img = el('img'); img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.referrerPolicy = 'no-referrer';
+      img.addEventListener('load', () => { if (img.naturalWidth >= 160) { box.textContent = ''; box.append(img); } }, { once: true });
+      img.src = item.image; // stays a colored placeholder until a sharp-enough image loads
+    }
+    return box;
+  }
+  function card(item) {
+    const art = el('article', '', 'card ' + item.topic);
+    const body = el('div');
+    body.append(el('div', LABELS[item.topic] || item.topic, 'topic'));
+    const h = el('h3'); h.append(link(item.href, item.headline)); body.append(h);
+    body.append(el('div', [host(item.href), ago(item.time)].filter(Boolean).join(' · '), 'meta'));
+    if (item.summary) body.append(el('p', item.summary, 'summary'));
+    const side = el('div', '', 'side');
+    side.append(thumb(item));
+    const star = el('button', '', 'star'); star.type = 'button';
+    const paint = () => {
+      const on = isSaved(item.href);
+      star.textContent = on ? '★' : '☆';
+      star.setAttribute('aria-pressed', String(on));
+      star.setAttribute('aria-label', (on ? 'Remove from saved: ' : 'Save for later: ') + item.headline);
     };
-    img.addEventListener('error', next);
-    img.addEventListener('load', () => {
-      if (img.naturalWidth < 400) next();
-      else img.style.maxWidth = 'min(100%, ' + img.naturalWidth + 'px)';
-    });
-    figure.append(img, element('figcaption', 'Image via ' + host));
-    next();
-    return figure;
+    star.addEventListener('click', () => { toggleSaved(item); paint(); updateSavedButton(); if (showSaved) render(); });
+    paint(); side.append(star);
+    art.append(body, side);
+    return art;
   }
-
-  function link(text, url, className) {
-    const anchor = element('a', text, className);
-    anchor.href = url.href;
-    anchor.target = '_blank';
-    anchor.rel = 'noopener noreferrer';
-    return anchor;
+  function topStories(items) {
+    const picks = [], used = new Set();
+    for (const item of items) {
+      if (used.has(item.topic)) continue;
+      used.add(item.topic); picks.push(item);
+      if (picks.length === 5) break;
+    }
+    return picks;
   }
-
-  function card({ topic, story, url, time }) {
-    const host = url.hostname.replace(/^www\./, '');
-    const article = element('article');
-    const heading = element('h2');
-    heading.append(link(story.headline, url));
-    article.append(element('div', labels[topic] || topic, 'topic ' + topic), heading,
-      element('p', [host, time ? ago(time) : ''].filter(Boolean).join(' · '), 'meta'));
-    const figure = picture(story, host);
-    if (figure) article.append(figure);
-    const text = typeof story.what_happened === 'string' && story.what_happened.trim();
-    if (text && !/^(the feed supplied|the source published)/i.test(text)) article.append(element('p', summary(text), 'summary'));
-    article.append(link('Read the full article at ' + host + ' →', url, 'read'));
-    return article;
+  function updateSavedButton() {
+    const n = readSaved().length, b = $('saved-toggle');
+    b.textContent = (showSaved ? '★ Saved' : '☆ Saved') + (n ? ` (${n})` : '');
+    b.setAttribute('aria-pressed', String(showSaved));
   }
-
+  function render() {
+    updateSavedButton();
+    const feed = $('feed'), top = $('top'), list = $('top-list');
+    if (showSaved) {
+      const saved = readSaved();
+      top.hidden = true;
+      feed.replaceChildren(...saved.map(card));
+      $('status').textContent = saved.length ? `${saved.length} saved ${saved.length === 1 ? 'story' : 'stories'}` : 'No saved stories yet. Tap ☆ on any story to save it.';
+      return;
+    }
+    const items = collect(data);
+    const picks = topStories(items), pickSet = new Set(picks.map(p => p.href));
+    list.replaceChildren(...picks.map(item => {
+      const li = el('li', '', item.topic);
+      li.append(el('div', LABELS[item.topic] || item.topic, 'topic'), link(item.href, item.headline),
+        el('div', [host(item.href), ago(item.time)].filter(Boolean).join(' · '), 'meta'));
+      return li;
+    }));
+    top.hidden = picks.length < 2;
+    const rest = top.hidden ? items : items.filter(i => !pickSet.has(i.href));
+    feed.replaceChildren(...rest.map(card));
+    $('status').textContent = items.length ? '' : 'No articles available right now.';
+    const d = new Date(data?.last_checked_at || data?.generated_at || 0);
+    const when = Number.isNaN(d.getTime()) || !d.getTime() ? '' : d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' });
+    $('updated').textContent = items.length ? `${items.length} stories${when ? ' · updated ' + when : ''}` : '';
+  }
   async function load() {
     if (loading) return;
-    loading = true;
-    const button = byId('refresh');
-    const status = byId('status');
-    const feed = byId('feed');
-    if (button) button.disabled = true;
-    status.textContent = 'Loading articles…';
+    loading = true; $('refresh').disabled = true;
+    if (!data) $('status').textContent = 'Loading articles…';
     try {
-      const response = await fetch('data/latest.json?ts=' + Date.now(), { cache: 'no-store' });
-      if (!response.ok) throw new Error('HTTP ' + response.status);
-      const data = await response.json();
-      const items = collect(data);
-      feed.replaceChildren(...items.map(card));
-      const date = new Date(data.last_checked_at || data.generated_at);
-      byId('updated').textContent = Number.isNaN(date.getTime()) ? '' : 'Updated ' +
-        date.toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
-      status.textContent = items.length ? '' : 'No articles available right now.';
-    } catch (error) {
-      console.error('Could not load the news feed', error);
-      status.textContent = feed.children.length ? 'Could not refresh. Showing the last loaded articles.' : 'Could not load articles.';
-    } finally {
-      loading = false;
-      if (button) button.disabled = false;
-    }
-  }
-  function start() {
-    byId('refresh')?.addEventListener('click', load);
-    load();
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start, { once: true });
-  else start();
-})();
-// Track new and unseen stories in this browser.
-(() => {
-  'use strict';
-
-  function startVisitTracker() {
-    const feed = document.getElementById('feed');
-    const updated = document.getElementById('updated');
-    if (!feed || !updated || document.getElementById('visit-counts')) return;
-
-    const counts = document.createElement('p');
-    counts.id = 'visit-counts';
-    counts.className = 'meta';
-    counts.hidden = true;
-    updated.after(counts);
-
-    const prefix = 'daily-briefings:story:v1:';
-    const history = new Map();
-    let canSave = true;
-
-    try {
-      for (const name of Object.keys(localStorage)) {
-        if (!name.startsWith(prefix)) continue;
-        const value = Number(localStorage.getItem(name));
-        if (Number.isFinite(value) && value !== 0) {
-          history.set(name.slice(prefix.length), value > 0);
-        }
-      }
+      const res = await fetch('data/latest.json?ts=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      data = await res.json();
+      render();
     } catch {
-      canSave = false;
-    }
-
-    // Keep the starting point fixed while this page is open.
-    let baseline = history.size ? new Set(history.keys()) : null;
-    const visibleStories = new Map();
-    const timers = new Map();
-
-    function storyKey(link) {
-      const url = new URL(link.href);
-      for (const name of [...url.searchParams.keys()]) {
-        if (/^(utm_|fbclid$|gclid$)/i.test(name)) url.searchParams.delete(name);
-      }
-      url.searchParams.sort();
-      return url.hostname.replace(/^www\./, '') +
-        url.pathname.replace(/\/$/, '') + url.search;
-    }
-
-    function save(key, seen) {
-      if (canSave) {
-        try {
-          // Another tab may already have marked this headline seen.
-          seen = seen || Number(localStorage.getItem(prefix + key)) > 0;
-          localStorage.setItem(prefix + key, String(seen ? Date.now() : -Date.now()));
-        } catch {
-          canSave = false;
-        }
-      }
-      history.set(key, seen);
-    }
-
-    function updateCounts() {
-      let fresh = 0;
-      let unseen = 0;
-      for (const key of visibleStories.keys()) {
-        if (!baseline.has(key)) fresh++;
-        if (!history.get(key)) unseen++;
-      }
-      counts.hidden = visibleStories.size === 0;
-      counts.textContent = canSave
-        ? `${fresh} new since your last visit · ${unseen} unseen`
-        : `${fresh} new this session · ${unseen} unseen`;
-    }
-
-    function markSeen(key) {
-      const entry = visibleStories.get(key);
-      if (!entry) return;
-      save(key, true);
-      entry.badge?.remove();
-      observer?.unobserve(entry.heading);
-      updateCounts();
-    }
-
-    function cancelTimer(heading) {
-      clearTimeout(timers.get(heading));
-      timers.delete(heading);
-    }
-
-    const observer = 'IntersectionObserver' in window
-      ? new IntersectionObserver(entries => {
-          for (const entry of entries) {
-            const heading = entry.target;
-            cancelTimer(heading);
-            if (document.hidden || entry.intersectionRatio < 0.75) continue;
-            timers.set(heading, setTimeout(() => {
-              timers.delete(heading);
-              if (!document.hidden && heading.isConnected) {
-                markSeen(heading.dataset.visitKey);
-              }
-            }, 1500));
-          }
-        }, { threshold: [0, 0.75] })
-      : null;
-
-    function watchUnseen() {
-      observer?.disconnect();
-      for (const heading of timers.keys()) cancelTimer(heading);
-      if (document.hidden) return;
-      for (const [key, entry] of visibleStories) {
-        if (!history.get(key)) observer?.observe(entry.heading);
-      }
-    }
-
-    function scanFeed() {
-      visibleStories.clear();
-      for (const article of feed.querySelectorAll('article')) {
-        const heading = article.querySelector('h2');
-        const link = heading?.querySelector('a[href]');
-        if (!link) continue;
-        const key = storyKey(link);
-        heading.dataset.visitKey = key;
-        visibleStories.set(key, { article, heading });
-      }
-
-      // An empty or failed first load should not establish a baseline.
-      const firstVisit = baseline === null && visibleStories.size > 0;
-      if (firstVisit) baseline = new Set(visibleStories.keys());
-
-      for (const [key, entry] of visibleStories) {
-        if (!history.has(key)) save(key, firstVisit);
-        entry.article.querySelector('.visit-marker')?.remove();
-        if (history.get(key)) continue;
-        const badge = document.createElement('span');
-        badge.className = 'visit-marker';
-        badge.textContent = baseline.has(key) ? ' · Unseen' : ' · New';
-        entry.article.querySelector('.topic')?.append(badge);
-        entry.badge = badge;
-      }
-      updateCounts();
-      watchUnseen();
-    }
-
-    function onOpen(event) {
-      if (event.button > 1) return;
-      const heading = event.target.closest('a')?.closest('article')?.querySelector('h2');
-      if (heading?.dataset.visitKey) markSeen(heading.dataset.visitKey);
-    }
-
-    feed.addEventListener('click', onOpen);
-    feed.addEventListener('auxclick', onOpen);
-    document.addEventListener('visibilitychange', watchUnseen);
-    window.addEventListener('storage', event => {
-      if (!event.key?.startsWith(prefix) || !event.newValue) return;
-      const key = event.key.slice(prefix.length);
-      const seen = Number(event.newValue) > 0;
-      history.set(key, seen);
-      if (seen) visibleStories.get(key)?.badge?.remove();
-      updateCounts();
-    });
-
-    // The reader replaces the feed's direct children after loading or refreshing.
-    new MutationObserver(scanFeed).observe(feed, { childList: true });
-    scanFeed();
+      $('status').textContent = data ? 'Could not refresh. Showing the last loaded articles.' : 'Could not load articles.';
+    } finally { loading = false; $('refresh').disabled = false; }
   }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', startVisitTracker, { once: true });
-  } else {
-    startVisitTracker();
-  }
+  $('refresh').addEventListener('click', load);
+  $('saved-toggle').addEventListener('click', () => { showSaved = !showSaved; render(); });
+  load();
 })();
