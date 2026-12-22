@@ -768,7 +768,7 @@ def main():
     if not results and not any(v['developments'] for v in output['briefings'].values()):
         print('No feeds or saved articles available; preserving the existing file.',file=sys.stderr)
         return 1
-            add_page_images(output)
+    add_page_images(output)
     dest.parent.mkdir(exist_ok=True)
     tmp=dest.with_suffix('.tmp'); tmp.write_text(json.dumps(output,indent=2,ensure_ascii=False)+'\n',encoding='utf-8'); tmp.replace(dest)
     return 0
