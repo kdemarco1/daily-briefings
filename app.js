@@ -170,6 +170,26 @@
       $('status').textContent = data ? 'Could not refresh. Showing the last loaded articles.' : 'Could not load articles.';
     } finally { loading = false; $('refresh').disabled = false; }
   }
+  // ---- Light/dark theme (dark is the default; same storage key as before) ----
+  const THEME_KEY = 'daily-briefings:theme';
+  function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', theme === 'light' ? '#faf9f6' : '#101521');
+    const btn = $('reader-theme');
+    if (btn) {
+      const label = theme === 'dark' ? 'Dark mode. Switch to light mode' : 'Light mode. Switch to dark mode';
+      btn.setAttribute('aria-label', label);
+      btn.title = label;
+    }
+  }
+  applyTheme(document.documentElement.dataset.theme === 'light' ? 'light' : 'dark');
+  $('reader-theme')?.addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+    applyTheme(next);
+    try { localStorage.setItem(THEME_KEY, next); } catch {}
+  });
+
   $('refresh').addEventListener('click', load);
   $('saved-toggle').addEventListener('click', () => { showSaved = !showSaved; render(); });
   load();
