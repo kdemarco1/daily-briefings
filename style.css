@@ -89,4 +89,182 @@ body {
   border-radius: .6rem;
 }
 #feed figcaption { color: var(--reading-muted); font-size: .8rem; margin-top: .4rem; }
+  <style>
+    :root {
+      color-scheme: dark;
+      --page-bg: #101521;
+      --control-bg: #192233;
+      --reading-text: #edf2fa;
+      --reading-muted: #b0bed1;
+      --reading-link: #8ae1ce;
+      --divider: #344155;
+      --control-border: #64748b;
+      --space: #c4b5fd;
+      --ai: #f0abda;
+      --technology: #93c5fd;
+      --cybersecurity: #f6c487;
+      --world: #9ce2b7;
+      --theme-icon: #c4b5fd;
+    }
 
+    :root[data-theme="light"] {
+      color-scheme: light;
+      --page-bg: #faf9f6;
+      --control-bg: #ffffff;
+      --reading-text: #202b36;
+      --reading-muted: #526170;
+      --reading-link: #006653;
+      --divider: #ccd3d8;
+      --control-border: #788694;
+      --space: #64449a;
+      --ai: #92386e;
+      --technology: #285c98;
+      --cybersecurity: #8a4c12;
+      --world: #28694c;
+      --theme-icon: #985700;
+    }
+
+    * { box-sizing: border-box; }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+      background: var(--page-bg);
+      color: var(--reading-text);
+      font-family: system-ui, sans-serif;
+    }
+
+    .briefings-page {
+      width: min(100%, 46rem);
+      margin: 0 auto;
+      padding: 0 clamp(1rem, 4vw, 2rem) 3rem;
+      background: var(--page-bg);
+    }
+
+    .briefings-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .75rem 1rem;
+      padding: 1.25rem 0 1rem;
+      background: var(--page-bg);
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .briefings-header h1 {
+      margin: 0;
+      color: var(--reading-text);
+      font-size: 1.15rem;
+      line-height: 1.4;
+      letter-spacing: .035em;
+    }
+
+    #updated,
+    #visit-counts,
+    #status {
+      margin: .3rem 0 0;
+      color: var(--reading-muted);
+      font-size: .875rem;
+      line-height: 1.5;
+    }
+
+    #status:not(:empty) { margin-top: 1rem; }
+    #status:empty { display: none; }
+
+    .reader-controls {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+    }
+
+    .reader-controls button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .4rem;
+      min-height: 2.75rem;
+      margin: 0;
+      padding: .35rem .8rem;
+      border: 1px solid var(--control-border);
+      border-radius: 999px;
+      background: var(--control-bg);
+      color: var(--reading-text);
+      font: 600 .875rem/1 system-ui, sans-serif;
+      cursor: pointer;
+    }
+
+    .reader-controls button:hover { border-color: var(--reading-text); }
+    .reader-controls button:disabled { opacity: .6; cursor: wait; }
+
+    .reader-controls button:focus-visible,
+    #feed a:focus-visible {
+      outline: 2px solid var(--reading-link);
+      outline-offset: 3px;
+    }
+
+    .theme-symbol {
+      color: var(--theme-icon);
+      font-size: 1.25rem;
+      line-height: 1;
+    }
+
+    [data-theme="dark"] .light-label,
+    [data-theme="light"] .dark-label {
+      display: none;
+    }
+
+    #feed,
+    #feed article {
+      background: var(--page-bg);
+      color: var(--reading-text);
+    }
+
+    #feed article {
+      padding: clamp(1.25rem, 3vw, 2rem) 0;
+      border: 0;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    #feed h2 {
+      margin: .4rem 0;
+      font-size: clamp(1.3rem, 1rem + 1vw, 1.8rem);
+      line-height: 1.23;
+      letter-spacing: -.025em;
+      overflow-wrap: break-word;
+    }
+
+    #feed h2 a { color: var(--reading-text); text-decoration: none; }
+    #feed a:hover { text-decoration: underline; }
+    #feed .read,
+    #feed .meta a { color: var(--reading-link); }
+
+    #feed .meta,
+    #feed figcaption { color: var(--reading-muted); }
+
+    #feed .summary {
+      max-width: 66ch;
+      color: var(--reading-text);
+      font-size: 1.0625rem;
+      line-height: 1.65;
+    }
+
+    #feed .topic.space { color: var(--space); }
+    #feed .topic.ai { color: var(--ai); }
+    #feed .topic.technology { color: var(--technology); }
+    #feed .topic.cybersecurity { color: var(--cybersecurity); }
+    #feed .topic.world { color: var(--world); }
+
+    #feed figure { margin: 1rem 0; }
+    #feed figure img {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      max-height: min(65vh, 32rem);
+      height: auto;
+      margin-inline: auto;
+      object-fit: contain;
+      border-radius: .6rem;
+    }
+  </style>
