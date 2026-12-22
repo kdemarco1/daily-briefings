@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T16:08:12.803941+00:00",
-  "window_start": "2026-12-21T16:08:12.803941+00:00",
-  "window_end": "2026-12-22T16:08:12.803941+00:00",
+  "generated_at": "2026-12-22T16:39:04.002103+00:00",
+  "window_start": "2026-12-21T16:39:04.002103+00:00",
+  "window_end": "2026-12-22T16:39:04.002103+00:00",
   "briefings": {
     "ai": {
       "title": "AI | News",
@@ -438,32 +438,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-          "what_happened": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Jet Propulsion Laboratory (2026-12-21). NASA Odyssey’s Final Images of Mars Show Cratered Landscape. NASA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
-          ],
-          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
-          "images": [
-            "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
-            "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
-            "https://www.nasa.gov/wp-content/uploads/2026/12/e1-pia26845-nasas-odyssey-mission-by-the-numbers.jpg?w=2048",
-            "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/beta-carinae/Roman-Beta-Carina-Thumb.jpg",
-            "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2024/07/pia26344-figa-2500x.jpg",
-            "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/general/images/2024/03/pia24173-crop.jpg"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T16:36:57+00:00",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -524,6 +498,27 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-08-19T15:00:00+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Astronomers find strongest evidence yet that Betelgeuse has a companion",
+          "what_happened": "At long last, astronomers have firm evidence that Betelgeuse, one of the most famous stars in the night sky, is not alone. Using the European Southern Observatory’s Very Large Telescope (ESO's VLT), a team led by French researcher Miguel Montargès obtained the clearest image ever of what likely is Betelgeuse B, the star orbiting Betelgeuse. “This is the conclusion of a century-long quest,” says Montargès.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-07-28). Astronomers find strongest evidence yet that Betelgeuse has a companion.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Observatory publication",
+            "Selected for: Astronomy result tied to a reported observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2611/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2611a.jpg",
+          "images": [
+            "https://cdn.eso.org/images/screen/eso2611a.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-07-28T12:00:00+00:00",
           "coverage": "earlier"
         }
       ],
