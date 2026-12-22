@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T15:30:56.444968+00:00",
-  "window_start": "2026-12-21T15:30:56.444968+00:00",
-  "window_end": "2026-12-22T15:30:56.444968+00:00",
+  "generated_at": "2026-12-22T16:02:20.076861+00:00",
+  "window_start": "2026-12-21T16:02:20.076861+00:00",
+  "window_end": "2026-12-22T16:02:20.076861+00:00",
   "briefings": {
     "ai": {
       "title": "AI | News",
@@ -150,26 +150,6 @@
           "confidence": "Preliminary",
           "published_at": "2026-12-21T16:42:11+00:00",
           "coverage": "fresh"
-        },
-        {
-          "headline": "China vows measures against US laws to restrict AI chip exports",
-          "what_happened": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: BBC News (2026-12-21). China vows measures against US laws to restrict AI chip exports.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: World reporting with a direct topic overlap",
-            "Earlier coverage: saved from an earlier update."
-          ],
-          "sources": [
-            "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
-          ],
-          "image": "",
-          "images": [],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T15:54:41+00:00",
-          "coverage": "saved"
         },
         {
           "headline": "What does it mean to be a scientist in a world with AI?",
@@ -332,10 +312,10 @@
           "sources": [
             "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
           ],
-          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg",
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg?w=2048",
           "images": [
-            "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg",
-            "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg?w=2048"
+            "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg?w=2048",
+            "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg"
           ],
           "confidence": "Preliminary",
           "published_at": "2026-12-21T21:05:16+00:00",
@@ -545,27 +525,6 @@
           "confidence": "Preliminary",
           "published_at": "2026-08-19T15:00:00+00:00",
           "coverage": "earlier"
-        },
-        {
-          "headline": "Astronomers find strongest evidence yet that Betelgeuse has a companion",
-          "what_happened": "At long last, astronomers have firm evidence that Betelgeuse, one of the most famous stars in the night sky, is not alone. Using the European Southern Observatory’s Very Large Telescope (ESO's VLT), a team led by French researcher Miguel Montargès obtained the clearest image ever of what likely is Betelgeuse B, the star orbiting Betelgeuse. “This is the conclusion of a century-long quest,” says Montargès.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: European Southern Observatory (2026-07-28). Astronomers find strongest evidence yet that Betelgeuse has a companion.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Observatory publication",
-            "Selected for: Astronomy result tied to a reported observation"
-          ],
-          "sources": [
-            "https://www.eso.org/public/news/eso2611/"
-          ],
-          "image": "https://cdn.eso.org/images/screen/eso2611a.jpg",
-          "images": [
-            "https://cdn.eso.org/images/screen/eso2611a.jpg"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-07-28T12:00:00+00:00",
-          "coverage": "earlier"
         }
       ],
       "monitoring": [],
@@ -579,13 +538,51 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "USPS confirms cyberattack after 'The Cabal' claims data theft",
         "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
         "Yazio data breach exposes personal data of 26.5 million users",
-        "EFF's new browser extension strips Google and Bing down to Just the Links",
-        "Less diligence, smaller stakes — how VC has changed in the last decade",
-        "Earendil releases Pi Roam, an open source agentic operating system"
+        "EFF's new browser extension strips Google and Bing down to Just the Links"
       ],
       "developments": [
+        {
+          "headline": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "what_happened": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sarah Perez (2026-12-22). Have your Muse talk to my Muse, and we’ll get something on the calendar. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-22T15:45:15+00:00",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+          "what_happened": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Lawrence Abrams (2026-12-22). USPS confirms cyberattack after 'The Cabal' claims data theft. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+          ],
+          "image": "",
+          "images": [],
+          "confidence": "Preliminary",
+          "published_at": "2026-12-22T15:36:47+00:00",
+          "coverage": "fresh"
+        },
         {
           "headline": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
           "what_happened": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
