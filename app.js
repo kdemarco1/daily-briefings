@@ -96,6 +96,19 @@
     }
     return box;
   }
+  function starButton(item) {
+  const star = el('button', '', 'star');
+  star.type = 'button';
+  const paint = () => {
+    const on = isSaved(item.href);
+    star.textContent = on ? '★' : '☆';
+    star.setAttribute('aria-pressed', String(on));
+    star.setAttribute('aria-label', (on ? 'Remove from saved: ' : 'Save for later: ') + item.headline);
+  };
+  star.addEventListener('click', () => { toggleSaved(item); paint(); updateSavedButton(); if (showSaved) render(); });
+  paint();
+  return star;
+}
   function card(item) {
     const art = el('article', '', 'card ' + item.topic);
     const body = el('div');
@@ -146,7 +159,7 @@
     list.replaceChildren(...picks.map(item => {
       const li = el('li', '', item.topic);
       li.append(el('div', LABELS[item.topic] || item.topic, 'topic'), link(item.href, item.headline),
-        el('div', [host(item.href), ago(item.time)].filter(Boolean).join(' · '), 'meta'));
+          el('div', [host(item.href), ago(item.time)].filter(Boolean).join(' · '), 'meta'), starButton(item));
       return li;
     }));
     top.hidden = picks.length < 2;
