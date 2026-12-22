@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T16:59:30.677760+00:00",
-  "window_start": "2026-12-21T16:59:30.677760+00:00",
-  "window_end": "2026-12-22T16:59:30.677760+00:00",
+  "generated_at": "2026-12-22T17:01:58.012340+00:00",
+  "window_start": "2026-12-21T17:01:58.012340+00:00",
+  "window_end": "2026-12-22T17:01:58.012340+00:00",
   "briefings": {
     "ai": {
       "title": "AI | News",
@@ -392,32 +392,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "What's the real story behind the infamous 'Face on Mars'?",
-          "what_happened": "In 1976, NASA's Viking 1 probe spotted what appeared to resemble a human face peering back at it from the surface of Mars. How did the popular legend gain so much traction?",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Micah Hanks (2026-12-21). What's the real story behind the infamous 'Face on Mars'?. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/Wv4wVhW9WBx3zqUitLuvCW-1920-80.jpg",
-          "images": [
-            "https://cdn.mos.cms.futurecdn.net/Wv4wVhW9WBx3zqUitLuvCW-1920-80.jpg",
-            "https://cdn.mos.cms.futurecdn.net/Wv4wVhW9WBx3zqUitLuvCW-1200-80.jpg",
-            "https://cdn.mos.cms.futurecdn.net/sahBax6nuWjBYadL6dvCk9-1920-80.jpg",
-            "https://cdn.mos.cms.futurecdn.net/TqjwZGJLdbZmbSidKxoTBS-1920-80.jpg",
-            "https://cdn.mos.cms.futurecdn.net/B5PDUVSYhWS8A3wNvR9nNo-1920-80.jpg",
-            "https://cdn.mos.cms.futurecdn.net/VE7eeqwiqikyZVq95ZCR95-1920-80.jpg"
-          ],
-          "confidence": "Preliminary",
-          "published_at": "2026-12-21T17:00:00+00:00",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -520,6 +494,27 @@
           ],
           "confidence": "Preliminary",
           "published_at": "2026-07-15T12:00:00+00:00",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Older than the Sun: Astronomers find new clues to the origin of interstellar comet 3I/ATLAS",
+          "what_happened": "Astronomers have used the European Southern Observatory's Very Large Telescope (ESO's VLT) to study the composition of 3I/ATLAS, the brightest interstellar object ever seen, in detail. By measuring specific chemical fingerprints — the first observations of this kind for a comet that formed outside the Solar System — they found that 3I/ATLAS likely originated in the outskirts of an old star system. The findings shine new light on the formation history of this comet, indicating that it may be much older than the Sun.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-07-06). Older than the Sun: Astronomers find new clues to the origin of interstellar comet 3I/ATLAS.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Observatory publication",
+            "Selected for: Astronomy result tied to a reported observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2608/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2608a.jpg",
+          "images": [
+            "https://cdn.eso.org/images/screen/eso2608a.jpg"
+          ],
+          "confidence": "Preliminary",
+          "published_at": "2026-07-06T09:00:00+00:00",
           "coverage": "earlier"
         }
       ],
@@ -659,28 +654,28 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Earendil releases Pi Roam, an open source agentic operating system",
-          "what_happened": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+          "headline": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+          "what_happened": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Tim Fernholz (2026-12-21). Earendil releases Pi Roam, an open source agentic operating system. TechCrunch.",
+            "Citation: CISA (2026-12-18). CISA Adds 10 Known Exploited Vulnerabilities to Catalog. CISA.",
             "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
+            "Source type: Official security source",
+            "Selected for: CVE with reported active exploitation"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+            "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
           ],
           "image": "",
           "images": [],
           "confidence": "Preliminary",
-          "published_at": "2026-12-21T17:00:00+00:00",
-          "coverage": "fresh"
+          "published_at": "2026-12-18T12:00:00+00:00",
+          "coverage": "earlier"
         }
       ],
       "monitoring": [],
       "research": [],
-      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
+      "editorial_note": "Source-feed digest ranked by concrete evidence signals and source type. Citation metadata comes from feeds. Linked pages and claims are not independently verified. Includes earlier coverage; see original publication dates. Preferred feeds unavailable: Reuters. Some supporting feeds did not load.",
       "feed_errors": [
         "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
         "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
