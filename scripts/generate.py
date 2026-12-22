@@ -15,7 +15,8 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 UTC = dt.timezone.utc
-PER_TOPIC = 5
+# How many stories each topic gets (more Space, Tech, and AI; fewer World Events).
+PER_TOPIC = {'space': 8, 'technology': 7, 'ai': 7, 'cybersecurity': 5, 'world': 3}
 TITLES = {
     'space': 'SPACE | Daily Scientific Intelligence Briefing',
     'technology': 'TECHNOLOGY | Daily Technology & Cybersecurity Briefing',
@@ -258,8 +259,8 @@ def image_for(el):
     return max(found)[1] if found else ''
 
 
-OG_TOPICS = ('space', 'world', 'technology', 'ai', 'cybersecurity')
-OG_LIMIT = 25
+OG_TOPICS = ('space', 'technology', 'ai', 'cybersecurity', 'world')
+OG_LIMIT = 30
 
 
 def page_image(url):
@@ -622,20 +623,21 @@ def main():
 
     output = dict(generated_at=now.isoformat(), window_start=start.isoformat(), window_end=now.isoformat(), briefings={})
     for c in ('cybersecurity', 'ai', 'technology', 'space', 'world'):
+        limit = PER_TOPIC[c]
         configured = list(dict.fromkeys([*FOCUS[c], *supports(c)]))
         entries = [i for u in configured for i in results.get(u, [])]
         fresh = [i for i in entries if start <= i['published'] <= now]
         earlier = [i for i in entries if i['published'] < start]
         developments = []
-        # Fill up to PER_TOPIC: best fresh stories, then other fresh, then earlier ones.
+        # Fill up to this topic's limit: best fresh stories, then other fresh, then earlier ones.
         for pool, label in ((fresh, 'fresh'), (earlier, 'earlier')):
             for ranker in (priority, browse_priority):
-                if len(developments) >= PER_TOPIC:
+                if len(developments) >= limit:
                     break
-                for item in select(c, pool, used, ranker=ranker)[:PER_TOPIC - len(developments)]:
+                for item in select(c, pool, used, ranker=ranker)[:limit - len(developments)]:
                     remember(item['url'], item['title'], item.get('doi', ''))
                     developments.append(dict(development(item), coverage=label))
-        saved = carry_forward(c, PER_TOPIC - len(developments))
+        saved = carry_forward(c, limit - len(developments))
         developments += saved
         developments.sort(key=lambda row: row.get('published_at') or '', reverse=True)
 
