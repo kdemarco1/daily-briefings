@@ -155,25 +155,74 @@
     feed.replaceChildren(...items.map(card));
     setText('status', items.length ? '' : 'No articles available right now.');
     const d = new Date(data?.last_checked_at || data?.generated_at || 0);
-    const when = Number.isNaN(d.getTime()) || !d.getTime() ? '' : d.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' });
+        const when = !d.getTime() || Number.isNaN(d.getTime())
+      ? ''
+      : d.toLocaleString(undefined, {
+          month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'
+        });
     setText('updated', items.length ? `${items.length} stories${when ? ' · updated ' + when : ''}` : '');
   }
+  let lastCheck = 0;
+
   async function load() {
     if (loading) return;
     loading = true;
-    if ($('refresh')) $('refresh').disabled = true;
-    if (!data) setText('status', 'Loading articles…');
+
+    const button = $('refresh');
+    if (button) button.disabled = true;
+    setText('status', data ? 'Checking for updates…' : 'Loading articles…');
+
     try {
-      const res = await fetch('data/latest.json?ts=' + Date.now(), { cache: 'no-store' });
+      const res = await fetch('data/latest.json?ts=' + Date.now(), {
+        cache: 'no-store'
+      });
       if (!res.ok) throw new Error('HTTP ' + res.status);
-      data = await res.json();
+
+      const next = await res.json();
+      if (!next?.briefings || typeof next.briefings !== 'object' ||
+          Array.isArray(next.briefings)) {
+        throw new Error('The published feed is missing its briefings.');
+      }
+
+      const previousLinks = data
+        ? new Set(collect(data).map(item => item.href))
+        : null;
+
+      data = next;
       render();
+      lastCheck = Date.now();
+
+      const checkedAt = new Date(lastCheck).toLocaleTimeString(undefined, {
+        hour: 'numeric', minute: '2-digit'
+      });
+      const items = collect(data);
+      let message = `Checked at ${checkedAt}`;
+
+      if (!items.length) {
+        message += ' · No published stories available.';
+      } else if (previousLinks) {
+        const added = items.filter(item => !previousLinks.has(item.href)).length;
+        message += added
+          ? ` · ${added} new ${added === 1 ? 'story' : 'stories'}`
+          : ' · No new stories';
+      }
+
+      if (showSaved) {
+        // Keep the saved-story count or empty-state instructions visible.
+        const savedStatus = $('status')?.textContent;
+        if (savedStatus) message += ' · ' + savedStatus;
+      }
+      setText('status', message);
     } catch (err) {
       console.error('Daily Briefings:', err);
-      setText('status', data ? 'Could not refresh. Showing the last loaded articles.' : 'Could not load articles.');
+      setText('status', showSaved
+        ? 'Could not refresh the live feed. Your saved stories are still available.'
+        : data
+          ? 'Could not refresh. Showing the last loaded articles.'
+          : 'Could not load articles. Check your connection and tap Refresh.');
     } finally {
       loading = false;
-      if ($('refresh')) $('refresh').disabled = false;
+      if (button) button.disabled = false;
     }
   }
 
@@ -198,5 +247,13 @@
 
   $('refresh')?.addEventListener('click', load);
   $('saved-toggle')?.addEventListener('click', () => { showSaved = !showSaved; render(); });
+    function refreshOnReturn() {
+    if (!document.hidden && Date.now() - lastCheck >= 60_000) {
+      load();
+    }
+  }
+
+  document.addEventListener('visibilitychange', refreshOnReturn);
+  window.addEventListener('pageshow', refreshOnReturn);
   load();
 })();
