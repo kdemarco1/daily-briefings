@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T15:18:22.268921+00:00",
-  "window_start": "2026-12-22T15:18:22.268921+00:00",
-  "window_end": "2026-12-23T15:18:22.268921+00:00",
+  "generated_at": "2026-12-23T15:20:23.291324+00:00",
+  "window_start": "2026-12-22T15:20:23.291324+00:00",
+  "window_end": "2026-12-23T15:20:23.291324+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -555,26 +555,26 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Different type of mpox on the rise in US, warns CDC",
+        "Former Republican Kansas mayor pardoned for voting as a non-citizen",
         "Andy Sparrow answers readers questions on Burnham, Reform and more – UK politics live",
-        "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt"
+        "Different type of mpox on the rise in US, warns CDC"
       ],
       "developments": [
         {
-          "headline": "Different type of mpox on the rise in US, warns CDC",
-          "what_happened": "CDC says risk posed by new strain is low for most people in US, but for men who have sex with men it’s low to moderate Health authorities have warned that a different type of mpox, formerly known as monkeypox, is spreading in the US. A health advisory from the Centers for Disease Control and Prevention (CDC) on Monday notes “since August 2026, an increasing proportion of clade I cases in the United States have been reported in individuals with no recent international travel or known links to people who had...",
+          "headline": "Former Republican Kansas mayor pardoned for voting as a non-citizen",
+          "what_happened": "A legal permanent resident who was born in Mexico, Joe Ceballos said he didn’t realize he wasn’t supposed to vote A two-time Republican mayor of a small city in south-western Kansas has been pardoned for voting as a non-citizen after saying he cast election ballots without knowing it was illegal. Joe Ceballos, formerly mayor of Coldwater, Kansas, was pardoned on Tuesday by Laura Kelly, the outgoing Democratic governor, who said that he “is deserving of executive discretion to grant a full and unconditional...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Edward Helmore (2026-12-23). Different type of mpox on the rise in US, warns CDC. The Guardian.",
+            "Citation: Edward Helmore (2026-12-23). Former Republican Kansas mayor pardoned for voting as a non-citizen. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc"
+            "https://www.theguardian.com/us-news/2026/dec/23/republican-kansas-mayor-joe-ceballos-pardoned-non-citizen-voting"
           ],
-          "image": "https://i.guim.co.uk/img/media/d06dbd2229fbee2a247dfdb86f65ee0c82329852/497_0_4164_3332/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=4fb69d5c858bdfbe5de21f4a8c94e454",
-          "published_at": "2026-12-23T14:43:13+00:00",
+          "image": "https://i.guim.co.uk/img/media/aff9cd6bc7d3ed7427d155edc7cc28f348bac495/432_0_2411_1929/master/2411.jpg?width=700&quality=85&auto=format&fit=max&s=ccff5e54d32ec09aa46a101969127a0b",
+          "published_at": "2026-12-23T15:13:26+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -592,25 +592,25 @@
             "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update"
           ],
           "image": "https://i.guim.co.uk/img/media/cc392f89a985a53e380c523185da7b8fd446246a/623_102_4807_3845/master/4807.jpg?width=700&quality=85&auto=format&fit=max&s=e293343eb1389744888e402cecfc320c",
-          "published_at": "2026-12-23T14:42:13+00:00",
+          "published_at": "2026-12-23T15:06:20+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
-          "what_happened": "Felix Cassel’s reported role is latest in series of controversial hires by far-right state government in Germany The justice minister in Saxony-Anhalt has hired a convicted criminal as his head of office, according to German media. It is the latest controversial appointment to the first German state government to be led by a far-right party since the second world war. Felix Cassel, 30, was convicted of causing grievous bodily harm and carrying out a hit and run after ramming his car into a protester at a...",
+          "headline": "Different type of mpox on the rise in US, warns CDC",
+          "what_happened": "CDC says risk posed by new strain is low for most people in US, but for men who have sex with men it’s low to moderate Health authorities have warned that a different type of mpox, formerly known as monkeypox, is spreading in the US. A health advisory from the Centers for Disease Control and Prevention (CDC) on Monday notes “since August 2026, an increasing proportion of clade I cases in the United States have been reported in individuals with no recent international travel or known links to people who had...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Kate Connolly in Berlin (2026-12-23). AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt. The Guardian.",
+            "Citation: Edward Helmore (2026-12-23). Different type of mpox on the rise in US, warns CDC. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right"
+            "https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc"
           ],
-          "image": "https://i.guim.co.uk/img/media/48a45d7b7b5cf7152415a5204c69f07d4e4a0731/601_0_4519_3616/master/4519.jpg?width=700&quality=85&auto=format&fit=max&s=204ce78f28cc80a710dd55f4bd5bbc4b",
-          "published_at": "2026-12-23T14:33:16+00:00",
+          "image": "https://i.guim.co.uk/img/media/d06dbd2229fbee2a247dfdb86f65ee0c82329852/497_0_4164_3332/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=4fb69d5c858bdfbe5de21f4a8c94e454",
+          "published_at": "2026-12-23T14:43:13+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
