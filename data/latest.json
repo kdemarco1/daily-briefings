@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T20:15:55.542853+00:00",
-  "window_start": "2026-12-22T20:15:55.542853+00:00",
-  "window_end": "2026-12-23T20:15:55.542853+00:00",
+  "generated_at": "2026-12-23T21:04:04.682898+00:00",
+  "window_start": "2026-12-22T21:04:04.682898+00:00",
+  "window_end": "2026-12-23T21:04:04.682898+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -211,38 +211,38 @@
           "coverage": "fresh"
         },
         {
-          "headline": "AI agents are asking questions about their consciousness",
-          "what_happened": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+          "headline": "Hardening Neural Networks for Space",
+          "what_happened": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Amanda Silberling (2026-12-22). AI agents are asking questions about their consciousness. TechCrunch.",
+            "Citation: Berkeley AI Research (2026-12-21). Hardening Neural Networks for Space.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
+            "Selected for: Reported AI research method and result"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+            "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
           ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
-          "published_at": "2026-12-22T20:43:51+00:00",
+          "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/image5.gif",
+          "published_at": "2026-12-21T21:30:00+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
-          "headline": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-          "what_happened": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+          "headline": "A better way to identify unknown molecules",
+          "what_happened": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Jagmeet Singh (2026-12-22). Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed. TechCrunch.",
+            "Citation: Adam Zewe | MIT News (2026-12-09). A better way to identify unknown molecules. MIT News.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Reported court, regulatory, or enforcement action"
+            "Selected for: Reported AI research method and result"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+            "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
           ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
-          "published_at": "2026-12-22T13:33:18+00:00",
+          "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-SpectralPrediction-01-press.jpg?itok=G3vrQYX6",
+          "published_at": "2026-12-09T10:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         }
@@ -296,7 +296,7 @@
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg",
           "published_at": "2026-12-22T20:30:45+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -513,38 +513,38 @@
           "coverage": "fresh"
         },
         {
-          "headline": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-          "what_happened": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
+          "headline": "Watch the biggest full moon of the year today with this free supermoon livestream",
+          "what_happened": "The biggest full moon of 2026 is almost here, and you can catch a close-up view of the celestial spectacle from the comfort of home.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Jessica Taveau (2026-12-22). NASA’s Golden Age: Historic 2026, From Moon to Mars. NASA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
-          ],
-          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20260828-admin-0036large.jpg?w=1920",
-          "published_at": "2026-12-22T20:29:55+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "NASA Selects Voyager Technologies To Deliver Technology Demonstrator For Their Moon Base",
-          "what_happened": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Matthew Williams, Matthew Williams (https://www.universetoday.com/authors/houseofwilliams) (2026-12-22). NASA Selects Voyager Technologies To Deliver Technology Demonstrator For Their Moon Base. Universe Today.",
+            "Citation: Samantha Mathewson (2026-12-23). Watch the biggest full moon of the year today with this free supermoon livestream. Space.com.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
           ],
           "sources": [
-            "https://www.universetoday.com/articles/nasa-selects-voyager-technologies-to-deliver-technology-demonstrator-for-their-moon-base"
+            "https://www.space.com/stargazing/watch-the-biggest-full-moon-of-the-year-today-with-this-free-supermoon-livestream"
           ],
-          "image": "https://www.universetoday.com/article_images/pia26708-figb_20261222_200803.jpg",
-          "published_at": "2026-12-22T20:09:32+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/PewarWfdaYUtpn5Fj4fsmV-1920-80.jpg",
+          "published_at": "2026-12-23T13:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
+          "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-12-18). Ancient star with unique chemistry gives clues about first stars in the Universe.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2616/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2616a.jpg",
+          "published_at": "2026-12-18T11:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         }
@@ -555,29 +555,11 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
         "US contractor missing since 2022 is dead according to DNA provided by Taliban",
-        "Greek court orders detention of PM’s former aide over wiretapping scandal"
+        "Greek court orders detention of PM’s former aide over wiretapping scandal",
+        "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs"
       ],
       "developments": [
-        {
-          "headline": "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
-          "what_happened": "Guardian readers have their chance to ask about Westminster Chris Philp , the shadow home secretary, has been tweeting this morning about migrants. He has not said anything about the government’s plans to reorganise police forces in England and Wales (see 9.22am ). But Neil O’Brien , the shadow minister for policy renewal and development, has commented. He posted this on social media . We’ve set out plans to fund 10,000 more police and 50,000 more prison places. Burnham offers only more distracting chaos - this...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Andrew Sparrow (2026-12-23). Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update"
-          ],
-          "image": "https://i.guim.co.uk/img/media/cc392f89a985a53e380c523185da7b8fd446246a/902_151_4499_3599/master/4499.jpg?width=700&quality=85&auto=format&fit=max&s=56bd16d008fae9f68511e747934528b8",
-          "published_at": "2026-12-23T17:38:36+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
         {
           "headline": "US contractor missing since 2022 is dead according to DNA provided by Taliban",
           "what_happened": "Taliban had previously refused to acknowledge they were holding Mahmood Habibi captive An Afghan American contractor who was missing for more than four years is dead, the US government said on Wednesday, after the Taliban provided genetic material that was confirmed to match the man’s DNA, the New York Times reported. Mahmood Habibi, who worked as a contractor for a Kabul-based telecommunications company responsible for operating the infrastructure of Afghanistan’s civilian airports, was detained by the Taliban...",
@@ -611,6 +593,24 @@
           ],
           "image": "https://i.guim.co.uk/img/media/b63564a53d2babfe067d0f6e411974dacd0abe50/2069_338_2439_1952/master/2439.jpg?width=700&quality=85&auto=format&fit=max&s=82403832c031a7902c8c012eb79bfbe7",
           "published_at": "2026-12-23T16:32:16+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+          "what_happened": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: UN News (2026-12-23). Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported change in humanitarian access or essential services"
+          ],
+          "sources": [
+            "https://news.un.org/feed/view/en/story/2026/12/1169061"
+          ],
+          "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
+          "published_at": "2026-12-23T12:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
