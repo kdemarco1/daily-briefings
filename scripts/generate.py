@@ -26,6 +26,26 @@ TITLES = {
 }
 # Publisher pages are used only to discover publisher-advertised RSS/Atom links.
 PUBLISHERS = {
+    # Space
+    'nasaspaceflight.com': ('NASASpaceflight', 'https://www.nasaspaceflight.com/', 'https://www.nasaspaceflight.com/feed/'),
+    'spaceflightnow.com': ('Spaceflight Now', 'https://spaceflightnow.com/', 'https://spaceflightnow.com/feed/'),
+    'phys.org': ('Phys.org', 'https://phys.org/space-news/', 'https://phys.org/rss-feed/space-news/'),
+    'skyandtelescope.org': ('Sky & Telescope', 'https://skyandtelescope.org/', 'https://skyandtelescope.org/feed/'),
+    # Technology
+    'theverge.com': ('The Verge', 'https://www.theverge.com/', 'https://www.theverge.com/rss/index.xml'),
+    'theregister.com': ('The Register', 'https://www.theregister.com/', 'https://www.theregister.com/headlines.atom'),
+    'technologyreview.com': ('MIT Technology Review', 'https://www.technologyreview.com/', 'https://www.technologyreview.com/feed/'),
+    # AI
+    'deepmind.google': ('Google DeepMind', 'https://deepmind.google/discover/blog/', 'https://deepmind.google/blog/rss.xml'),
+    'openai.com': ('OpenAI', 'https://openai.com/news/', 'https://openai.com/news/rss.xml'),
+    'huggingface.co': ('Hugging Face', 'https://huggingface.co/blog', 'https://huggingface.co/blog/feed.xml'),
+    # Cybersecurity
+    'therecord.media': ('The Record', 'https://therecord.media/', 'https://therecord.media/feed'),
+    'krebsonsecurity.com': ('Krebs on Security', 'https://krebsonsecurity.com/', 'https://krebsonsecurity.com/feed/'),
+    'securityweek.com': ('SecurityWeek', 'https://www.securityweek.com/', 'https://www.securityweek.com/feed/'),
+    # World Events
+    'npr.org': ('NPR', 'https://www.npr.org/sections/world/', 'https://feeds.npr.org/1004/rss.xml'),
+    # Existing sources
     'news.mit.edu': ('MIT News', 'https://news.mit.edu/topic/artificial-intelligence2', 'https://news.mit.edu/rss/topic/artificial-intelligence2'),
     'eso.org': ('European Southern Observatory', 'https://www.eso.org/public/news/', 'https://www.eso.org/public/news/feed/'),
     'thenewhumanitarian.org': ('The New Humanitarian', 'https://www.thenewhumanitarian.org/', 'https://www.thenewhumanitarian.org/rss/all.xml'),
@@ -48,11 +68,15 @@ PUBLISHERS = {
     'apnews.com': ('Associated Press', 'https://apnews.com/', None),
 }
 FOCUS = {
-    'space': ('nasa.gov', 'universetoday.com', 'space.com', 'spacenews.com', 'eso.org', 'quantamagazine.org', 'chandra.cfa.harvard.edu'),
-    'technology': ('techcrunch.com', 'reuters.com', 'arstechnica.com', 'servethehome.com', 'quantamagazine.org'),
-    'ai': ('techcrunch.com', 'reuters.com', 'simonwillison.net', 'arstechnica.com', 'news.mit.edu', 'quantamagazine.org', 'bair.berkeley.edu'),
-    'cybersecurity': ('techcrunch.com', 'reuters.com', 'bleepingcomputer.com', 'arstechnica.com'),
-    'world': ('apnews.com', 'bbc.co.uk', 'theguardian.com', 'thenewhumanitarian.org', 'news.un.org'),
+    'space': ('nasa.gov', 'universetoday.com', 'space.com', 'spacenews.com', 'eso.org', 'quantamagazine.org',
+              'chandra.cfa.harvard.edu', 'nasaspaceflight.com', 'spaceflightnow.com', 'phys.org', 'skyandtelescope.org'),
+    'technology': ('techcrunch.com', 'reuters.com', 'arstechnica.com', 'servethehome.com', 'quantamagazine.org',
+                   'theverge.com', 'theregister.com', 'technologyreview.com'),
+    'ai': ('techcrunch.com', 'reuters.com', 'simonwillison.net', 'arstechnica.com', 'news.mit.edu', 'quantamagazine.org',
+           'bair.berkeley.edu', 'technologyreview.com', 'theverge.com', 'deepmind.google', 'openai.com', 'huggingface.co'),
+    'cybersecurity': ('techcrunch.com', 'reuters.com', 'bleepingcomputer.com', 'arstechnica.com',
+                      'therecord.media', 'krebsonsecurity.com', 'securityweek.com', 'theregister.com'),
+    'world': ('apnews.com', 'bbc.co.uk', 'theguardian.com', 'thenewhumanitarian.org', 'news.un.org', 'npr.org'),
 }
 
 HYPE = re.compile(r"\b(you won.t believe|must.read|jaw.dropping|mind.blowing|game.chang(?:er|ing)|ultimate guide|top \d+|what to stream|changes everything|shocking truth)\b", re.I)
@@ -678,7 +702,7 @@ def main():
                                       developments=developments, feed_errors=issues)
         print(c, status, len(entries), 'candidates;', len(developments), 'shown;', len(saved), 'carried over;', len(issues), 'feed errors')
         for issue in issues:
-            print('  ', issue)
+            print(' ', issue)
 
     if not results and not any(v['developments'] for v in output['briefings'].values()):
         print('No feeds or saved articles available; preserving the existing file.', file=sys.stderr)
