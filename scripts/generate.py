@@ -47,6 +47,27 @@ FOCUS = {
     'cybersecurity': ('techcrunch.com', 'reuters.com', 'bleepingcomputer.com', 'arstechnica.com'),
     'world': ('apnews.com', 'bbc.co.uk', 'theguardian.com'),
 }
+PUBLISHERS.update({
+    'bair.berkeley.edu': (
+        'Berkeley Artificial Intelligence Research',
+        'https://bair.berkeley.edu/blog/',
+        'https://bair.berkeley.edu/blog/feed.xml',
+    ),
+    'chandra.cfa.harvard.edu': (
+        'Chandra X-ray Center',
+        'https://chandra.cfa.harvard.edu/press/',
+        'https://chandra.cfa.harvard.edu/press/xml/',
+    ),
+    'news.un.org': (
+        'UN News',
+        'https://news.un.org/en/',
+        'https://news.un.org/feed/subscribe/en/news/all/rss.xml',
+    ),
+})
+
+FOCUS['ai'] += ('bair.berkeley.edu',)
+FOCUS['space'] += ('chandra.cfa.harvard.edu',)
+FOCUS['world'] += ('news.un.org',)
 
 HYPE = re.compile(r"\b(you won.t believe|must.read|jaw.dropping|mind.blowing|game.chang(?:er|ing)|ultimate guide|top \d+|what to stream|changes everything|shocking truth)\b", re.I)
 ROUTINE = re.compile(r'\b(photo of the day|image of the day|webinar|call for papers|registration open|watch live|weekly roundup|meet the team|podcast)\b', re.I)
@@ -117,6 +138,11 @@ def canonical(url):
 
 def publisher_domain(url):
     host = (urlsplit(url).hostname or '').lower()
+        if host.removeprefix('www.') in {
+        'chandra.harvard.edu', 'chandra.cfa.harvard.edu', 'chandra.si.edu',
+        'xrtpub.harvard.edu', 'xrtpub.cfa.harvard.edu',
+    }:
+        return 'chandra.cfa.harvard.edu'
     if host == 'bbc.com' or host.endswith('.bbc.com'):
         return 'bbc.co.uk'
     return next((domain for domain in PUBLISHERS if host == domain or host.endswith('.' + domain)), '')
@@ -391,6 +417,46 @@ def priority(category, i):
     journal = i['kind'] == 'Journal feed'
     authoritative = i['weight'] >= 3
     domain = publisher_domain(i['url'])
+        if domain in ('bair.berkeley.edu', 'chandra.cfa.harvard.edu', 'news.un.org'):
+        if any(rule.search(title) for rule in (HYPE, ROUTINE, PROMO)) or has(COMMENTARY, title):
+            return 0, ''
+
+        if domain == 'bair.berkeley.edu' and category == 'ai':
+            method = has(
+                r'\b(models?|learning|training|inference|reasoning|robotics|'
+                r'neural networks?|agents?|datasets?|benchmarks?)\b', lead
+            )
+            result = has(
+                r'\b(we (?:show|find|introduce|demonstrate|evaluate)|'
+                r'experiments?|measured|outperforms?|reduces?|improves?|'
+                r'fails?|failure modes?|results show)\b', lead
+            )
+            if method and result:
+                return 15, 'AI research method and reported result from Berkeley'
+
+        if domain == 'chandra.cfa.harvard.edu' and category == 'space':
+            subject = has(
+                r'\b(black holes?|neutron stars?|supernovae?|supernovas?|'
+                r'galaxies|galaxy|stars?|exoplanets?|pulsars?|quasars?)\b', lead
+            )
+            observation = has(
+                r'\b(detect\w*|observ\w*|discover\w*|measur\w*|reveals?|'
+                r'finds?|found|confirmed?|confirms|imaged|identified)\b', lead
+            )
+            if subject and observation:
+                return 15, 'Astronomy finding from Chandra observations'
+
+        if domain == 'news.un.org' and category == 'world':
+            subject = has(
+                r'\b(aid|food|water|hospitals?|refugees?|civilians?|'
+                r'earthquakes?|floods?|flooding|ports?|crossings?)\b', lead
+            )
+            consequence = has(
+                r'\b(reopens?|reopened|resumes?|resumed|delivered|arrived|'
+                r'evacuated|displaced|cut off|restored|without clean water)\b', title
+            )
+            if subject and consequence:
+                return 9, 'Reported change in humanitarian access or essential services'
     specialist = domain in FOCUS['space']
     reporting = i['kind'] == 'Publisher reporting' and bool(domain)
     if PROMO.search(title) or ROUTINE.search(title) or has(COMMENTARY, title):
