@@ -1,19 +1,37 @@
 {
-  "generated_at": "2026-12-23T21:16:31.568548+00:00",
-  "window_start": "2026-12-22T21:16:31.568548+00:00",
-  "window_end": "2026-12-23T21:16:31.568548+00:00",
+  "generated_at": "2026-12-23T21:34:24.667437+00:00",
+  "window_start": "2026-12-22T21:34:24.667437+00:00",
+  "window_end": "2026-12-23T21:34:24.667437+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "City of Omaha confirms ransomware attack as states declare cyber emergencies",
         "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "Game marketplace itch.io discloses data breach affecting early users",
-        "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-        "Financial services giant Voya discloses data breach affecting advisors",
-        "USPS confirms cyberattack after 'The Cabal' claims data theft"
+        "Fidelity becomes latest UK investment platform to report data breach",
+        "Hackers test bank accounts after cyberattack on French accounting software firm",
+        "Game marketplace itch.io discloses data breach affecting early users"
       ],
       "developments": [
+        {
+          "headline": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+          "what_happened": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: The Record (2026-12-23). City of Omaha confirms ransomware attack as states declare cyber emergencies.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+          ],
+          "image": "https://cms.therecord.media/uploads/Omaha_Neb_fce974a5cc.jpg",
+          "published_at": "2026-12-23T20:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
           "what_happened": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
@@ -29,6 +47,42 @@
           ],
           "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
           "published_at": "2026-12-23T16:43:29+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Fidelity becomes latest UK investment platform to report data breach",
+          "what_happened": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: The Record (2026-12-23). Fidelity becomes latest UK investment platform to report data breach.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://therecord.media/fidelity-uk-investment-platform-data-breach"
+          ],
+          "image": "",
+          "published_at": "2026-12-23T16:30:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Hackers test bank accounts after cyberattack on French accounting software firm",
+          "what_happened": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: The Record (2026-12-23). Hackers test bank accounts after cyberattack on French accounting software firm.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+          ],
+          "image": "https://cms.therecord.media/uploads/cegid_44f7111692.jpg",
+          "published_at": "2026-12-23T14:33:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -49,60 +103,6 @@
           "published_at": "2026-12-23T13:54:39+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
-        },
-        {
-          "headline": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "what_happened": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability These types of...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: CISA (2026-12-23). CISA Adds Four Known Exploited Vulnerabilities to Catalog. CISA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Official security source",
-            "Selected for: CVE with reported active exploitation"
-          ],
-          "sources": [
-            "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-          ],
-          "image": "",
-          "published_at": "2026-12-23T12:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Financial services giant Voya discloses data breach affecting advisors",
-          "what_happened": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sergiu Gatlan (2026-12-23). Financial services giant Voya discloses data breach affecting advisors. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
-          ],
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/VOYA-headpic.jpg",
-          "published_at": "2026-12-23T10:40:05+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-          "what_happened": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Lawrence Abrams (2026-12-22). USPS confirms cyberattack after 'The Cabal' claims data theft. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
-          ],
-          "image": "https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg",
-          "published_at": "2026-12-22T15:36:47+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -114,10 +114,10 @@
       "status": "published",
       "summary": [
         "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
         "US AI regulations, from principles to (a lack of) actions",
-        "Quoting Boris Cherny",
-        "llm-anthropic 0.32",
-        "Hardening Neural Networks for Space"
+        "Claude is refusing to do a ton of math now",
+        "Quoting Boris Cherny"
       ],
       "developments": [
         {
@@ -139,6 +139,24 @@
           "coverage": "fresh"
         },
         {
+          "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "what_happened": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Emma Roth (2026-12-23). Anthropic’s AI models could get better at evading oversight, safety researchers warn. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-23T16:07:21+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
           "headline": "US AI regulations, from principles to (a lack of) actions",
           "what_happened": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -153,6 +171,24 @@
           ],
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
           "published_at": "2026-12-23T16:01:07+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Claude is refusing to do a ton of math now",
+          "what_happened": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Robert Hart (2026-12-23). Claude is refusing to do a ton of math now. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-23T15:13:22+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -209,42 +245,6 @@
           "published_at": "2026-12-21T21:30:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "A better way to identify unknown molecules",
-          "what_happened": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Adam Zewe | MIT News (2026-12-09). A better way to identify unknown molecules. MIT News.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported AI research method and result"
-          ],
-          "sources": [
-            "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
-          ],
-          "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-SpectralPrediction-01-press.jpg?itok=G3vrQYX6",
-          "published_at": "2026-12-09T10:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "A new model helps AI and humans team up effectively",
-          "what_happened": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Adam Zewe | MIT News (2026-11-30). A new model helps AI and humans team up effectively. MIT News.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported AI research method and result"
-          ],
-          "sources": [
-            "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
-          ],
-          "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-CorrelationNeglect-01-press.jpg?itok=7qjtzhRm",
-          "published_at": "2026-11-30T05:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -256,10 +256,10 @@
       "status": "published",
       "summary": [
         "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-        "An 8-year-old Linux kernel flaw gives attackers root access",
-        "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-        "EFF's new browser extension strips Google and Bing down to Just the Links",
-        "Less diligence, smaller stakes — how VC has changed in the last decade"
+        "Train schedule board derails to demand an update",
+        "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+        "A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde",
+        "An 8-year-old Linux kernel flaw gives attackers root access"
       ],
       "developments": [
         {
@@ -277,6 +277,60 @@
           ],
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
           "published_at": "2026-12-23T17:22:03+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Train schedule board derails to demand an update",
+          "what_happened": "Wellington Station's old system was 'unreliable with little resilience,' so how about using Windows?",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Richard Speed (2026-12-23). Train schedule board derails to demand an update. The Register.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288"
+          ],
+          "image": "https://image.theregister.com/?imageId=5318291&width=800",
+          "published_at": "2026-12-23T17:20:09+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+          "what_happened": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks with crappy screens and cut corners everywhere. […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Antonio G. Di Benedetto (2026-12-23). I tested five of the latest MacBook Neo competitors — they’re surprisingly good. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268928_MacBook_Neo_competitors_late2026_HP_Asus_Acer_Lenovo_Dell_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-23T13:30:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde",
+          "what_happened": "Brit innovations from a London suburb. And Windows XP",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Richard Speed (2026-12-23). A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde. The Register.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theregister.com/offbeat/2026/12/23/a-visit-to-the-hidden-london-lab-that-built-the-worlds-first-accurate-cesium-clock-and-weighed-the-concorde/5317382"
+          ],
+          "image": "https://image.theregister.com/?imageId=5317386&width=800",
+          "published_at": "2026-12-23T09:30:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -299,92 +353,38 @@
           "coverage": "earlier"
         },
         {
-          "headline": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-          "what_happened": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+          "headline": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
+          "what_happened": "Most of the restrictions were already in force, and what remained were threats of action to be determined at a later date",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Sarah Perez (2026-12-22). Have your Muse talk to my Muse, and we’ll get something on the calendar. TechCrunch.",
+            "Citation: Tobias Mann (2026-12-22). Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box. The Register.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+            "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211"
           ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-          "published_at": "2026-12-22T15:45:15+00:00",
+          "image": "https://image.theregister.com/?imageId=5318216&width=800",
+          "published_at": "2026-12-22T19:20:23+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         },
         {
-          "headline": "EFF's new browser extension strips Google and Bing down to Just the Links",
-          "what_happened": "A clever workaround strips AI summaries while preserving useful search tools.",
+          "headline": "Microsoft summons the ghost of Windows XP to close out 2026",
+          "what_happened": "Bliss, bloom ... or just boom, as far as Windows is concerned",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Nick Indge (2026-12-21). EFF's new browser extension strips Google and Bing down to Just the Links. Ars Technica.",
+            "Citation: Richard Speed (2026-12-22). Microsoft summons the ghost of Windows XP to close out 2026. The Register.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
+            "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157"
           ],
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
-          "published_at": "2026-12-21T22:11:56+00:00",
-          "confidence": "Preliminary",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Less diligence, smaller stakes — how VC has changed in the last decade",
-          "what_happened": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Connie Loizos (2026-12-21). Less diligence, smaller stakes — how VC has changed in the last decade. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Relaxed-Lounge-Chair-Break.jpeg?w=1080",
-          "published_at": "2026-12-21T21:41:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Earendil releases Pi Roam, an open source agentic operating system",
-          "what_happened": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Tim Fernholz (2026-12-21). Earendil releases Pi Roam, an open source agentic operating system. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
-          "published_at": "2026-12-21T17:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "saved"
-        },
-        {
-          "headline": "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
-          "what_happened": "The Dynatron A49 is a 4U cooler for AMD’s AM5 platform. This is one of those interesting ones because it means you can use it both for an AMD Ryzen system and an AMD EPYC 4004/4005 series platform. We bought one recently, and thought we would at least show it off since Ryzen/ EPYC 4000 […] The post Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look appeared first on ServeTheHome .",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: John Lee (2026-12-19). Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look. ServeTheHome.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.servethehome.com/dynatron-a49-4u-heatpipe-cooler-for-amd-am5-quick-look/"
-          ],
-          "image": "https://www.servethehome.com/wp-content/uploads/2026/12/DYNATRON-A49-Heat-Sink-8.jpg",
-          "published_at": "2026-12-19T13:07:48+00:00",
+          "image": "https://image.theregister.com/?imageId=5318164&width=800",
+          "published_at": "2026-12-22T16:05:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         }
@@ -397,13 +397,31 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
         "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry",
+        "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
         "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-        "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-        "Christmas in Low Earth Orbit",
-        "On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini"
+        "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet"
       ],
       "developments": [
+        {
+          "headline": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
+          "what_happened": "Inspired by the pioneering flights made across the Red Planet's skies by NASA's Ingenuity Mars Helicopter, a mission to send a group of flying drones to the moon's south pole region is moving forward at the agency's Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of phase 1 of Moon Base, humanity's first lunar outpost.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Phys.org (2026-12-23). MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html"
+          ],
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-illustration-of-a-t.jpg",
+          "published_at": "2026-12-23T20:20:08+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry",
           "what_happened": "We recently reported on some new findings on the astrobiological context of Bennu. Not to be left out by its asteroidal cousin, Ryugu has some new astrobiological context too. A new paper from Japanese researchers Takahiro Kawai, Keisuke Fukushi, and Yoshio Takahashi, published in Nature Communications, highlights that Ryugu’s water was fresher and more alkaline than originally predicted.",
@@ -419,6 +437,24 @@
           ],
           "image": "https://www.universetoday.com/article_images/Ryugu_colored_20261223_194338.jpg",
           "published_at": "2026-12-23T19:44:19+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
+          "what_happened": "On Wednesday, NASA's Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA's Opportunity rover operated on Mars.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Phys.org (2026-12-23). NASA's Curiosity Mars rover sets record for longest-operating surface mission.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html"
+          ],
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasas-curiosity-rover-2.jpg",
+          "published_at": "2026-12-23T18:30:01+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -495,42 +531,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
-          "what_happened": "Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale. To build higher resolution telescopes, they have to be bigger, and there are plenty of practical challenges to doing so on Earth and up in space. But a new concept that just received NASA Innovative Advanced Concepts (NIAC) Phase II funding, managed by Kenneth Carpenter of NASA’s Goddard Space Flight Center, could solve those practical challenges by building a huge interferometer on the Moon.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-23). NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon"
-          ],
-          "image": "https://www.universetoday.com/article_images/AeSI_20261223_151135.webp",
-          "published_at": "2026-12-23T15:11:54+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Watch the biggest full moon of the year today with this free supermoon livestream",
-          "what_happened": "The biggest full moon of 2026 is almost here, and you can catch a close-up view of the celestial spectacle from the comfort of home.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Samantha Mathewson (2026-12-23). Watch the biggest full moon of the year today with this free supermoon livestream. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/stargazing/watch-the-biggest-full-moon-of-the-year-today-with-this-free-supermoon-livestream"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/PewarWfdaYUtpn5Fj4fsmV-1920-80.jpg",
-          "published_at": "2026-12-23T13:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -549,32 +549,34 @@
           "coverage": "earlier"
         }
       ],
-      "feed_errors": []
+      "feed_errors": [
+        "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden"
+      ]
     },
     "world": {
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "US contractor missing since 2022 is dead according to DNA provided by Taliban",
+        "Democratic senators call on Eisenkot to lift ban on hospital treatment for ill Palestinians",
         "Greek court orders detention of PM’s former aide over wiretapping scandal",
-        "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs"
+        "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza"
       ],
       "developments": [
         {
-          "headline": "US contractor missing since 2022 is dead according to DNA provided by Taliban",
-          "what_happened": "Taliban had previously refused to acknowledge they were holding Mahmood Habibi captive An Afghan American contractor who was missing for more than four years is dead, the US government said on Wednesday, after the Taliban provided genetic material that was confirmed to match the man’s DNA, the New York Times reported. Mahmood Habibi, who worked as a contractor for a Kabul-based telecommunications company responsible for operating the infrastructure of Afghanistan’s civilian airports, was detained by the Taliban...",
+          "headline": "Democratic senators call on Eisenkot to lift ban on hospital treatment for ill Palestinians",
+          "what_happened": "Letter by over 20 Democrats is delivered day after Israel’s new prime minister met with Trump More than 20 Democratic senators are calling on Israel’s new prime minister, Gadi Eisenkot, to lift a ban that keeps critically ill Palestinians in Gaza from receiving treatment at hospitals in East Jerusalem and the occupied West Bank. Their letter, led by Senator Peter Welch and seen exclusively by the Guardian, confronts Eisenkot less than two weeks into the job with a ban inherited from Benjamin Netanyahu, and...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Keely Aouga (2026-12-23). US contractor missing since 2022 is dead according to DNA provided by Taliban. The Guardian.",
+            "Citation: Joseph Gedeon in Washington (2026-12-23). Democratic senators call on Eisenkot to lift ban on hospital treatment for ill Palestinians. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban"
+            "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter"
           ],
-          "image": "https://i.guim.co.uk/img/media/9df8ef93b66341d4c42ba2505c276f57964db648/959_0_4801_3840/master/4801.jpg?width=700&quality=85&auto=format&fit=max&s=d97d1f5a8d16ec417a555386c642af37",
-          "published_at": "2026-12-23T17:07:29+00:00",
+          "image": "https://i.guim.co.uk/img/media/f5350990aee10429efc0e401151aff0861af1cdd/1052_898_2676_2140/master/2676.jpg?width=700&quality=85&auto=format&fit=max&s=711483e43896f4b663906a3dab1e5a0d",
+          "published_at": "2026-12-23T21:29:06+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -597,26 +599,27 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-          "what_happened": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
+          "headline": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+          "what_happened": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder José Andrés, the chef whose World Central Kitchen is serving hundreds of thousands of meals a day in Gaza, is pressing Israel’s new government to loosen sweeping import restrictions that he says are making a desperate life there even harder. Andrés spoke to the Guardian after a visit last week, his third to Gaza since Israel’s war began. It also came as a new Israeli government under Gadi Eisenkot...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: UN News (2026-12-23). Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs.",
+            "Citation: Joseph Gedeon in Washington (2026-12-23). World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Reported change in humanitarian access or essential services"
+            "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://news.un.org/feed/view/en/story/2026/12/1169061"
+            "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza"
           ],
-          "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
-          "published_at": "2026-12-23T12:00:00+00:00",
+          "image": "https://i.guim.co.uk/img/media/cc1513c08ef3bcfafa90cb38ba82d0c7e6ef0e7e/333_0_3334_2667/master/3334.jpg?width=700&quality=85&auto=format&fit=max&s=c4ffa15a846fdb48b0dac0829e3962a5",
+          "published_at": "2026-12-23T16:12:28+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
+        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     }
   }
