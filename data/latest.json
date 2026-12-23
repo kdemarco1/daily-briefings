@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T20:05:32.485046+00:00",
-  "window_start": "2026-12-22T20:05:32.485046+00:00",
-  "window_end": "2026-12-23T20:05:32.485046+00:00",
+  "generated_at": "2026-12-23T20:15:55.542853+00:00",
+  "window_start": "2026-12-22T20:15:55.542853+00:00",
+  "window_end": "2026-12-23T20:15:55.542853+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -531,20 +531,20 @@
           "coverage": "fresh"
         },
         {
-          "headline": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
-          "what_happened": "NASA welcomed back legendary Apollo flight director Gene Kranz for a discussion about the past and soon-to-be-future of command and control, with a focus on the moon.",
+          "headline": "NASA Selects Voyager Technologies To Deliver Technology Demonstrator For Their Moon Base",
+          "what_happened": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Robert Z. Pearlman (2026-12-22). NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control. Space.com.",
+            "Citation: Matthew Williams, Matthew Williams (https://www.universetoday.com/authors/houseofwilliams) (2026-12-22). NASA Selects Voyager Technologies To Deliver Technology Demonstrator For Their Moon Base. Universe Today.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
           ],
           "sources": [
-            "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control"
+            "https://www.universetoday.com/articles/nasa-selects-voyager-technologies-to-deliver-technology-demonstrator-for-their-moon-base"
           ],
-          "image": "https://cdn.mos.cms.futurecdn.net/QqobdB5e8LcM5ERUWc2mqV-1920-80.jpg",
-          "published_at": "2026-12-22T19:00:00+00:00",
+          "image": "https://www.universetoday.com/article_images/pia26708-figb_20261222_200803.jpg",
+          "published_at": "2026-12-22T20:09:32+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         }
