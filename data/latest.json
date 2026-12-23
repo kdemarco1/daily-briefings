@@ -1,19 +1,37 @@
 {
-  "generated_at": "2026-12-23T15:20:23.291324+00:00",
-  "window_start": "2026-12-22T15:20:23.291324+00:00",
-  "window_end": "2026-12-23T15:20:23.291324+00:00",
+  "generated_at": "2026-12-23T20:05:32.485046+00:00",
+  "window_start": "2026-12-22T20:05:32.485046+00:00",
+  "window_end": "2026-12-23T20:05:32.485046+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
         "Game marketplace itch.io discloses data breach affecting early users",
+        "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
         "Financial services giant Voya discloses data breach affecting advisors",
-        "USPS confirms cyberattack after 'The Cabal' claims data theft",
-        "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-        "Yazio data breach exposes personal data of 26.5 million users"
+        "USPS confirms cyberattack after 'The Cabal' claims data theft"
       ],
       "developments": [
+        {
+          "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "what_happened": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sarah Perez (2026-12-23). Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
+          "published_at": "2026-12-23T16:43:29+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Game marketplace itch.io discloses data breach affecting early users",
           "what_happened": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
@@ -29,6 +47,24 @@
           ],
           "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/itch-io.jpg",
           "published_at": "2026-12-23T13:54:39+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "what_happened": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability These types of...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: CISA (2026-12-23). CISA Adds Four Known Exploited Vulnerabilities to Catalog. CISA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Official security source",
+            "Selected for: CVE with reported active exploitation"
+          ],
+          "sources": [
+            "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+          ],
+          "image": "",
+          "published_at": "2026-12-23T12:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -66,42 +102,6 @@
           "image": "https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg",
           "published_at": "2026-12-22T15:36:47+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-          "what_happened": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sergiu Gatlan (2026-12-22). Ivanti shuts down ITSM cloud services after AI-driven cyberattack. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
-          ],
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/10/14/Ivanti.jpg",
-          "published_at": "2026-12-22T11:11:31+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Yazio data breach exposes personal data of 26.5 million users",
-          "what_happened": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Bill Toulas (2026-12-21). Yazio data breach exposes personal data of 26.5 million users. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
-          ],
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/YAZIO.jpg",
-          "published_at": "2026-12-21T23:00:16+00:00",
-          "confidence": "Preliminary",
           "coverage": "earlier"
         }
       ],
@@ -113,13 +113,49 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
+        "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "US AI regulations, from principles to (a lack of) actions",
         "Quoting Boris Cherny",
         "llm-anthropic 0.32",
-        "Friend’s AI pendant now does errands — for a whopping $999 a month",
-        "AI agents are asking questions about their consciousness",
-        "Cognition brings its AI coding agent Devin to iPhone and iPad"
+        "Friend’s AI pendant now does errands — for a whopping $999 a month"
       ],
       "developments": [
+        {
+          "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "what_happened": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Tim Fernholz (2026-12-23). Inside Anthropic, AI agents run the show and humans try to catch up. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
+          "published_at": "2026-12-23T18:51:10+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "US AI regulations, from principles to (a lack of) actions",
+          "what_happened": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: John Timmer (2026-12-23). US AI regulations, from principles to (a lack of) actions. Ars Technica.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+          ],
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+          "published_at": "2026-12-23T16:01:07+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Quoting Boris Cherny",
           "what_happened": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and...",
@@ -193,24 +229,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-          "what_happened": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sarah Perez (2026-12-22). Cognition brings its AI coding agent Devin to iPhone and iPad. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
-          "published_at": "2026-12-22T16:41:50+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
           "what_happened": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -227,24 +245,6 @@
           "published_at": "2026-12-22T13:33:18+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-          "what_happened": "Pricing will remain the same for both models.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Russell Brandom (2026-12-21). Anthropic releases new Sonnet and Opus models with enhanced 3D skills. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported AI model, product, or developer-tool release"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
-          "published_at": "2026-12-21T19:30:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -255,13 +255,31 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
         "An 8-year-old Linux kernel flaw gives attackers root access",
         "Have your Muse talk to my Muse, and we’ll get something on the calendar",
         "EFF's new browser extension strips Google and Bing down to Just the Links",
-        "Less diligence, smaller stakes — how VC has changed in the last decade",
-        "Earendil releases Pi Roam, an open source agentic operating system"
+        "Less diligence, smaller stakes — how VC has changed in the last decade"
       ],
       "developments": [
+        {
+          "headline": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "what_happened": "Feared China crackdown on rare earths could slow chip production globally.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Ashley Belanger (2026-12-23). Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”. Ars Technica.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+          ],
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+          "published_at": "2026-12-23T17:22:03+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "An 8-year-old Linux kernel flaw gives attackers root access",
           "what_happened": "The privilege escalation flaw dates back to December 2018.",
@@ -296,7 +314,7 @@
           "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
           "published_at": "2026-12-22T15:45:15+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "EFF's new browser extension strips Google and Bing down to Just the Links",
@@ -314,7 +332,7 @@
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
           "published_at": "2026-12-21T22:11:56+00:00",
           "confidence": "Preliminary",
-          "coverage": "earlier"
+          "coverage": "saved"
         },
         {
           "headline": "Less diligence, smaller stakes — how VC has changed in the last decade",
@@ -353,24 +371,6 @@
           "coverage": "saved"
         },
         {
-          "headline": "“The answer is no”: What comes next after Americans voted against data centers?",
-          "what_happened": "Big AI questions loom for 2027 after Americans beat back data centers.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Ashley Belanger (2026-12-21). “The answer is no”: What comes next after Americans voted against data centers?. Ars Technica.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
-          ],
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
-          "published_at": "2026-12-21T12:00:51+00:00",
-          "confidence": "Preliminary",
-          "coverage": "saved"
-        },
-        {
           "headline": "Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look",
           "what_happened": "The Dynatron A49 is a 4U cooler for AMD’s AM5 platform. This is one of those interesting ones because it means you can use it both for an AMD Ryzen system and an AMD EPYC 4004/4005 series platform. We bought one recently, and thought we would at least show it off since Ryzen/ EPYC 4000 […] The post Dynatron A49 4U Heatpipe Cooler for AMD AM5 Quick Look appeared first on ServeTheHome .",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -397,13 +397,103 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
-        "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
-        "Watch the biggest full moon of the year today with this free supermoon livestream",
-        "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
-        "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
-        "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability"
+        "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry",
+        "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+        "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+        "Christmas in Low Earth Orbit",
+        "On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini"
       ],
       "developments": [
+        {
+          "headline": "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry",
+          "what_happened": "We recently reported on some new findings on the astrobiological context of Bennu. Not to be left out by its asteroidal cousin, Ryugu has some new astrobiological context too. A new paper from Japanese researchers Takahiro Kawai, Keisuke Fukushi, and Yoshio Takahashi, published in Nature Communications, highlights that Ryugu’s water was fresher and more alkaline than originally predicted.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-23). Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perfect-for-prebiotic-chemistry"
+          ],
+          "image": "https://www.universetoday.com/article_images/Ryugu_colored_20261223_194338.jpg",
+          "published_at": "2026-12-23T19:44:19+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+          "what_happened": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jet Propulsion Laboratory (2026-12-23). NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission. NASA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+          ],
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+          "published_at": "2026-12-23T16:02:41+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+          "what_happened": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Elizabeth Howell (2026-12-23). 5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png",
+          "published_at": "2026-12-23T16:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Christmas in Low Earth Orbit",
+          "what_happened": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: HQ Web Team (2026-12-23). Christmas in Low Earth Orbit. NASA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/"
+          ],
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960",
+          "published_at": "2026-12-23T15:53:02+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini",
+          "what_happened": "On Dec. 23, 1672, Italian astronomer Giovanni Cassini discovered Rhea, Saturn's second-largest moon. Here's why it mattered.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Chelsea Gohd (2026-12-23). On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/on-this-day-in-space-december-23-2026"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/MjCtGi49WSXbcm76k36zZQ-1920-80.jpg",
+          "published_at": "2026-12-23T15:32:14+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
           "what_happened": "Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale. To build higher resolution telescopes, they have to be bigger, and there are plenty of practical challenges to doing so on Earth and up in space. But a new concept that just received NASA Innovative Advanced Concepts (NIAC) Phase II funding, managed by Kenneth Carpenter of NASA’s Goddard Space Flight Center, could solve those practical challenges by building a huge interferometer on the Moon.",
@@ -419,96 +509,6 @@
           ],
           "image": "https://www.universetoday.com/article_images/AeSI_20261223_151135.webp",
           "published_at": "2026-12-23T15:11:54+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Watch the biggest full moon of the year today with this free supermoon livestream",
-          "what_happened": "The biggest full moon of 2026 is almost here, and you can catch a close-up view of the celestial spectacle from the comfort of home.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Samantha Mathewson (2026-12-23). Watch the biggest full moon of the year today with this free supermoon livestream. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/stargazing/watch-the-biggest-full-moon-of-the-year-today-with-this-free-supermoon-livestream"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/PewarWfdaYUtpn5Fj4fsmV-1920-80.jpg",
-          "published_at": "2026-12-23T13:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
-          "what_happened": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Anthony Wood (2026-12-23). Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/JDy8p2TZz37VN6RAUKtib5-1920-80.jpg",
-          "published_at": "2026-12-23T11:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
-          "what_happened": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Josh Dinner (2026-12-23). What's next for Starship? SpaceX rocket is headed to the historic Space Coast. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/NyRSEAjUPHx5iWokh9z2fg-1920-80.jpg",
-          "published_at": "2026-12-23T11:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
-          "what_happened": "SpaceX claimed the \"holy grail of rocketry\" after capturing a Starship upper stage as well as a Super Heavy booster. The successful catch of the upper stage by mechanical arms at the company's Texas launch tower marked the first time that all major elements of an orbital launch system have been recovered.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Alan Boyle, Alan Boyle (https://www.universetoday.com/authors/cosmiclog) (2026-12-22). SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability"
-          ],
-          "image": "https://www.universetoday.com/article_images/261222-starship3_20261222_204139.jpg",
-          "published_at": "2026-12-22T21:30:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission",
-          "what_happened": "New visuals from NASA’s Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission are making the solar wind visible through novel, three-dimensional imaging produced by the Southwest Research Institute (SwRI).",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Matthew Williams, Matthew Williams (https://www.universetoday.com/authors/houseofwilliams) (2026-12-22). Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/scientists-release-first-3d-images-of-solar-wind"
-          ],
-          "image": "https://www.universetoday.com/article_images/2026-12-15_punch_news_polarized-images-of-solar-wind_1200w_20261222_204305.jpg",
-          "published_at": "2026-12-22T20:58:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -531,20 +531,20 @@
           "coverage": "fresh"
         },
         {
-          "headline": "NASA Awards Contracts to Expand Moon Base Development",
-          "what_happened": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
+          "headline": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
+          "what_happened": "NASA welcomed back legendary Apollo flight director Gene Kranz for a discussion about the past and soon-to-be-future of command and control, with a focus on the moon.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Jessica Taveau (2026-12-21). NASA Awards Contracts to Expand Moon Base Development. NASA.",
+            "Citation: Robert Z. Pearlman (2026-12-22). NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control. Space.com.",
             "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
+            "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
           ],
           "sources": [
-            "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+            "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control"
           ],
-          "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
-          "published_at": "2026-12-21T22:06:50+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/QqobdB5e8LcM5ERUWc2mqV-1920-80.jpg",
+          "published_at": "2026-12-22T19:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         }
@@ -555,35 +555,17 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Former Republican Kansas mayor pardoned for voting as a non-citizen",
-        "Andy Sparrow answers readers questions on Burnham, Reform and more – UK politics live",
-        "Different type of mpox on the rise in US, warns CDC"
+        "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
+        "US contractor missing since 2022 is dead according to DNA provided by Taliban",
+        "Greek court orders detention of PM’s former aide over wiretapping scandal"
       ],
       "developments": [
         {
-          "headline": "Former Republican Kansas mayor pardoned for voting as a non-citizen",
-          "what_happened": "A legal permanent resident who was born in Mexico, Joe Ceballos said he didn’t realize he wasn’t supposed to vote A two-time Republican mayor of a small city in south-western Kansas has been pardoned for voting as a non-citizen after saying he cast election ballots without knowing it was illegal. Joe Ceballos, formerly mayor of Coldwater, Kansas, was pardoned on Tuesday by Laura Kelly, the outgoing Democratic governor, who said that he “is deserving of executive discretion to grant a full and unconditional...",
+          "headline": "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
+          "what_happened": "Guardian readers have their chance to ask about Westminster Chris Philp , the shadow home secretary, has been tweeting this morning about migrants. He has not said anything about the government’s plans to reorganise police forces in England and Wales (see 9.22am ). But Neil O’Brien , the shadow minister for policy renewal and development, has commented. He posted this on social media . We’ve set out plans to fund 10,000 more police and 50,000 more prison places. Burnham offers only more distracting chaos - this...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Edward Helmore (2026-12-23). Former Republican Kansas mayor pardoned for voting as a non-citizen. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.theguardian.com/us-news/2026/dec/23/republican-kansas-mayor-joe-ceballos-pardoned-non-citizen-voting"
-          ],
-          "image": "https://i.guim.co.uk/img/media/aff9cd6bc7d3ed7427d155edc7cc28f348bac495/432_0_2411_1929/master/2411.jpg?width=700&quality=85&auto=format&fit=max&s=ccff5e54d32ec09aa46a101969127a0b",
-          "published_at": "2026-12-23T15:13:26+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Andy Sparrow answers readers questions on Burnham, Reform and more – UK politics live",
-          "what_happened": "Guardian political correspondent Andrew Sparrow is answering your questions Chris Philp , the shadow home secretary, has been tweeting this morning about migrants. He has not said anything about the government’s plans to reorganise police forces in England and Wales (see 9.22am ). But Neil O’Brien , the shadow minister for policy renewal and development, has commented. He posted this on social media . We’ve set out plans to fund 10,000 more police and 50,000 more prison places. Burnham offers only more...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Andrew Sparrow (2026-12-23). Andy Sparrow answers readers questions on Burnham, Reform and more – UK politics live. The Guardian.",
+            "Citation: Andrew Sparrow (2026-12-23). Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
@@ -591,26 +573,44 @@
           "sources": [
             "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update"
           ],
-          "image": "https://i.guim.co.uk/img/media/cc392f89a985a53e380c523185da7b8fd446246a/623_102_4807_3845/master/4807.jpg?width=700&quality=85&auto=format&fit=max&s=e293343eb1389744888e402cecfc320c",
-          "published_at": "2026-12-23T15:06:20+00:00",
+          "image": "https://i.guim.co.uk/img/media/cc392f89a985a53e380c523185da7b8fd446246a/902_151_4499_3599/master/4499.jpg?width=700&quality=85&auto=format&fit=max&s=56bd16d008fae9f68511e747934528b8",
+          "published_at": "2026-12-23T17:38:36+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Different type of mpox on the rise in US, warns CDC",
-          "what_happened": "CDC says risk posed by new strain is low for most people in US, but for men who have sex with men it’s low to moderate Health authorities have warned that a different type of mpox, formerly known as monkeypox, is spreading in the US. A health advisory from the Centers for Disease Control and Prevention (CDC) on Monday notes “since August 2026, an increasing proportion of clade I cases in the United States have been reported in individuals with no recent international travel or known links to people who had...",
+          "headline": "US contractor missing since 2022 is dead according to DNA provided by Taliban",
+          "what_happened": "Taliban had previously refused to acknowledge they were holding Mahmood Habibi captive An Afghan American contractor who was missing for more than four years is dead, the US government said on Wednesday, after the Taliban provided genetic material that was confirmed to match the man’s DNA, the New York Times reported. Mahmood Habibi, who worked as a contractor for a Kabul-based telecommunications company responsible for operating the infrastructure of Afghanistan’s civilian airports, was detained by the Taliban...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Edward Helmore (2026-12-23). Different type of mpox on the rise in US, warns CDC. The Guardian.",
+            "Citation: Keely Aouga (2026-12-23). US contractor missing since 2022 is dead according to DNA provided by Taliban. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc"
+            "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban"
           ],
-          "image": "https://i.guim.co.uk/img/media/d06dbd2229fbee2a247dfdb86f65ee0c82329852/497_0_4164_3332/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=4fb69d5c858bdfbe5de21f4a8c94e454",
-          "published_at": "2026-12-23T14:43:13+00:00",
+          "image": "https://i.guim.co.uk/img/media/9df8ef93b66341d4c42ba2505c276f57964db648/959_0_4801_3840/master/4801.jpg?width=700&quality=85&auto=format&fit=max&s=d97d1f5a8d16ec417a555386c642af37",
+          "published_at": "2026-12-23T17:07:29+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Greek court orders detention of PM’s former aide over wiretapping scandal",
+          "what_happened": "Grigoris Dimitriadis, who lost his job over the scandal in 2022, refused to testify on grounds of national security A Greek court ordered the detention of a former aide to the prime minister on Wednesday for refusing to answer questions as a witness during a trial over a wiretapping scandal that has roiled the country’s government. The detention order for Grigoris Dimitriadis, who lost his job as general secretary of the office of Kyriakos Mitsotakis over the spyware scandal in 2022, is the latest twist in a...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Associated Press (2026-12-23). Greek court orders detention of PM’s former aide over wiretapping scandal. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention"
+          ],
+          "image": "https://i.guim.co.uk/img/media/b63564a53d2babfe067d0f6e411974dacd0abe50/2069_338_2439_1952/master/2439.jpg?width=700&quality=85&auto=format&fit=max&s=82403832c031a7902c8c012eb79bfbe7",
+          "published_at": "2026-12-23T16:32:16+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
