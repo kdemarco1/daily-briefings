@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T21:04:04.682898+00:00",
-  "window_start": "2026-12-22T21:04:04.682898+00:00",
-  "window_end": "2026-12-23T21:04:04.682898+00:00",
+  "generated_at": "2026-12-23T21:16:31.568548+00:00",
+  "window_start": "2026-12-22T21:16:31.568548+00:00",
+  "window_end": "2026-12-23T21:16:31.568548+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -117,7 +117,7 @@
         "US AI regulations, from principles to (a lack of) actions",
         "Quoting Boris Cherny",
         "llm-anthropic 0.32",
-        "Friend’s AI pendant now does errands — for a whopping $999 a month"
+        "Hardening Neural Networks for Space"
       ],
       "developments": [
         {
@@ -193,24 +193,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-          "what_happened": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sarah Perez (2026-12-22). Friend’s AI pendant now does errands — for a whopping $999 a month. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
-          "published_at": "2026-12-22T21:13:30+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Hardening Neural Networks for Space",
           "what_happened": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -243,6 +225,24 @@
           ],
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-SpectralPrediction-01-press.jpg?itok=G3vrQYX6",
           "published_at": "2026-12-09T10:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "A new model helps AI and humans team up effectively",
+          "what_happened": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Adam Zewe | MIT News (2026-11-30). A new model helps AI and humans team up effectively. MIT News.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported AI research method and result"
+          ],
+          "sources": [
+            "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+          ],
+          "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-CorrelationNeglect-01-press.jpg?itok=7qjtzhRm",
+          "published_at": "2026-11-30T05:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         }
