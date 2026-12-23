@@ -1,19 +1,55 @@
 {
-  "generated_at": "2026-12-23T03:21:15.498780+00:00",
-  "window_start": "2026-12-22T03:21:15.498780+00:00",
-  "window_end": "2026-12-23T03:21:15.498780+00:00",
+  "generated_at": "2026-12-23T14:55:31.658720+00:00",
+  "window_start": "2026-12-22T14:55:31.658720+00:00",
+  "window_end": "2026-12-23T14:55:31.658720+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "Game marketplace itch.io discloses data breach affecting early users",
+        "Financial services giant Voya discloses data breach affecting advisors",
         "USPS confirms cyberattack after 'The Cabal' claims data theft",
-        "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
         "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-        "Yazio data breach exposes personal data of 26.5 million users",
-        "Coinbase discloses vendor data breach exposing KYC verification info"
+        "Yazio data breach exposes personal data of 26.5 million users"
       ],
       "developments": [
+        {
+          "headline": "Game marketplace itch.io discloses data breach affecting early users",
+          "what_happened": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sergiu Gatlan (2026-12-23). Game marketplace itch.io discloses data breach affecting early users. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+          ],
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/itch-io.jpg",
+          "published_at": "2026-12-23T13:54:39+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Financial services giant Voya discloses data breach affecting advisors",
+          "what_happened": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sergiu Gatlan (2026-12-23). Financial services giant Voya discloses data breach affecting advisors. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+          ],
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/VOYA-headpic.jpg",
+          "published_at": "2026-12-23T10:40:05+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "USPS confirms cyberattack after 'The Cabal' claims data theft",
           "what_happened": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
@@ -33,24 +69,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-          "what_happened": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: CISA (2026-12-22). CISA Adds Two Known Exploited Vulnerabilities to Catalog. CISA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Official security source",
-            "Selected for: CVE with reported active exploitation"
-          ],
-          "sources": [
-            "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-          ],
-          "image": "",
-          "published_at": "2026-12-22T12:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
           "what_happened": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -66,7 +84,7 @@
           "image": "https://www.bleepstatic.com/content/hl-images/2026/10/14/Ivanti.jpg",
           "published_at": "2026-12-22T11:11:31+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Yazio data breach exposes personal data of 26.5 million users",
@@ -85,24 +103,6 @@
           "published_at": "2026-12-21T23:00:16+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "Coinbase discloses vendor data breach exposing KYC verification info",
-          "what_happened": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sergiu Gatlan (2026-12-21). Coinbase discloses vendor data breach exposing KYC verification info. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
-          ],
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg",
-          "published_at": "2026-12-21T15:26:55+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -113,13 +113,31 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
+        "Quoting Boris Cherny",
         "llm-anthropic 0.32",
         "Friend’s AI pendant now does errands — for a whopping $999 a month",
         "AI agents are asking questions about their consciousness",
-        "Cognition brings its AI coding agent Devin to iPhone and iPad",
-        "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
+        "Cognition brings its AI coding agent Devin to iPhone and iPad"
       ],
       "developments": [
+        {
+          "headline": "Quoting Boris Cherny",
+          "what_happened": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Simon Willison’s Weblog (2026-12-23). Quoting Boris Cherny.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Practitioner blog",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+          ],
+          "image": "",
+          "published_at": "2026-12-23T10:29:47+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "llm-anthropic 0.32",
           "what_happened": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
@@ -207,24 +225,6 @@
           ],
           "image": "https://techcrunch.com/wp-content/uploads/2026/11/muse-calls.jpg?w=1104",
           "published_at": "2026-12-22T13:33:18+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-          "what_happened": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Tim Fernholz (2026-12-21). OpenAI is loosening restrictions on its models for cybersecurity pros. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
-          "published_at": "2026-12-21T21:35:40+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         },
@@ -350,7 +350,7 @@
           "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
           "published_at": "2026-12-21T17:00:00+00:00",
           "confidence": "Preliminary",
-          "coverage": "earlier"
+          "coverage": "saved"
         },
         {
           "headline": "“The answer is no”: What comes next after Americans voted against data centers?",
@@ -397,13 +397,67 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "Watch the biggest full moon of the year today with this free supermoon livestream",
+        "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
+        "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
         "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
-        "Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission",
-        "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-        "NASA Selects Voyager Technologies To Deliver Technology Demonstrator For Their Moon Base",
-        "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control"
+        "Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission"
       ],
       "developments": [
+        {
+          "headline": "Watch the biggest full moon of the year today with this free supermoon livestream",
+          "what_happened": "The biggest full moon of 2026 is almost here, and you can catch a close-up view of the celestial spectacle from the comfort of home.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Samantha Mathewson (2026-12-23). Watch the biggest full moon of the year today with this free supermoon livestream. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/stargazing/watch-the-biggest-full-moon-of-the-year-today-with-this-free-supermoon-livestream"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/PewarWfdaYUtpn5Fj4fsmV-1920-80.jpg",
+          "published_at": "2026-12-23T13:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect",
+          "what_happened": "The December full moon rises tonight as a spectacular supermoon — aka the ultimate Christmas bauble.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Anthony Wood (2026-12-23). Christmas Eve supermoon: The closest full moon since 2018 rises tonight! Here's what to expect. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/stargazing/christmas-eve-supermoon-the-closest-full-moon-since-2018-rises-tonight-heres-what-to-expect"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/JDy8p2TZz37VN6RAUKtib5-1920-80.jpg",
+          "published_at": "2026-12-23T11:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "What's next for Starship? SpaceX rocket is headed to the historic Space Coast",
+          "what_happened": "Now that SpaceX has pulled off a full return of its giant Starship launch vehicle, attention is shifting to 2027 and Florida.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Josh Dinner (2026-12-23). What's next for Starship? SpaceX rocket is headed to the historic Space Coast. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/NyRSEAjUPHx5iWokh9z2fg-1920-80.jpg",
+          "published_at": "2026-12-23T11:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
           "what_happened": "SpaceX claimed the \"holy grail of rocketry\" after capturing a Starship upper stage as well as a Super Heavy booster. The successful catch of the upper stage by mechanical arms at the company's Texas launch tower marked the first time that all major elements of an orbital launch system have been recovered.",
@@ -477,60 +531,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
-          "what_happened": "NASA welcomed back legendary Apollo flight director Gene Kranz for a discussion about the past and soon-to-be-future of command and control, with a focus on the moon.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Robert Z. Pearlman (2026-12-22). NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/QqobdB5e8LcM5ERUWc2mqV-1920-80.jpg",
-          "published_at": "2026-12-22T19:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "This newly discovered ancient star is a mysterious Christmas present for astronomers",
-          "what_happened": "Astronomers have been given a mystery Christmas present to unwrap, in the form of a newly detected ancient star that could reveal how the first stars were born and how the universe evolved.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Robert Lea (2026-12-22). This newly discovered ancient star is a mysterious Christmas present for astronomers. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/XEwP5QbJBhnDN2WVe9Dik6-1920-80.png",
-          "published_at": "2026-12-22T13:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever full recovery of an orbital rocket (video)",
-          "what_happened": "SpaceX achieved a historic double-catch Starship Flight 16 with the recovery of the vehicle's Ship upper stage today. Here's how it happened.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Mike Wall (2026-12-22). SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever full recovery of an orbital rocket (video). Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/mn4jdfPgAGKZBM6xEyScML-1920-80.png",
-          "published_at": "2026-12-22T11:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "NASA Awards Contracts to Expand Moon Base Development",
           "what_happened": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -555,62 +555,62 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-        "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-        "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened"
+        "Different type of mpox on the rise in US, warns CDC",
+        "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+        "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt"
       ],
       "developments": [
         {
-          "headline": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-          "what_happened": "Debate on move-on laws delayed as Coalition government’s plan to ram through six pieces of legislation before Christmas falters Get our breaking news email , free app or daily news podcast The Victorian Coalition government’s plan to introduce move-on laws for protesters ahead of the Invasion Day rally on 26 January has been derailed, after the Greens, Labor and One Nation joined forces to delay debate on the bill until February. The summary offences amendment (move-on powers and exclusion orders) bill was one...",
+          "headline": "Different type of mpox on the rise in US, warns CDC",
+          "what_happened": "CDC says risk posed by new strain is low for most people in US, but for men who have sex with men it’s low to moderate Health authorities have warned that a different type of mpox, formerly known as monkeypox, is spreading in the US. A health advisory from the Centers for Disease Control and Prevention (CDC) on Monday notes “since August 2026, an increasing proportion of clade I cases in the United States have been reported in individuals with no recent international travel or known links to people who had...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Benita Kolovos Victorian state correspondent (2026-12-23). Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces. The Guardian.",
+            "Citation: Edward Helmore (2026-12-23). Different type of mpox on the rise in US, warns CDC. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb"
+            "https://www.theguardian.com/us-news/2026/dec/23/new-mpox-strain-spreading-cdc"
           ],
-          "image": "https://i.guim.co.uk/img/media/24bcfbab1ebb82232b28ccb598b13462af1b999a/994_0_5040_4032/master/5040.jpg?width=700&quality=85&auto=format&fit=max&s=3cf702e28082875fac915a212ec03371",
-          "published_at": "2026-12-23T02:50:06+00:00",
+          "image": "https://i.guim.co.uk/img/media/d06dbd2229fbee2a247dfdb86f65ee0c82329852/497_0_4164_3332/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=4fb69d5c858bdfbe5de21f4a8c94e454",
+          "published_at": "2026-12-23T14:43:13+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
-          "what_happened": "Corporate regulator Asic apologises for disruption to business activities while federal Treasury closes foreign investment portal Get our breaking news email , free app or daily news podcast Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December. It follows the first known incident this year in which people’s bank details were accessed in a government agency hack, at...",
+          "headline": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+          "what_happened": "Forces may be reduced from 43 to 20 under compromise option agreed by Downing Street, the Home Office and police leaders Chris Philp , the shadow home secretary, has been tweeting this morning about migrants. He has not said anything about the government’s plans to reorganise police forces in England and Wales (see 9.22am ). But Neil O’Brien , the shadow minister for policy renewal and development, has commented. He posted this on social media . We’ve set out plans to fund 10,000 more police and 50,000 more...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Luca Ittimani (2026-12-23). Australian government bodies shut down online services over Christmas break amid cyber-attack crisis. The Guardian.",
+            "Citation: Andrew Sparrow (2026-12-23). Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+            "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update"
           ],
-          "image": "https://i.guim.co.uk/img/media/badd43f51554d6b02ded5aaba2db2817b75dd1d2/766_0_7660_6129/master/7660.jpg?width=700&quality=85&auto=format&fit=max&s=cde24d76869f038c2f84e9ff3a31c049",
-          "published_at": "2026-12-23T02:12:44+00:00",
+          "image": "https://i.guim.co.uk/img/media/fb3a48200c9bfdc28c8f86d0a99739405bf387af/23_0_4556_3647/master/4556.jpg?width=700&quality=85&auto=format&fit=max&s=6d3bf2e5cb874f723652638d7495162a",
+          "published_at": "2026-12-23T14:42:13+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
-          "what_happened": "This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News reports . “This month, you decided to host the Group of 20 (G20) summit at your resort, the...",
+          "headline": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
+          "what_happened": "Felix Cassel’s reported role is latest in series of controversial hires by far-right state government in Germany The justice minister in Saxony-Anhalt has hired a convicted criminal as his head of office, according to German media. It is the latest controversial appointment to the first German state government to be led by a far-right party since the second world war. Felix Cassel, 30, was convicted of causing grievous bodily harm and carrying out a hit and run after ramming his car into a protester at a...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Cecilia Nowell, Lucy Campbell, Léonie Chao-Fong and Tom Ambrose (2026-12-23). Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened. The Guardian.",
+            "Citation: Kate Connolly in Berlin (2026-12-23). AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
+            "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right"
           ],
-          "image": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=700&quality=85&auto=format&fit=max&s=779cbd28099b2d163459ac42c68a8a58",
-          "published_at": "2026-12-23T00:59:26+00:00",
+          "image": "https://i.guim.co.uk/img/media/48a45d7b7b5cf7152415a5204c69f07d4e4a0731/601_0_4519_3616/master/4519.jpg?width=700&quality=85&auto=format&fit=max&s=204ce78f28cc80a710dd55f4bd5bbc4b",
+          "published_at": "2026-12-23T14:33:16+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
