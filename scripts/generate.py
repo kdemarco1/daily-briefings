@@ -426,11 +426,11 @@ def priority(category, i):
     journal = i['kind'] == 'Journal feed'
     authoritative = i['weight'] >= 3
     domain = publisher_domain(i['url'])
-        if domain in ('bair.berkeley.edu', 'chandra.cfa.harvard.edu', 'news.un.org'):
-        if any(rule.search(title) for rule in (HYPE, ROUTINE, PROMO)) or has(COMMENTARY, title):
+    if domain in ('bair.berkeley.edu', 'chandra.cfa.harvard.edu', 'news.un.org'):
+    if any(rule.search(title) for rule in (HYPE, ROUTINE, PROMO)) or has(COMMENTARY, title):
             return 0, ''
 
-        if domain == 'bair.berkeley.edu' and category == 'ai':
+    if domain == 'bair.berkeley.edu' and category == 'ai':
             method = has(
                 r'\b(models?|learning|training|inference|reasoning|robotics|'
                 r'neural networks?|agents?|datasets?|benchmarks?)\b', lead
@@ -440,10 +440,10 @@ def priority(category, i):
                 r'experiments?|measured|outperforms?|reduces?|improves?|'
                 r'fails?|failure modes?|results show)\b', lead
             )
-            if method and result:
+        if method and result:
                 return 15, 'AI research method and reported result from Berkeley'
 
-        if domain == 'chandra.cfa.harvard.edu' and category == 'space':
+    if domain == 'chandra.cfa.harvard.edu' and category == 'space':
             subject = has(
                 r'\b(black holes?|neutron stars?|supernovae?|supernovas?|'
                 r'galaxies|galaxy|stars?|exoplanets?|pulsars?|quasars?)\b', lead
@@ -452,10 +452,10 @@ def priority(category, i):
                 r'\b(detect\w*|observ\w*|discover\w*|measur\w*|reveals?|'
                 r'finds?|found|confirmed?|confirms|imaged|identified)\b', lead
             )
-            if subject and observation:
+        if subject and observation:
                 return 15, 'Astronomy finding from Chandra observations'
 
-        if domain == 'news.un.org' and category == 'world':
+    if domain == 'news.un.org' and category == 'world':
             subject = has(
                 r'\b(aid|food|water|hospitals?|refugees?|civilians?|'
                 r'earthquakes?|floods?|flooding|ports?|crossings?)\b', lead
@@ -464,7 +464,7 @@ def priority(category, i):
                 r'\b(reopens?|reopened|resumes?|resumed|delivered|arrived|'
                 r'evacuated|displaced|cut off|restored|without clean water)\b', title
             )
-            if subject and consequence:
+        if subject and consequence:
                 return 9, 'Reported change in humanitarian access or essential services'
     specialist = domain in FOCUS['space']
     reporting = i['kind'] == 'Publisher reporting' and bool(domain)
