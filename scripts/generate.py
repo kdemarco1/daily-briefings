@@ -135,17 +135,26 @@ def canonical(url):
              if not k.lower().startswith('utm_') and k.lower() not in ('fbclid', 'gclid')]
     return urlunsplit((p.scheme.lower(), p.netloc.lower(), p.path.rstrip('/'), urlencode(query), ''))
 
-
 def publisher_domain(url):
-    host = (urlsplit(url).hostname or '').lower()
-        if host.removeprefix('www.') in {
-        'chandra.harvard.edu', 'chandra.cfa.harvard.edu', 'chandra.si.edu',
-        'xrtpub.harvard.edu', 'xrtpub.cfa.harvard.edu',
+    host = (urlsplit(url).hostname or '').lower().removeprefix('www.')
+
+    if host in {
+        'chandra.harvard.edu',
+        'chandra.cfa.harvard.edu',
+        'chandra.si.edu',
+        'xrtpub.harvard.edu',
+        'xrtpub.cfa.harvard.edu',
     }:
         return 'chandra.cfa.harvard.edu'
+
     if host == 'bbc.com' or host.endswith('.bbc.com'):
         return 'bbc.co.uk'
-    return next((domain for domain in PUBLISHERS if host == domain or host.endswith('.' + domain)), '')
+
+    return next(
+        (domain for domain in PUBLISHERS
+         if host == domain or host.endswith('.' + domain)),
+        '',
+    )
 
 
 class FeedLinks(HTMLParser):
