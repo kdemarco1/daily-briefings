@@ -1,19 +1,55 @@
 {
-  "generated_at": "2026-12-24T07:03:46.449305+00:00",
-  "window_start": "2026-12-23T07:03:46.449305+00:00",
-  "window_end": "2026-12-24T07:03:46.449305+00:00",
+  "generated_at": "2026-12-24T15:12:29.924390+00:00",
+  "window_start": "2026-12-23T15:12:29.924390+00:00",
+  "window_end": "2026-12-24T15:12:29.924390+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
         "City of Omaha confirms ransomware attack as states declare cyber emergencies",
         "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "Fidelity becomes latest UK investment platform to report data breach",
-        "Hackers test bank accounts after cyberattack on French accounting software firm",
-        "Game marketplace itch.io discloses data breach affecting early users"
+        "Fidelity becomes latest UK investment platform to report data breach"
       ],
       "developments": [
+        {
+          "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+          "what_happened": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Bill Toulas (2026-12-24). KFC Japan warns of data breach affecting up to 17.45 million customers. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+          ],
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
+          "published_at": "2026-12-24T14:00:43+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+          "what_happened": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Ionut Arghire (2026-12-24). ScyllaDB Cloud Breach Exposes Customer Data and Source Code. SecurityWeek.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+          ],
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
+          "published_at": "2026-12-24T12:19:04+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
           "what_happened": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
@@ -67,42 +103,6 @@
           "published_at": "2026-12-23T16:30:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
-        },
-        {
-          "headline": "Hackers test bank accounts after cyberattack on French accounting software firm",
-          "what_happened": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: The Record (2026-12-23). Hackers test bank accounts after cyberattack on French accounting software firm.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
-          ],
-          "image": "https://cms.therecord.media/uploads/cegid_44f7111692.jpg",
-          "published_at": "2026-12-23T14:33:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Game marketplace itch.io discloses data breach affecting early users",
-          "what_happened": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sergiu Gatlan (2026-12-23). Game marketplace itch.io discloses data breach affecting early users. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
-          ],
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/23/itch-io.jpg",
-          "published_at": "2026-12-23T13:54:39+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
         }
       ],
       "feed_errors": [
@@ -113,13 +113,49 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
+        "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "OpenAI resumes testing model that wrote poetry and held a wedding",
         "Datasette Edit (Datasette Advent Day 23)",
         "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-        "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "US AI regulations, from principles to (a lack of) actions"
+        "Inside Anthropic, AI agents run the show and humans try to catch up"
       ],
       "developments": [
+        {
+          "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "what_happened": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Dominic Preston (2026-12-24). Meta employees knew AI answers might ‘drive traffic away from publishers’. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-24T13:08:03+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "what_happened": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Dominic Preston (2026-12-24). OpenAI resumes testing model that wrote poetry and held a wedding. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-24T10:50:37+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Datasette Edit (Datasette Advent Day 23)",
           "what_happened": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette...",
@@ -175,24 +211,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-          "what_happened": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Emma Roth (2026-12-23). Anthropic’s AI models could get better at evading oversight, safety researchers warn. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-23T16:07:21+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "US AI regulations, from principles to (a lack of) actions",
           "what_happened": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -211,58 +229,93 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Claude is refusing to do a ton of math now",
-          "what_happened": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+          "headline": "Hardening Neural Networks for Space",
+          "what_happened": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Robert Hart (2026-12-23). Claude is refusing to do a ton of math now. The Verge.",
+            "Citation: Berkeley AI Research (2026-12-21). Hardening Neural Networks for Space.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
+            "Selected for: Reported AI research method and result"
           ],
           "sources": [
-            "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+            "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
           ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-23T15:13:22+00:00",
+          "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/image5.gif",
+          "published_at": "2026-12-21T21:30:00+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Quoting Boris Cherny",
-          "what_happened": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-23). Quoting Boris Cherny.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/23/boris-cherny/"
-          ],
-          "image": "",
-          "published_at": "2026-12-23T10:29:47+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
     },
     "technology": {
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+        "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+        "The night sky is not your server farm",
         "ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner",
-        "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-        "Train schedule board derails to demand an update",
-        "A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde",
-        "An 8-year-old Linux kernel flaw gives attackers root access"
+        "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”"
       ],
       "developments": [
+        {
+          "headline": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+          "what_happened": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Zack Whittaker (2026-12-24). Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported court, regulatory, or enforcement action"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
+          "published_at": "2026-12-24T13:45:26+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+          "what_happened": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Nick Indge (2026-12-24). The best tech of 2026 wasn't the stuff companies wanted me to buy. Ars Technica.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/"
+          ],
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
+          "published_at": "2026-12-24T13:00:41+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "The night sky is not your server farm",
+          "what_happened": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Georgina Torbet (2026-12-24). The night sky is not your server farm. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-24T12:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner",
           "what_happened": "We take a look at the ASRock Rack VENICED16-2L+ motherboard. This SP7 platform supports high-end AMD EPYC 9006 CPUs and lots of memory The post ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner appeared first on ServeTheHome .",
@@ -333,60 +386,6 @@
           "image": "https://image.theregister.com/?imageId=5317386&width=800",
           "published_at": "2026-12-23T09:30:00+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "An 8-year-old Linux kernel flaw gives attackers root access",
-          "what_happened": "The privilege escalation flaw dates back to December 2018.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Nick Indge (2026-12-22). An 8-year-old Linux kernel flaw gives attackers root access. Ars Technica.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
-          ],
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg",
-          "published_at": "2026-12-22T20:30:45+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
-          "what_happened": "Most of the restrictions were already in force, and what remained were threats of action to be determined at a later date",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Tobias Mann (2026-12-22). Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box. The Register.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211"
-          ],
-          "image": "https://image.theregister.com/?imageId=5318216&width=800",
-          "published_at": "2026-12-22T19:20:23+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Microsoft summons the ghost of Windows XP to close out 2026",
-          "what_happened": "Bliss, bloom ... or just boom, as far as Windows is concerned",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Richard Speed (2026-12-22). Microsoft summons the ghost of Windows XP to close out 2026. The Register.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157"
-          ],
-          "image": "https://image.theregister.com/?imageId=5318164&width=800",
-          "published_at": "2026-12-22T16:05:00+00:00",
-          "confidence": "Preliminary",
           "coverage": "earlier"
         }
       ],
@@ -398,13 +397,67 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "China's delayed uncrewed moon mission scheduled for 2027",
+        "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
+        "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
         "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
-        "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-        "Humanity now has its first Fully Recoverable Rocket",
-        "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
-        "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry"
+        "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
       ],
       "developments": [
+        {
+          "headline": "China's delayed uncrewed moon mission scheduled for 2027",
+          "what_happened": "A Chinese uncrewed lunar mission meant to advance efforts to land a crew on the moon is scheduled for next year, Beijing's human spaceflight agency said Thursday, after the original launch was delayed.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Phys.org (2026-12-24). China's delayed uncrewed moon mission scheduled for 2027.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html"
+          ],
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/moon.jpg",
+          "published_at": "2026-12-24T15:02:33+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
+          "what_happened": "See gorgeous photos of the December full moon captured from around the world.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Anthony Wood (2026-12-24). Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos). Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/8HfYucM9oLaLUXWjjpacvT-1920-80.jpg",
+          "published_at": "2026-12-24T11:30:37+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "what_happened": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: NASA (2026-12-24). NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+          ],
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/globular-clusters/Hubble_M30_potm2610a.jpg?w=1536&h=1536&fit=clip",
+          "published_at": "2026-12-24T10:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
           "what_happened": "Astronomers using the W. M. Keck Observatory have discovered a Dark Matter-dominated galaxy at the end of a trail of galaxies previously found to be deficient in Dark Matter. The finding offers new clues into how these unusual galaxies may have formed.",
@@ -460,42 +513,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
-          "what_happened": "Inspired by the pioneering flights made across the Red Planet's skies by NASA's Ingenuity Mars Helicopter, a mission to send a group of flying drones to the moon's south pole region is moving forward at the agency's Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of phase 1 of Moon Base, humanity's first lunar outpost.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Phys.org (2026-12-23). MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html"
-          ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-illustration-of-a-t.jpg",
-          "published_at": "2026-12-23T20:20:08+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry",
-          "what_happened": "We recently reported on some new findings on the astrobiological context of Bennu. Not to be left out by its asteroidal cousin, Ryugu has some new astrobiological context too. A new paper from Japanese researchers Takahiro Kawai, Keisuke Fukushi, and Yoshio Takahashi, published in Nature Communications, highlights that Ryugu’s water was fresher and more alkaline than originally predicted.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-23). Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perfect-for-prebiotic-chemistry"
-          ],
-          "image": "https://www.universetoday.com/article_images/Ryugu_colored_20261223_194338.jpg",
-          "published_at": "2026-12-23T19:44:19+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
           "what_happened": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -510,24 +527,6 @@
           ],
           "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
           "published_at": "2026-12-23T16:02:41+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Christmas in Low Earth Orbit",
-          "what_happened": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: HQ Web Team (2026-12-23). Christmas in Low Earth Orbit. NASA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/"
-          ],
-          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960",
-          "published_at": "2026-12-23T15:53:02+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -558,47 +557,11 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "U.S. and China agree to extend their trade truce for 6 months until July",
-        "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
-        "US and China agree to extend trade truce by six months"
+        "US and China agree to extend trade truce by six months",
+        "UK politics: It should be easier for women to have more babies, says minister – as it happened",
+        "Labour faces legal challenge after removing most brownfield sites from biodiversity rules"
       ],
       "developments": [
-        {
-          "headline": "U.S. and China agree to extend their trade truce for 6 months until July",
-          "what_happened": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: The Associated Press (2026-12-24). U.S. and China agree to extend their trade truce for 6 months until July. NPR.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
-          ],
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2836x1891+0+0/resize/2836x1891!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F98%2Faf%2Fd9c25c884a909d67c16f85faadcd%2Fap26349852655325.jpg",
-          "published_at": "2026-12-24T06:33:05+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
-          "what_happened": "Prime minister also thanks emergency services, military, healthcare and charity workers Get our breaking news email , free app or daily news podcast Anthony Albanese has acknowledged people will be doing it tough this festive season, as the federal government finishes a difficult year. In his Christmas message to the nation, the prime minister urged people to keep safe and look out for one another. Continue reading...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Tess Ikonomou (2026-12-24). Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages"
-          ],
-          "image": "https://i.guim.co.uk/img/media/1963204fd1481b524094ed5a5af004120d2f845a/74_0_361_289/master/361.jpg?width=700&quality=85&auto=format&fit=max&s=ca27fcfd3e52fd9922051bba99fb796f",
-          "published_at": "2026-12-24T06:17:25+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
         {
           "headline": "US and China agree to extend trade truce by six months",
           "what_happened": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
@@ -613,7 +576,43 @@
             "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
           ],
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-          "published_at": "2026-12-24T04:50:47+00:00",
+          "published_at": "2026-12-24T14:25:11+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "UK politics: It should be easier for women to have more babies, says minister – as it happened",
+          "what_happened": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families Yesterday I did a Q&A with readers on the blog. Here are answers to some of the questions I would have dealt with yesterday if I had had more time. dr8765 asked: As the Labour government yet again prepares to cave in to another pressure group - this time the police - it’s worth asking why there exists this core ideology that central control of a single massive system is always...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Andrew Sparrow (2026-12-24). UK politics: It should be easier for women to have more babies, says minister – as it happened. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live"
+          ],
+          "image": "https://i.guim.co.uk/img/media/25af4f713e540aa062d031ae295a256946d12bbe/695_47_5131_4105/master/5131.jpg?width=700&quality=85&auto=format&fit=max&s=fadcc095474bfcc19b13e9fc6828b80b",
+          "published_at": "2026-12-24T14:00:59+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Labour faces legal challenge after removing most brownfield sites from biodiversity rules",
+          "what_happened": "Conservation group accuses UK government of unlawful exemption of housing sites from nature recovery target The UK government is facing legal action over a decision to remove almost all brownfield housing sites from rules designed to ensure developers enhance nature. The chancellor, John Healey, announced in his budget that brownfield sites under 1.5 hectares (3.7 acres) would be exempt from a law that requires developers to leave nature in a measurably better state. According to government data , 86% of...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sandra Laville (2026-12-24). Labour faces legal challenge after removing most brownfield sites from biodiversity rules. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules"
+          ],
+          "image": "https://i.guim.co.uk/img/media/ed9b8c58c597afa8ef83850e9eeac70c2db4ac75/0_0_4560_3648/master/4560.jpg?width=700&quality=85&auto=format&fit=max&s=de4c0873eb3e8190c8d4c929d24d5799",
+          "published_at": "2026-12-24T14:00:26+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
