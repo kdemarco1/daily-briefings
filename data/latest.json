@@ -1,19 +1,37 @@
 {
-  "generated_at": "2026-12-24T18:07:22.043247+00:00",
-  "window_start": "2026-12-23T18:07:22.043247+00:00",
-  "window_end": "2026-12-24T18:07:22.043247+00:00",
+  "generated_at": "2026-12-24T22:51:29.968424+00:00",
+  "window_start": "2026-12-23T22:51:29.968424+00:00",
+  "window_end": "2026-12-24T22:51:29.968424+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "Singapore healthcare data breach impacts 1.1 million people",
         "KFC Japan warns of data breach affecting up to 17.45 million customers",
         "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
         "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-        "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "Fidelity becomes latest UK investment platform to report data breach"
+        "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
       ],
       "developments": [
+        {
+          "headline": "Singapore healthcare data breach impacts 1.1 million people",
+          "what_happened": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Lawrence Abrams (2026-12-24). Singapore healthcare data breach impacts 1.1 million people. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+          ],
+          "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg",
+          "published_at": "2026-12-24T20:35:45+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers",
           "what_happened": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
@@ -66,7 +84,7 @@
           "image": "https://cms.therecord.media/uploads/Omaha_Neb_fce974a5cc.jpg",
           "published_at": "2026-12-23T20:00:00+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -85,24 +103,6 @@
           "published_at": "2026-12-23T16:43:29+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "Fidelity becomes latest UK investment platform to report data breach",
-          "what_happened": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: The Record (2026-12-23). Fidelity becomes latest UK investment platform to report data breach.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://therecord.media/fidelity-uk-investment-platform-data-breach"
-          ],
-          "image": "",
-          "published_at": "2026-12-23T16:30:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -113,13 +113,31 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
+        "In defense of OpenAI’s anti-capitalist poet AI agents",
         "Meta employees knew AI answers might ‘drive traffic away from publishers’",
         "OpenAI resumes testing model that wrote poetry and held a wedding",
         "Datasette Edit (Datasette Advent Day 23)",
-        "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-        "Inside Anthropic, AI agents run the show and humans try to catch up"
+        "Hardening Neural Networks for Space"
       ],
       "developments": [
+        {
+          "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "what_happened": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Amanda Silberling (2026-12-24). In defense of OpenAI’s anti-capitalist poet AI agents. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+          "published_at": "2026-12-24T22:32:42+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
           "what_happened": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
@@ -175,42 +193,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-          "what_happened": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Amanda Silberling (2026-12-23). Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
-          "published_at": "2026-12-23T22:19:38+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
-          "what_happened": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Tim Fernholz (2026-12-23). Inside Anthropic, AI agents run the show and humans try to catch up. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
-          "published_at": "2026-12-23T18:51:10+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Hardening Neural Networks for Space",
           "what_happened": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -245,6 +227,24 @@
           "published_at": "2026-12-09T10:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "A new model helps AI and humans team up effectively",
+          "what_happened": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Adam Zewe | MIT News (2026-11-30). A new model helps AI and humans team up effectively. MIT News.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported AI research method and result"
+          ],
+          "sources": [
+            "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+          ],
+          "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-CorrelationNeglect-01-press.jpg?itok=7qjtzhRm",
+          "published_at": "2026-11-30T05:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -255,13 +255,49 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "Dutch court bans Meta 'pervert glasses'",
+        "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
         "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
         "Apply mitigations now for this unpatched Windows SMB bug",
-        "Roblox to pay $75M to settle Texas child safety lawsuit",
-        "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-        "The best tech of 2026 wasn't the stuff companies wanted me to buy"
+        "Roblox to pay $75M to settle Texas child safety lawsuit"
       ],
       "developments": [
+        {
+          "headline": "Dutch court bans Meta 'pervert glasses'",
+          "what_happened": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Tobias Mann (2026-12-24). Dutch court bans Meta 'pervert glasses'. The Register.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported court, regulatory, or enforcement action"
+          ],
+          "sources": [
+            "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437"
+          ],
+          "image": "https://image.theregister.com/?imageId=5284570&width=800",
+          "published_at": "2026-12-24T19:46:48+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+          "what_happened": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jessica Lyons (2026-12-24). ARTEX agents posed as an Air Force colonel to self-register on a DoD platform. The Register.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+          ],
+          "image": "https://image.theregister.com/?imageId=254465&width=800",
+          "published_at": "2026-12-24T19:24:22+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
           "what_happened": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
@@ -317,11 +353,11 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-          "what_happened": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+          "headline": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+          "what_happened": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Zack Whittaker (2026-12-24). Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks. TechCrunch.",
+            "Citation: Zack Whittaker (2026-12-24). Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Reported court, regulatory, or enforcement action"
@@ -351,42 +387,6 @@
           "published_at": "2026-12-24T13:00:41+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
-        },
-        {
-          "headline": "The night sky is not your server farm",
-          "what_happened": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Georgina Torbet (2026-12-24). The night sky is not your server farm. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-24T12:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner",
-          "what_happened": "We take a look at the ASRock Rack VENICED16-2L+ motherboard. This SP7 platform supports high-end AMD EPYC 9006 CPUs and lots of memory The post ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner appeared first on ServeTheHome .",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Patrick Kennedy (2026-12-24). ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner. ServeTheHome.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.servethehome.com/asrock-rack-veniced16-2l-motherboard-review-an-epyc-partner/"
-          ],
-          "image": "https://www.servethehome.com/wp-content/uploads/2026/11/ASRockRack-VeniceD16-2L-Top-3.jpg",
-          "published_at": "2026-12-24T04:16:23+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
         }
       ],
       "feed_errors": [
@@ -397,13 +397,49 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+        "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
         "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
         "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
-        "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
-        "China's delayed uncrewed moon mission scheduled for 2027",
-        "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)"
+        "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests"
       ],
       "developments": [
+        {
+          "headline": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+          "what_happened": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Justin Davenport (2026-12-24). NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration. NASASpaceflight.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/"
+          ],
+          "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/SpaceX-Starship-Human-Landing-System-Test-Article-Docked-With-Orion-scaled-1.webp",
+          "published_at": "2026-12-24T20:30:53+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
+          "what_happened": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive central galaxy and several close companions, including a gas-rich merging galaxy hosting an active black hole. The discovery paper was posted to the arXiv preprint server on Dec. 8.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Phys.org (2026-12-24). JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Astronomy finding or measurement"
+          ],
+          "sources": [
+            "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html"
+          ],
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/jwst-spots-the-bazaar.jpg",
+          "published_at": "2026-12-24T20:20:05+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
           "what_happened": "Forget orbital petrol stations: Future satellites could simply dip into the atmosphere to replenish their gas tank.",
@@ -511,72 +547,55 @@
           "published_at": "2026-12-24T10:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
-        },
-        {
-          "headline": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
-          "what_happened": "Astronomers using the W. M. Keck Observatory have discovered a Dark Matter-dominated galaxy at the end of a trail of galaxies previously found to be deficient in Dark Matter. The finding offers new clues into how these unusual galaxies may have formed.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Matthew Williams, Matthew Williams (https://www.universetoday.com/authors/houseofwilliams) (2026-12-24). A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none"
-          ],
-          "image": "https://www.universetoday.com/article_images/LEDA4014647-2048x1098_20261224_012624.jpeg",
-          "published_at": "2026-12-24T01:28:18+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-          "what_happened": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: NASA (2026-12-23). Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
-          ],
-          "image": "https://science.nasa.gov/wp-content/uploads/2023/03/jpegpia24836.height-1024-jpg.webp?w=1536",
-          "published_at": "2026-12-23T22:42:08+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden"
+        "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden",
+        "https://www.nature.com/natastron.rss: HTTPError: HTTP Error 503: Backend is unhealthy"
       ]
     },
     "world": {
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
-        "US and China agree to extend trade truce by six months",
-        "UK politics: It should be easier for women to have more babies, says minister – as it happened"
+        "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+        "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+        "US and China agree to extend trade truce by six months"
       ],
       "developments": [
         {
-          "headline": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
-          "what_happened": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Reform UK has created a blocklist of “anti-Reform” charities and organisations including Oxfam, Shelter and the children’s commissioner and requested that its representatives not engage with them. The insight into the party’s hostile view of the sector comes as charities and NGOs have privately been carrying out their own “wargaming” events to plan for how they might be affected if Reform came to...",
+          "headline": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+          "what_happened": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Ben Quinn Political correspondent (2026-12-24). Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist. The Guardian.",
+            "Citation: BBC News (2026-12-24). Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist"
+            "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
           ],
-          "image": "https://i.guim.co.uk/img/media/f3912ba332cbc4ec96521b99066da7a4eb85e4da/159_0_1390_1112/master/1390.jpg?width=700&quality=85&auto=format&fit=max&s=25ea183b29549f0a64a191790beb2c47",
-          "published_at": "2026-12-24T16:00:27+00:00",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-24T20:54:43+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+          "what_happened": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI’s development collide with the competitive...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Associated Press (2026-12-24). ‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai"
+          ],
+          "image": "https://i.guim.co.uk/img/media/97f89192062554a4812c3bfcbeac347468d29f74/446_0_4461_3569/master/4461.jpg?width=700&quality=85&auto=format&fit=max&s=6c44d287b249751faa54afed83a3844a",
+          "published_at": "2026-12-24T18:55:21+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -597,28 +616,11 @@
           "published_at": "2026-12-24T14:25:11+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
-        },
-        {
-          "headline": "UK politics: It should be easier for women to have more babies, says minister – as it happened",
-          "what_happened": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families Yesterday I did a Q&A with readers on the blog. Here are answers to some of the questions I would have dealt with yesterday if I had had more time. dr8765 asked: As the Labour government yet again prepares to cave in to another pressure group - this time the police - it’s worth asking why there exists this core ideology that central control of a single massive system is always...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Andrew Sparrow (2026-12-24). UK politics: It should be easier for women to have more babies, says minister – as it happened. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live"
-          ],
-          "image": "https://i.guim.co.uk/img/media/25af4f713e540aa062d031ae295a256946d12bbe/695_47_5131_4105/master/5131.jpg?width=700&quality=85&auto=format&fit=max&s=fadcc095474bfcc19b13e9fc6828b80b",
-          "published_at": "2026-12-24T14:00:59+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
+        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     }
   }
