@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T17:47:11.454006+00:00",
-  "window_start": "2026-12-23T17:47:11.454006+00:00",
-  "window_end": "2026-12-24T17:47:11.454006+00:00",
+  "generated_at": "2026-12-24T18:07:22.043247+00:00",
+  "window_start": "2026-12-23T18:07:22.043247+00:00",
+  "window_end": "2026-12-24T18:07:22.043247+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -255,13 +255,31 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
         "Apply mitigations now for this unpatched Windows SMB bug",
         "Roblox to pay $75M to settle Texas child safety lawsuit",
         "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-        "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-        "The night sky is not your server farm"
+        "The best tech of 2026 wasn't the stuff companies wanted me to buy"
       ],
       "developments": [
+        {
+          "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "what_happened": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Dominic Preston (2026-12-24). Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-24T18:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Apply mitigations now for this unpatched Windows SMB bug",
           "what_happened": "Publicly disclosed, but no known exploitation - yet",
@@ -369,24 +387,6 @@
           "published_at": "2026-12-24T04:16:23+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
-        },
-        {
-          "headline": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-          "what_happened": "Feared China crackdown on rare earths could slow chip production globally.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Ashley Belanger (2026-12-23). Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”. Ars Technica.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
-          ],
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
-          "published_at": "2026-12-23T17:22:03+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -397,13 +397,31 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
         "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
         "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
         "China's delayed uncrewed moon mission scheduled for 2027",
-        "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
-        "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None"
+        "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)"
       ],
       "developments": [
+        {
+          "headline": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
+          "what_happened": "Forget orbital petrol stations: Future satellites could simply dip into the atmosphere to replenish their gas tank.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Tereza Pultarova (2026-12-24). 'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/Nra4qwp3Z2RAAcAbSpYtd7-1920-80.jpg",
+          "published_at": "2026-12-24T18:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
           "what_happened": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and strong radiation can strip the planet's atmosphere, blowing it away into space. Astronomers using NASA's Hubble Space Telescope have found a planet whose atmosphere is not only being removed but also being funneled toward the star by the star's magnetic field. This represents a never-before-seen...",
@@ -477,6 +495,24 @@
           "coverage": "fresh"
         },
         {
+          "headline": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "what_happened": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: NASA (2026-12-24). NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+          ],
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/globular-clusters/Hubble_M30_potm2610a.jpg?w=1536&h=1536&fit=clip",
+          "published_at": "2026-12-24T10:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
           "headline": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
           "what_happened": "Astronomers using the W. M. Keck Observatory have discovered a Dark Matter-dominated galaxy at the end of a trail of galaxies previously found to be deficient in Dark Matter. The finding offers new clues into how these unusual galaxies may have formed.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -495,62 +531,25 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Humanity now has its first Fully Recoverable Rocket",
-          "what_happened": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+          "headline": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+          "what_happened": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Ryan Weber (2026-12-23). Humanity now has its first Fully Recoverable Rocket. NASASpaceflight.",
+            "Citation: NASA (2026-12-23). Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars.",
             "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
+            "Source type: Agency publication",
             "Selected for: Additional space reporting"
           ],
           "sources": [
-            "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/"
+            "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
           ],
-          "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-after-Catch-scaled.jpg",
-          "published_at": "2026-12-23T22:36:15+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
-          "what_happened": "Inspired by the pioneering flights made across the Red Planet's skies by NASA's Ingenuity Mars Helicopter, a mission to send a group of flying drones to the moon's south pole region is moving forward at the agency's Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of phase 1 of Moon Base, humanity's first lunar outpost.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Phys.org (2026-12-23). MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html"
-          ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-illustration-of-a-t.jpg",
-          "published_at": "2026-12-23T20:20:08+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry",
-          "what_happened": "We recently reported on some new findings on the astrobiological context of Bennu. Not to be left out by its asteroidal cousin, Ryugu has some new astrobiological context too. A new paper from Japanese researchers Takahiro Kawai, Keisuke Fukushi, and Yoshio Takahashi, published in Nature Communications, highlights that Ryugu’s water was fresher and more alkaline than originally predicted.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-23). Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perfect-for-prebiotic-chemistry"
-          ],
-          "image": "https://www.universetoday.com/article_images/Ryugu_colored_20261223_194338.jpg",
-          "published_at": "2026-12-23T19:44:19+00:00",
+          "image": "https://science.nasa.gov/wp-content/uploads/2023/03/jpegpia24836.height-1024-jpg.webp?w=1536",
+          "published_at": "2026-12-23T22:42:08+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "nasa.gov: ValueError: NASA: HTTPError: HTTP Error 429: Too Many Requests",
         "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden"
       ]
     },
@@ -619,8 +618,7 @@
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
-        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
     }
   }
