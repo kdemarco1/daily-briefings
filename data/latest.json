@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T17:44:18.112571+00:00",
-  "window_start": "2026-12-23T17:44:18.112571+00:00",
-  "window_end": "2026-12-24T17:44:18.112571+00:00",
+  "generated_at": "2026-12-24T17:47:11.454006+00:00",
+  "window_start": "2026-12-23T17:47:11.454006+00:00",
+  "window_end": "2026-12-24T17:47:11.454006+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -401,7 +401,7 @@
         "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
         "China's delayed uncrewed moon mission scheduled for 2027",
         "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
-        "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere"
+        "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None"
       ],
       "developments": [
         {
@@ -477,24 +477,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-          "what_happened": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: NASA (2026-12-24). NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
-          ],
-          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/globular-clusters/Hubble_M30_potm2610a.jpg?w=1536&h=1536&fit=clip",
-          "published_at": "2026-12-24T10:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
           "what_happened": "Astronomers using the W. M. Keck Observatory have discovered a Dark Matter-dominated galaxy at the end of a trail of galaxies previously found to be deficient in Dark Matter. The finding offers new clues into how these unusual galaxies may have formed.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -509,24 +491,6 @@
           ],
           "image": "https://www.universetoday.com/article_images/LEDA4014647-2048x1098_20261224_012624.jpeg",
           "published_at": "2026-12-24T01:28:18+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-          "what_happened": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: NASA (2026-12-23). Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
-          ],
-          "image": "https://science.nasa.gov/wp-content/uploads/2023/03/jpegpia24836.height-1024-jpg.webp?w=1536",
-          "published_at": "2026-12-23T22:42:08+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -547,11 +511,47 @@
           "published_at": "2026-12-23T22:36:15+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
+        },
+        {
+          "headline": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
+          "what_happened": "Inspired by the pioneering flights made across the Red Planet's skies by NASA's Ingenuity Mars Helicopter, a mission to send a group of flying drones to the moon's south pole region is moving forward at the agency's Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of phase 1 of Moon Base, humanity's first lunar outpost.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Phys.org (2026-12-23). MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html"
+          ],
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-illustration-of-a-t.jpg",
+          "published_at": "2026-12-23T20:20:08+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry",
+          "what_happened": "We recently reported on some new findings on the astrobiological context of Bennu. Not to be left out by its asteroidal cousin, Ryugu has some new astrobiological context too. A new paper from Japanese researchers Takahiro Kawai, Keisuke Fukushi, and Yoshio Takahashi, published in Nature Communications, highlights that Ryugu’s water was fresher and more alkaline than originally predicted.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-23). Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perfect-for-prebiotic-chemistry"
+          ],
+          "image": "https://www.universetoday.com/article_images/Ryugu_colored_20261223_194338.jpg",
+          "published_at": "2026-12-23T19:44:19+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden",
-        "https://www.nature.com/natastron.rss: HTTPError: HTTP Error 503: Backend is unhealthy"
+        "nasa.gov: ValueError: NASA: HTTPError: HTTP Error 429: Too Many Requests",
+        "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden"
       ]
     },
     "world": {
