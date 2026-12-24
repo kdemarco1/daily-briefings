@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T21:35:07.588890+00:00",
-  "window_start": "2026-12-22T21:35:07.588890+00:00",
-  "window_end": "2026-12-23T21:35:07.588890+00:00",
+  "generated_at": "2026-12-24T00:59:05.189826+00:00",
+  "window_start": "2026-12-23T00:59:05.189826+00:00",
+  "window_end": "2026-12-24T00:59:05.189826+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -113,16 +113,52 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
+        "Datasette Edit (Datasette Advent Day 23)",
+        "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
         "Inside Anthropic, AI agents run the show and humans try to catch up",
         "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "US AI regulations, from principles to (a lack of) actions",
-        "Claude is refusing to do a ton of math now",
-        "Quoting Boris Cherny"
+        "US AI regulations, from principles to (a lack of) actions"
       ],
       "developments": [
         {
+          "headline": "Datasette Edit (Datasette Advent Day 23)",
+          "what_happened": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Simon Willison’s Weblog (2026-12-23). Datasette Edit (Datasette Advent Day 23).",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Practitioner blog",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+          ],
+          "image": "",
+          "published_at": "2026-12-23T23:55:15+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "what_happened": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Amanda Silberling (2026-12-23). Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+          "published_at": "2026-12-23T22:19:38+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
           "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
-          "what_happened": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+          "what_happened": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
             "Citation: Tim Fernholz (2026-12-23). Inside Anthropic, AI agents run the show and humans try to catch up. TechCrunch.",
@@ -209,42 +245,6 @@
           "published_at": "2026-12-23T10:29:47+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
-        },
-        {
-          "headline": "llm-anthropic 0.32",
-          "what_happened": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-22). llm-anthropic 0.32.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
-          ],
-          "image": "",
-          "published_at": "2026-12-22T23:53:09+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Hardening Neural Networks for Space",
-          "what_happened": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Berkeley AI Research (2026-12-21). Hardening Neural Networks for Space.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported AI research method and result"
-          ],
-          "sources": [
-            "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
-          ],
-          "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/image5.gif",
-          "published_at": "2026-12-21T21:30:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -257,9 +257,9 @@
       "summary": [
         "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
         "Train schedule board derails to demand an update",
-        "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
         "A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde",
-        "An 8-year-old Linux kernel flaw gives attackers root access"
+        "An 8-year-old Linux kernel flaw gives attackers root access",
+        "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box"
       ],
       "developments": [
         {
@@ -295,24 +295,6 @@
           ],
           "image": "https://image.theregister.com/?imageId=5318291&width=800",
           "published_at": "2026-12-23T17:20:09+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-          "what_happened": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks with crappy screens and cut corners everywhere. […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Antonio G. Di Benedetto (2026-12-23). I tested five of the latest MacBook Neo competitors — they’re surprisingly good. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268928_MacBook_Neo_competitors_late2026_HP_Asus_Acer_Lenovo_Dell_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-23T13:30:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -387,6 +369,24 @@
           "published_at": "2026-12-22T16:05:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "what_happened": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sarah Perez (2026-12-22). Have your Muse talk to my Muse, and we’ll get something on the calendar. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+          "published_at": "2026-12-22T15:45:15+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -397,13 +397,49 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+        "Humanity now has its first Fully Recoverable Rocket",
         "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
         "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry",
-        "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
-        "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-        "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet"
+        "NASA's Curiosity Mars rover sets record for longest-operating surface mission"
       ],
       "developments": [
+        {
+          "headline": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+          "what_happened": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: NASA (2026-12-23). Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+          ],
+          "image": "https://science.nasa.gov/wp-content/uploads/2023/03/jpegpia24836.height-1024-jpg.webp?w=1536",
+          "published_at": "2026-12-23T22:42:08+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Humanity now has its first Fully Recoverable Rocket",
+          "what_happened": "SpaceX has done something no one else has: brought back all stages of an orbital-class… The post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com .",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Ryan Weber (2026-12-23). Humanity now has its first Fully Recoverable Rocket. NASASpaceflight.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/"
+          ],
+          "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-after-Catch-scaled.jpg",
+          "published_at": "2026-12-23T22:36:15+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
           "what_happened": "Inspired by the pioneering flights made across the Red Planet's skies by NASA's Ingenuity Mars Helicopter, a mission to send a group of flying drones to the moon's south pole region is moving forward at the agency's Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of phase 1 of Moon Base, humanity's first lunar outpost.",
@@ -477,24 +513,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
-          "what_happened": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Elizabeth Howell (2026-12-23). 5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/SAfYWBuNTLGuyAvxGc4HkF-1920-80.png",
-          "published_at": "2026-12-23T16:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Christmas in Low Earth Orbit",
           "what_happened": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -509,24 +527,6 @@
           ],
           "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960",
           "published_at": "2026-12-23T15:53:02+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini",
-          "what_happened": "On Dec. 23, 1672, Italian astronomer Giovanni Cassini discovered Rhea, Saturn's second-largest moon. Here's why it mattered.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Chelsea Gohd (2026-12-23). On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/on-this-day-in-space-december-23-2026"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/MjCtGi49WSXbcm76k36zZQ-1920-80.jpg",
-          "published_at": "2026-12-23T15:32:14+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -557,17 +557,35 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Democratic senators call on Eisenkot to lift ban on hospital treatment for ill Palestinians",
-        "Greek court orders detention of PM’s former aide over wiretapping scandal",
-        "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza"
+        "US and China agree to extend trade truce for another six months",
+        "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
+        "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs"
       ],
       "developments": [
         {
-          "headline": "Democratic senators call on Eisenkot to lift ban on hospital treatment for ill Palestinians",
+          "headline": "US and China agree to extend trade truce for another six months",
+          "what_happened": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in January 2027 The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire. The Busan agreement, first struck in October 2025 following a bilateral meeting between Donald Trump and Xi Jinping in South Korea, saw Washington and Beijing agree to keep the tariff rate low and ease export restrictions, such as on...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Léonie Chao-Fong (2026-12-23). US and China agree to extend trade truce for another six months. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+          ],
+          "image": "https://i.guim.co.uk/img/media/a8a236d16770ae84d84e246472e0d2ecd41b00ab/245_0_2985_2389/master/2985.jpg?width=700&quality=85&auto=format&fit=max&s=dd08290451fdb213d652641dc4c326c6",
+          "published_at": "2026-12-23T22:48:12+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
           "what_happened": "Letter by over 20 Democrats is delivered day after Israel’s new prime minister met with Trump More than 20 Democratic senators are calling on Israel’s new prime minister, Gadi Eisenkot, to lift a ban that keeps critically ill Palestinians in Gaza from receiving treatment at hospitals in East Jerusalem and the occupied West Bank. Their letter, led by Senator Peter Welch and seen exclusively by the Guardian, confronts Eisenkot less than two weeks into the job with a ban inherited from Benjamin Netanyahu, and...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Joseph Gedeon in Washington (2026-12-23). Democratic senators call on Eisenkot to lift ban on hospital treatment for ill Palestinians. The Guardian.",
+            "Citation: Joseph Gedeon in Washington (2026-12-23). Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
@@ -581,45 +599,26 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Greek court orders detention of PM’s former aide over wiretapping scandal",
-          "what_happened": "Grigoris Dimitriadis, who lost his job over the scandal in 2022, refused to testify on grounds of national security A Greek court ordered the detention of a former aide to the prime minister on Wednesday for refusing to answer questions as a witness during a trial over a wiretapping scandal that has roiled the country’s government. The detention order for Grigoris Dimitriadis, who lost his job as general secretary of the office of Kyriakos Mitsotakis over the spyware scandal in 2022, is the latest twist in a...",
+          "headline": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+          "what_happened": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Associated Press (2026-12-23). Greek court orders detention of PM’s former aide over wiretapping scandal. The Guardian.",
+            "Citation: UN News (2026-12-23). Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
+            "Selected for: Reported change in humanitarian access or essential services"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention"
+            "https://news.un.org/feed/view/en/story/2026/12/1169061"
           ],
-          "image": "https://i.guim.co.uk/img/media/b63564a53d2babfe067d0f6e411974dacd0abe50/2069_338_2439_1952/master/2439.jpg?width=700&quality=85&auto=format&fit=max&s=82403832c031a7902c8c012eb79bfbe7",
-          "published_at": "2026-12-23T16:32:16+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
-          "what_happened": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder José Andrés, the chef whose World Central Kitchen is serving hundreds of thousands of meals a day in Gaza, is pressing Israel’s new government to loosen sweeping import restrictions that he says are making a desperate life there even harder. Andrés spoke to the Guardian after a visit last week, his third to Gaza since Israel’s war began. It also came as a new Israeli government under Gadi Eisenkot...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Joseph Gedeon in Washington (2026-12-23). World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza"
-          ],
-          "image": "https://i.guim.co.uk/img/media/cc1513c08ef3bcfafa90cb38ba82d0c7e6ef0e7e/333_0_3334_2667/master/3334.jpg?width=700&quality=85&auto=format&fit=max&s=c4ffa15a846fdb48b0dac0829e3962a5",
-          "published_at": "2026-12-23T16:12:28+00:00",
+          "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/15-12-2026-UNICEF-Sudan-02.jpg/image560x340cropped.jpg",
+          "published_at": "2026-12-23T12:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
-        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
     }
   }
