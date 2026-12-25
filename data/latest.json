@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T22:51:29.968424+00:00",
-  "window_start": "2026-12-23T22:51:29.968424+00:00",
-  "window_end": "2026-12-24T22:51:29.968424+00:00",
+  "generated_at": "2026-12-25T03:04:19.836491+00:00",
+  "window_start": "2026-12-24T03:04:19.836491+00:00",
+  "window_end": "2026-12-25T03:04:19.836491+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -116,8 +116,8 @@
         "In defense of OpenAI’s anti-capitalist poet AI agents",
         "Meta employees knew AI answers might ‘drive traffic away from publishers’",
         "OpenAI resumes testing model that wrote poetry and held a wedding",
-        "Datasette Edit (Datasette Advent Day 23)",
-        "Hardening Neural Networks for Space"
+        "Hardening Neural Networks for Space",
+        "A better way to identify unknown molecules"
       ],
       "developments": [
         {
@@ -175,24 +175,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Datasette Edit (Datasette Advent Day 23)",
-          "what_happened": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-23). Datasette Edit (Datasette Advent Day 23).",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/23/datasette-edit/"
-          ],
-          "image": "",
-          "published_at": "2026-12-23T23:55:15+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Hardening Neural Networks for Space",
           "what_happened": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -243,6 +225,24 @@
           ],
           "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-CorrelationNeglect-01-press.jpg?itok=7qjtzhRm",
           "published_at": "2026-11-30T05:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Higgsfield AI ships new video features in a day with GPT-6 Astra",
+          "what_happened": "With GPT-6 Astra, Higgsfield AI makes video ad creation easier for small businesses and brings new creative tools to market faster.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: OpenAI (2026-09-21). Higgsfield AI ships new video features in a day with GPT-6 Astra.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported AI model, product, or developer-tool release"
+          ],
+          "sources": [
+            "https://openai.com/index/higgsfield-from-prompt-to-production-with-astra"
+          ],
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/4D04GB5N0oLOaA1hGfsiHK/9f8b975e33e375f56c536f2c915ed1c8/og.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-09-21T12:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         }
@@ -619,8 +619,7 @@
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
-        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
     }
   }
