@@ -1,19 +1,37 @@
 {
-  "generated_at": "2026-12-25T10:28:21.044309+00:00",
-  "window_start": "2026-12-24T10:28:21.044309+00:00",
-  "window_end": "2026-12-25T10:28:21.044309+00:00",
+  "generated_at": "2026-12-25T17:43:38.526806+00:00",
+  "window_start": "2026-12-24T17:43:38.526806+00:00",
+  "window_end": "2026-12-25T17:43:38.526806+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
         "Singapore healthcare data breach impacts 1.1 million people",
         "KFC Japan warns of data breach affecting up to 17.45 million customers",
         "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-        "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-        "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+        "City of Omaha confirms ransomware attack as states declare cyber emergencies"
       ],
       "developments": [
+        {
+          "headline": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+          "what_happened": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: SecurityWeek News (2026-12-25). In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw. SecurityWeek.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+          ],
+          "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
+          "published_at": "2026-12-25T12:33:46+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Singapore healthcare data breach impacts 1.1 million people",
           "what_happened": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
@@ -48,7 +66,7 @@
           "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
           "published_at": "2026-12-24T14:00:43+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
@@ -66,7 +84,7 @@
           "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
           "published_at": "2026-12-24T12:19:04+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
@@ -85,24 +103,6 @@
           "published_at": "2026-12-23T20:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-          "what_happened": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sarah Perez (2026-12-23). Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
-          "published_at": "2026-12-23T16:43:29+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -114,10 +114,10 @@
       "status": "published",
       "summary": [
         "In defense of OpenAI’s anti-capitalist poet AI agents",
-        "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-        "OpenAI resumes testing model that wrote poetry and held a wedding",
         "Hardening Neural Networks for Space",
-        "A better way to identify unknown molecules"
+        "A better way to identify unknown molecules",
+        "A new model helps AI and humans team up effectively",
+        "Higgsfield AI ships new video features in a day with GPT-6 Astra"
       ],
       "developments": [
         {
@@ -135,42 +135,6 @@
           ],
           "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
           "published_at": "2026-12-24T22:32:42+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-          "what_happened": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Dominic Preston (2026-12-24). Meta employees knew AI answers might ‘drive traffic away from publishers’. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-24T13:08:03+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
-          "what_happened": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Dominic Preston (2026-12-24). OpenAI resumes testing model that wrote poetry and held a wedding. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-24T10:50:37+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -243,6 +207,42 @@
           ],
           "image": "https://images.ctfassets.net/kftzwdyauwt9/4D04GB5N0oLOaA1hGfsiHK/9f8b975e33e375f56c536f2c915ed1c8/og.png?w=1600&h=900&fit=fill",
           "published_at": "2026-09-21T12:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Daybreak models are now available on AWS",
+          "what_happened": "OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock to support enterprise security workflows.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: OpenAI (2026-08-11). Daybreak models are now available on AWS.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported AI model, product, or developer-tool release"
+          ],
+          "sources": [
+            "https://openai.com/index/daybreak-models-are-now-available-on-aws"
+          ],
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/6RITuNETzGy8qYTRq0ePqm/e2efee656f610e90b2b2713625aa0de1/SEO.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-08-11T10:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Predicting model behavior before release by simulating deployment",
+          "what_happened": "OpenAI introduces Deployment Simulation, a method to predict AI model behavior before deployment using real conversation data to improve safety and evaluation accuracy.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: OpenAI (2026-06-16). Predicting model behavior before release by simulating deployment.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported AI model, product, or developer-tool release"
+          ],
+          "sources": [
+            "https://openai.com/index/deployment-simulation"
+          ],
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/4nRyRNS5bPvePGSTz5xlQE/ea4b18c80061d14d480d6a20d57a14eb/SEO_Card.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-06-16T00:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         }
@@ -332,7 +332,7 @@
           "image": "https://image.theregister.com/?imageId=5274310&width=800",
           "published_at": "2026-12-24T16:48:25+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Roblox to pay $75M to settle Texas child safety lawsuit",
@@ -350,7 +350,7 @@
           "image": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
           "published_at": "2026-12-24T15:40:17+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
@@ -368,7 +368,7 @@
           "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
           "published_at": "2026-12-24T13:45:26+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
@@ -386,7 +386,7 @@
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
           "published_at": "2026-12-24T13:00:41+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -397,13 +397,85 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
-        "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-        "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
-        "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
-        "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
-        "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests"
+        "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
+        "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
+        "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+        "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
+        "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
       ],
       "developments": [
+        {
+          "headline": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
+          "what_happened": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Chelsea Gohd (2026-12-25). On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/hbqVz2qDQbbcGPXn7vcUkg-1920-80.jpg",
+          "published_at": "2026-12-25T16:02:17+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
+          "what_happened": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Tariq Malik (2026-12-25). Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video). Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/wYqcmDDXyy2ZHiPtCaN7EW-1920-80.png",
+          "published_at": "2026-12-25T15:53:27+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+          "what_happened": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at exceptional rates of around 1,000 and 2,300 times the sun's mass every year, respectively. Their paper was posted to the arXiv preprint server on Nov. 22.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Phys.org (2026-12-25). Two intensely star-forming galaxies confirmed in the universe's first billion years.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
+          ],
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-intensely-star-for.jpg",
+          "published_at": "2026-12-25T14:30:01+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
+          "what_happened": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Robert Lea (2026-12-25). 5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/vePWzYKPTYjJVBHfSKAFV6-1920-80.png",
+          "published_at": "2026-12-25T13:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
           "what_happened": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
@@ -441,96 +513,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis",
-          "what_happened": "Forget orbital petrol stations: Future satellites could simply dip into the atmosphere to replenish their gas tank.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Tereza Pultarova (2026-12-24). 'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/Nra4qwp3Z2RAAcAbSpYtd7-1920-80.jpg",
-          "published_at": "2026-12-24T18:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
-          "what_happened": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and strong radiation can strip the planet's atmosphere, blowing it away into space. Astronomers using NASA's Hubble Space Telescope have found a planet whose atmosphere is not only being removed but also being funneled toward the star by the star's magnetic field. This represents a never-before-seen...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Phys.org (2026-12-24). Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html"
-          ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ds-tucanae-a-system-ar.jpg",
-          "published_at": "2026-12-24T15:47:12+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
-          "what_happened": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Phys.org (2026-12-24). Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Astronomy finding or measurement"
-          ],
-          "sources": [
-            "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html"
-          ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/baryon-number-may-be-t.jpg",
-          "published_at": "2026-12-24T15:40:01+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "China's delayed uncrewed moon mission scheduled for 2027",
-          "what_happened": "A Chinese uncrewed lunar mission meant to advance efforts to land a crew on the moon is scheduled for next year, Beijing's human spaceflight agency said Thursday, after the original launch was delayed.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Phys.org (2026-12-24). China's delayed uncrewed moon mission scheduled for 2027.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html"
-          ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/moon.jpg",
-          "published_at": "2026-12-24T15:02:33+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
-          "what_happened": "See gorgeous photos of the December full moon captured from around the world.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Anthony Wood (2026-12-24). Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos). Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/8HfYucM9oLaLUXWjjpacvT-1920-80.jpg",
-          "published_at": "2026-12-24T11:30:37+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -547,72 +529,91 @@
           "published_at": "2026-12-18T11:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+          "what_happened": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut down so soon after being formed.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-12-10). Gas found in youngest \"dead\" galaxy deepens cosmic mystery.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2615/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2615a.jpg",
+          "published_at": "2026-12-10T08:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
-        "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden"
+        "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden",
+        "https://www.nature.com/natastron.rss: HTTPError: HTTP Error 503: Backend is unhealthy"
       ]
     },
     "world": {
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Could an exit tax end Italy’s position as a haven for the super-rich?",
-        "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-        "No money, no homes, no hope: Nepal flood survivors despair at slow progress"
+        "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+        "Why are tensions high between the US and Cuba right now?",
+        "China warns of global economic chaos over US chip law"
       ],
       "developments": [
         {
-          "headline": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-          "what_happened": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public services. Even Italy, which for years has courted the wealthy with a generous flat tax regime on overseas income, has...",
+          "headline": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "what_happened": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid a fragile two-day truce in Ukraine , where he said the civilian victims of Russia’s war on the country were becoming “ever more numerous”. Continue...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Lauren Almeida (2026-12-25). Could an exit tax end Italy’s position as a haven for the super-rich?. The Guardian.",
+            "Citation: Angela Giuffrida and agencies (2026-12-25). Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni"
+            "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
           ],
-          "image": "https://i.guim.co.uk/img/media/f57e1e41a68ab545ea7eb5f040d2104f1694f8ed/510_0_4529_3625/master/4529.jpg?width=700&quality=85&auto=format&fit=max&s=d83d9e85d48338bf6e6ca00e414673f7",
-          "published_at": "2026-12-25T08:00:47+00:00",
+          "image": "https://i.guim.co.uk/img/media/88cb9226c11a92b9df759fe2717a21e09d5c4adf/1448_423_1764_1411/master/1764.jpg?width=700&quality=85&auto=format&fit=max&s=7602bface06e9b4ea0e0c5fe45c09f21",
+          "published_at": "2026-12-25T14:57:53+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-          "what_happened": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to pay their bill. The figure includes overdue corporation tax, VAT and pay as you earn, the system used by HM Revenue and Customs to collect income tax and national insurance from employees’ salaries. Continue reading...",
+          "headline": "Why are tensions high between the US and Cuba right now?",
+          "what_happened": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Joanna Partridge (2026-12-25). HMRC was owed £27bn in overdue tax this autumn amid economic squeeze. The Guardian.",
+            "Citation: BBC News (2026-12-25). Why are tensions high between the US and Cuba right now?.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye"
+            "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
           ],
-          "image": "https://i.guim.co.uk/img/media/519ee920827aa928f2ba5165285edadda2d49722/933_0_5840_4672/master/5840.jpg?width=700&quality=85&auto=format&fit=max&s=c91571e2ebb20659b7fe9a58834eb036",
-          "published_at": "2026-12-25T08:00:47+00:00",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+          "published_at": "2026-12-25T14:55:53+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
-          "what_happened": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Thousands of families in Nepal are still without proper housing more than three months after devastating floods wiped away entire villages, as anger at the government mounts over the slow pace of reconstruction. The floods that struck Nepal in late August were one of the deadliest natural disasters ever to hit the small Himalayan country, and it has struggled to deal with the...",
+          "headline": "China warns of global economic chaos over US chip law",
+          "what_happened": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Hannah Ellis-Petersen in Delhi and Gaurav Pokharel in Devighat (2026-12-25). No money, no homes, no hope: Nepal flood survivors despair at slow progress. The Guardian.",
+            "Citation: BBC News (2026-12-25). China warns of global economic chaos over US chip law.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress"
+            "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
           ],
-          "image": "https://i.guim.co.uk/img/media/090cebebefef1147fd5907222f7fe5f96d9c2e12/544_0_5412_4333/master/5412.jpg?width=700&quality=85&auto=format&fit=max&s=1ca17d5ec8ba891949b30b487af186e3",
-          "published_at": "2026-12-25T05:00:43+00:00",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-25T14:01:20+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
