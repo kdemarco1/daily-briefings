@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T17:43:38.526806+00:00",
-  "window_start": "2026-12-24T17:43:38.526806+00:00",
-  "window_end": "2026-12-25T17:43:38.526806+00:00",
+  "generated_at": "2026-12-25T22:52:31.882097+00:00",
+  "window_start": "2026-12-24T22:52:31.882097+00:00",
+  "window_end": "2026-12-25T22:52:31.882097+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -48,7 +48,7 @@
           "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg",
           "published_at": "2026-12-24T20:35:45+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -136,7 +136,7 @@
           "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
           "published_at": "2026-12-24T22:32:42+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Hardening Neural Networks for Space",
@@ -248,7 +248,8 @@
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     },
     "technology": {
@@ -278,7 +279,7 @@
           "image": "https://image.theregister.com/?imageId=5284570&width=800",
           "published_at": "2026-12-24T19:46:48+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
@@ -296,7 +297,7 @@
           "image": "https://image.theregister.com/?imageId=254465&width=800",
           "published_at": "2026-12-24T19:24:22+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -314,7 +315,7 @@
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
           "published_at": "2026-12-24T18:00:00+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Apply mitigations now for this unpatched Windows SMB bug",
@@ -401,7 +402,7 @@
         "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
         "Two intensely star-forming galaxies confirmed in the universe's first billion years",
         "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
-        "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration"
+        "Ancient star with unique chemistry gives clues about first stars in the Universe"
       ],
       "developments": [
         {
@@ -477,42 +478,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-          "what_happened": "To cap off 2026, a year that brought significant changes to NASA’s human exploration plans… The post NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration appeared first on NASASpaceFlight.com .",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Justin Davenport (2026-12-24). NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration. NASASpaceflight.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/"
-          ],
-          "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/SpaceX-Starship-Human-Landing-System-Test-Article-Docked-With-Orion-scaled-1.webp",
-          "published_at": "2026-12-24T20:30:53+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
-          "what_happened": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive central galaxy and several close companions, including a gas-rich merging galaxy hosting an active black hole. The discovery paper was posted to the arXiv preprint server on Dec. 8.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Phys.org (2026-12-24). JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Astronomy finding or measurement"
-          ],
-          "sources": [
-            "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html"
-          ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/jwst-spots-the-bazaar.jpg",
-          "published_at": "2026-12-24T20:20:05+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -547,9 +512,46 @@
           "published_at": "2026-12-10T08:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
+          "what_happened": "Astronomers have found direct evidence for the tightest pair of supermassive black holes in the young universe using NASA's Chandra X-ray Observatory.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Chandra X-ray Center (2026-12-09). NASA's Chandra Confirms Record-Breaking Black Hole Pair.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://chandra.harvard.edu/press/26_releases/press_120926.html"
+          ],
+          "image": "",
+          "published_at": "2026-12-09T05:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "NASA's Chandra Finds Source of Star's Mysterious Outbursts",
+          "what_happened": "Using NASA's Chandra X-ray Observatory, astronomers have discovered what is triggering repeated outbursts from a giant, unstable star.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Chandra X-ray Center (2026-11-09). NASA's Chandra Finds Source of Star's Mysterious Outbursts.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://chandra.harvard.edu/press/26_releases/press_110926.html"
+          ],
+          "image": "",
+          "published_at": "2026-11-09T05:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
+        "nasaspaceflight.com: ValueError: NASASpaceflight: HTTPError: HTTP Error 403: Forbidden",
         "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden",
         "https://www.nature.com/natastron.rss: HTTPError: HTTP Error 503: Backend is unhealthy"
       ]
@@ -558,11 +560,47 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-        "Why are tensions high between the US and Cuba right now?",
-        "China warns of global economic chaos over US chip law"
+        "New York governor extends moratorium on datacenters until end of 2027",
+        "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+        "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message"
       ],
       "developments": [
+        {
+          "headline": "New York governor extends moratorium on datacenters until end of 2027",
+          "what_happened": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning certain datacenters for a year. In addition to extending that timeline, the new bill adds a provision requiring that datacenters utilize 70% renewable energy by 2040. It also limits tax incentives and requires mandatory...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Edward Helmore (2026-12-25). New York governor extends moratorium on datacenters until end of 2027. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters"
+          ],
+          "image": "https://i.guim.co.uk/img/media/d075f6ec4ac32fe63ebd63d523fe26de5dda1b7e/294_0_6307_5045/master/6307.jpg?width=700&quality=85&auto=format&fit=max&s=40958884d7ed3450034f1eccc7571a59",
+          "published_at": "2026-12-25T20:12:36+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+          "what_happened": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were denied timely treatment in the last year, the Guardian can reveal. The NHS target is for at least 85% of patients to wait no more than 62 days from referral to starting treatment. Beginning care rapidly is crucial, as...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Andrew Gregory Health editor (2026-12-25). 100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
+          ],
+          "image": "https://i.guim.co.uk/img/media/d014a6918a0dae17085d33af2d5696edf8a7f50e/0_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=f0f397da16504069d488af88e4b51051",
+          "published_at": "2026-12-25T18:06:22+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
           "what_happened": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid a fragile two-day truce in Ukraine , where he said the civilian victims of Russia’s war on the country were becoming “ever more numerous”. Continue...",
@@ -578,42 +616,6 @@
           ],
           "image": "https://i.guim.co.uk/img/media/88cb9226c11a92b9df759fe2717a21e09d5c4adf/1448_423_1764_1411/master/1764.jpg?width=700&quality=85&auto=format&fit=max&s=7602bface06e9b4ea0e0c5fe45c09f21",
           "published_at": "2026-12-25T14:57:53+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Why are tensions high between the US and Cuba right now?",
-          "what_happened": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: BBC News (2026-12-25). Why are tensions high between the US and Cuba right now?.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
-          ],
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
-          "published_at": "2026-12-25T14:55:53+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "China warns of global economic chaos over US chip law",
-          "what_happened": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: BBC News (2026-12-25). China warns of global economic chaos over US chip law.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-          ],
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-          "published_at": "2026-12-25T14:01:20+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
