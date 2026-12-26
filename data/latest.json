@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T02:58:30.752375+00:00",
-  "window_start": "2026-12-25T02:58:30.752375+00:00",
-  "window_end": "2026-12-26T02:58:30.752375+00:00",
+  "generated_at": "2026-12-26T09:55:50.984858+00:00",
+  "window_start": "2026-12-25T09:55:50.984858+00:00",
+  "window_end": "2026-12-26T09:55:50.984858+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -113,13 +113,31 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
+        "Quoting Sholto Douglas, Anthropic",
         "2026 was the year AI pace-quitting became a thing",
         "Hardening Neural Networks for Space",
         "A better way to identify unknown molecules",
-        "A new model helps AI and humans team up effectively",
-        "Higgsfield AI ships new video features in a day with GPT-6 Astra"
+        "A new model helps AI and humans team up effectively"
       ],
       "developments": [
+        {
+          "headline": "Quoting Sholto Douglas, Anthropic",
+          "what_happened": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Simon Willison’s Weblog (2026-12-26). Quoting Sholto Douglas, Anthropic.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Practitioner blog",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+          ],
+          "image": "",
+          "published_at": "2026-12-26T05:10:47+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "2026 was the year AI pace-quitting became a thing",
           "what_happened": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
@@ -227,24 +245,6 @@
           "published_at": "2026-08-11T10:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "Predicting model behavior before release by simulating deployment",
-          "what_happened": "OpenAI introduces Deployment Simulation, a method to predict AI model behavior before deployment using real conversation data to improve safety and evaluation accuracy.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: OpenAI (2026-06-16). Predicting model behavior before release by simulating deployment.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported AI model, product, or developer-tool release"
-          ],
-          "sources": [
-            "https://openai.com/index/deployment-simulation"
-          ],
-          "image": "https://images.ctfassets.net/kftzwdyauwt9/4nRyRNS5bPvePGSTz5xlQE/ea4b18c80061d14d480d6a20d57a14eb/SEO_Card.png?w=1600&h=900&fit=fill",
-          "published_at": "2026-06-16T00:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -256,13 +256,31 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "If you must vibe code, here are some projects we'd like to see",
         "Dutch court bans Meta 'pervert glasses'",
         "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
         "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-        "Apply mitigations now for this unpatched Windows SMB bug",
-        "Roblox to pay $75M to settle Texas child safety lawsuit"
+        "Apply mitigations now for this unpatched Windows SMB bug"
       ],
       "developments": [
+        {
+          "headline": "If you must vibe code, here are some projects we'd like to see",
+          "what_happened": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Liam Proven (2026-12-26). If you must vibe code, here are some projects we'd like to see. The Register.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528"
+          ],
+          "image": "https://image.theregister.com/?imageId=5308699&width=800",
+          "published_at": "2026-12-26T08:32:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Dutch court bans Meta 'pervert glasses'",
           "what_happened": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
@@ -368,24 +386,6 @@
           ],
           "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
           "published_at": "2026-12-24T13:45:26+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-          "what_happened": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Nick Indge (2026-12-24). The best tech of 2026 wasn't the stuff companies wanted me to buy. Ars Technica.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/"
-          ],
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
-          "published_at": "2026-12-24T13:00:41+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         }
@@ -559,68 +559,69 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Iran designates Australian Navy as terrorist organisation in political retaliation",
-        "New York governor extends moratorium on datacenters until end of 2027",
-        "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target"
+        "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+        "At least 14 die in retirement home fire in Brazil",
+        "Labour MPs fear ministers running out of time to ban trail hunting"
       ],
       "developments": [
         {
-          "headline": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-          "what_happened": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian...",
+          "headline": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+          "what_happened": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs Unregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown on “irresponsible and unaccountable” operators. The ban, which will take effect in August 2027 ahead of the next football season, will block unregulated firms from sponsorship deals and physical advertising, meaning they can no longer appear on kits, stadium branding or pitch-side adverts. They...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Cait Kelly (2026-12-26). Iran designates Australian Navy as terrorist organisation in political retaliation. The Guardian.",
+            "Citation: Kalyeena Makortoff Banking correspondent (2026-12-26). Unregulated gambling firms to be banned from sponsoring Premier League clubs. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
+            "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs"
           ],
-          "image": "https://i.guim.co.uk/img/media/049ead7a0d7e01c956d29a0cdff9aee6282467d6/301_0_7212_5773/master/7212.jpg?width=700&quality=85&auto=format&fit=max&s=fb843914f750d54cfe3148aecf25bfd3",
-          "published_at": "2026-12-26T02:14:08+00:00",
+          "image": "https://i.guim.co.uk/img/media/7fc95924cb3f2346b172436743cc7ee5c97fc952/217_0_3949_3160/master/3949.jpg?width=700&quality=85&auto=format&fit=max&s=9007446fc0f2a52603239d3b16bbf9ca",
+          "published_at": "2026-12-26T09:00:17+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "New York governor extends moratorium on datacenters until end of 2027",
-          "what_happened": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning certain datacenters for a year. In addition to extending that timeline, the new bill adds a provision requiring that datacenters utilize 70% renewable energy by 2040. It also limits tax incentives and requires mandatory...",
+          "headline": "At least 14 die in retirement home fire in Brazil",
+          "what_happened": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control. Continue reading...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Edward Helmore (2026-12-25). New York governor extends moratorium on datacenters until end of 2027. The Guardian.",
+            "Citation: Agence France-Presse (2026-12-26). At least 14 die in retirement home fire in Brazil. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters"
+            "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
           ],
-          "image": "https://i.guim.co.uk/img/media/d075f6ec4ac32fe63ebd63d523fe26de5dda1b7e/294_0_6307_5045/master/6307.jpg?width=700&quality=85&auto=format&fit=max&s=40958884d7ed3450034f1eccc7571a59",
-          "published_at": "2026-12-25T20:12:36+00:00",
+          "image": "https://i.guim.co.uk/img/media/3a8c312cd9eddf8bfc19b4533d56b2cc730753f8/43_0_1125_900/master/1125.jpg?width=700&quality=85&auto=format&fit=max&s=258b278921ec37bc2aec35ed465e1dec",
+          "published_at": "2026-12-26T05:27:33+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
-          "what_happened": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’ Almost every hospital trust in England is failing to meet the key NHS waiting time target for cancer treatment, and more than 100,000 patients were denied timely treatment in the last year, the Guardian can reveal. The NHS target is for at least 85% of patients to wait no more than 62 days from referral to starting treatment. Beginning care rapidly is crucial, as...",
+          "headline": "Labour MPs fear ministers running out of time to ban trail hunting",
+          "what_happened": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing Day hunt. Animal rights groups have claimed that trail hunting is often used as cover for traditional foxhunting with dogs, which was banned by the Labour government in 2005. Continue reading...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Andrew Gregory Health editor (2026-12-25). 100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target. The Guardian.",
+            "Citation: Jessica Elgot Deputy political editor (2026-12-26). Labour MPs fear ministers running out of time to ban trail hunting. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
+            "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting"
           ],
-          "image": "https://i.guim.co.uk/img/media/d014a6918a0dae17085d33af2d5696edf8a7f50e/0_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=f0f397da16504069d488af88e4b51051",
-          "published_at": "2026-12-25T18:06:22+00:00",
+          "image": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=700&quality=85&auto=format&fit=max&s=666b975a11e0502a18589cb36d44dfcb",
+          "published_at": "2026-12-26T05:00:13+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
+        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     }
   }
