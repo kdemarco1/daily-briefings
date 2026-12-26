@@ -1,19 +1,37 @@
 {
-  "generated_at": "2026-12-26T16:22:40.544338+00:00",
-  "window_start": "2026-12-25T16:22:40.544338+00:00",
-  "window_end": "2026-12-26T16:22:40.544338+00:00",
+  "generated_at": "2026-12-26T20:52:21.345941+00:00",
+  "window_start": "2026-12-25T20:52:21.345941+00:00",
+  "window_end": "2026-12-26T20:52:21.345941+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
         "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
         "Singapore healthcare data breach impacts 1.1 million people",
         "KFC Japan warns of data breach affecting up to 17.45 million customers",
-        "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-        "City of Omaha confirms ransomware attack as states declare cyber emergencies"
+        "ScyllaDB Cloud Breach Exposes Customer Data and Source Code"
       ],
       "developments": [
+        {
+          "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+          "what_happened": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Lawrence Abrams (2026-12-26). Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+          ],
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg",
+          "published_at": "2026-12-26T16:49:38+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
           "what_happened": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
@@ -83,24 +101,6 @@
           ],
           "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
           "published_at": "2026-12-24T12:19:04+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-          "what_happened": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: The Record (2026-12-23). City of Omaha confirms ransomware attack as states declare cyber emergencies.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
-          ],
-          "image": "https://cms.therecord.media/uploads/Omaha_Neb_fce974a5cc.jpg",
-          "published_at": "2026-12-23T20:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         }
@@ -397,16 +397,34 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
         "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
         "January full moon 2027: When, where and how to see the Wolf Moon",
         "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
-        "Ancient star with unique chemistry gives clues about first stars in the Universe",
-        "Gas found in youngest \"dead\" galaxy deepens cosmic mystery"
+        "Ancient star with unique chemistry gives clues about first stars in the Universe"
       ],
       "developments": [
         {
+          "headline": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
+          "what_happened": "On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Chelsea Gohd (2026-12-26). On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/C36MAkwqhNsAw5PDxDzKV9-1920-80.jpg",
+          "published_at": "2026-12-26T16:26:51+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
           "headline": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
-          "what_happened": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 12:07 p.m. PST (3:07 p.m. EST / 2007 UTC).",
+          "what_happened": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 2:13 p.m. PST (5:13 p.m. EST / 2213 UTC).",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
             "Citation: Steven Young (2026-12-26). Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays. Spaceflight Now.",
@@ -529,24 +547,6 @@
           "published_at": "2026-11-09T05:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "Dead star and planetary bodies: astronomers spot unique disc of debris that foretells Solar System’s future",
-          "what_happened": "Astronomers using the European Southern Observatory’s Very Large Telescope (ESO’s VLT) have found a rare disc of debris around a dead star that provides a glimpse of what may happen to our Solar System. Unlike in similar systems previously found, the debris — the leftovers of planets that once orbited the star — is organised in a double disc, the two parts separated by a clear gap. The disc appears to be shaped by two planetary bodies, one possibly as big as Pluto, that have survived the violent death of the star.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: European Southern Observatory (2026-10-27). Dead star and planetary bodies: astronomers spot unique disc of debris that foretells Solar System’s future.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported astronomical observation"
-          ],
-          "sources": [
-            "https://www.eso.org/public/news/eso2613/"
-          ],
-          "image": "https://cdn.eso.org/images/screen/eso2613a.jpg",
-          "published_at": "2026-10-27T13:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -558,68 +558,69 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
-        "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-        "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election"
+        "Hezbollah protests hit airport again after Christmas pause in Beirut",
+        "Why are tensions high between the US and Cuba right now?",
+        "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK"
       ],
       "developments": [
         {
-          "headline": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
-          "what_happened": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream A humanitarian charity run by the former foreign secretary David Miliband has claimed that the changes to the government’s immigration policy will leave Britain outside the political mainstream in Europe. Reforms led by the home secretary, Shabana Mahmood, including a review every 30 months of the right for a refugee to stay in the UK, are said to make the UK an...",
+          "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+          "what_happened": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Daniel Boffey Chief reporter (2026-12-26). UK warned immigration overhaul will leave country ‘out of step’ with Europe. The Guardian.",
+            "Citation: BBC News (2026-12-26). Hezbollah protests hit airport again after Christmas pause in Beirut.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity"
+            "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
           ],
-          "image": "https://i.guim.co.uk/img/media/3d5e706e85050ec0ca23b6477ce6ec11fa32416e/218_0_2181_1744/master/2181.jpg?width=700&quality=85&auto=format&fit=max&s=969894214026df8999af003b9ab1db79",
-          "published_at": "2026-12-26T15:00:25+00:00",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-26T18:27:47+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-          "what_happened": "Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a recent separatist attack. The government announced the ban on Friday, and Al Jazeera published CCTV footage showing Pakistani security officers entering its office to implement the shutdown. Continue reading...",
+          "headline": "Why are tensions high between the US and Cuba right now?",
+          "what_happened": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: William Christou (2026-12-26). Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’. The Guardian.",
+            "Citation: BBC News (2026-12-26). Why are tensions high between the US and Cuba right now?.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
+            "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
           ],
-          "image": "https://i.guim.co.uk/img/media/2f5e81fa11dcca25d74843fe33dc58f1768158b3/332_0_1666_1333/master/1666.jpg?width=700&quality=85&auto=format&fit=max&s=6c92cd83fda8d659a5ceb370f493f48c",
-          "published_at": "2026-12-26T13:45:26+00:00",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+          "published_at": "2026-12-26T17:10:46+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-          "what_happened": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried...",
+          "headline": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
+          "what_happened": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail hunting , as thousands gathered for traditional Boxing Day hunts. More than 100 hunts took place across the UK on Boxing Day, one of the most important days in the industry’s calendar, with Reform UK MPs Nigel Farage and Robert Jenrick among the attenders. Continue reading...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Eromo Egbejule in Port Harcourt and Yenagoa (2026-12-26). Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election. The Guardian.",
+            "Citation: Priya Bharadia (2026-12-26). Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
+            "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting"
           ],
-          "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0de8dfa1dc8001fefe2613b7e11439fc",
-          "published_at": "2026-12-26T12:00:22+00:00",
+          "image": "https://i.guim.co.uk/img/media/e0b5615189d177bf571d1a15d60663eee7e138c6/616_0_6158_4926/master/6158.jpg?width=700&quality=85&auto=format&fit=max&s=9f446ede0c92007fd404bcc9c31db416",
+          "published_at": "2026-12-26T16:44:55+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
+        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     }
   }
