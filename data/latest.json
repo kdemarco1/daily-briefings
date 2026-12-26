@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T09:55:50.984858+00:00",
-  "window_start": "2026-12-25T09:55:50.984858+00:00",
-  "window_end": "2026-12-26T09:55:50.984858+00:00",
+  "generated_at": "2026-12-26T16:22:40.544338+00:00",
+  "window_start": "2026-12-25T16:22:40.544338+00:00",
+  "window_end": "2026-12-26T16:22:40.544338+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -30,7 +30,7 @@
           "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
           "published_at": "2026-12-25T12:33:46+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Singapore healthcare data breach impacts 1.1 million people",
@@ -248,21 +248,56 @@
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
     },
     "technology": {
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+        "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
         "If you must vibe code, here are some projects we'd like to see",
         "Dutch court bans Meta 'pervert glasses'",
-        "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-        "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-        "Apply mitigations now for this unpatched Windows SMB bug"
+        "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform"
       ],
       "developments": [
+        {
+          "headline": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Julie Bort (2026-12-26). The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+          "published_at": "2026-12-26T16:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Julie Bort (2026-12-26). The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+          "published_at": "2026-12-26T15:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "If you must vibe code, here are some projects we'd like to see",
           "what_happened": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind",
@@ -318,42 +353,6 @@
           "coverage": "earlier"
         },
         {
-          "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-          "what_happened": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Dominic Preston (2026-12-24). Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-24T18:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Apply mitigations now for this unpatched Windows SMB bug",
-          "what_happened": "Publicly disclosed, but no known exploitation - yet",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Jessica Lyons (2026-12-24). Apply mitigations now for this unpatched Windows SMB bug. The Register.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
-          ],
-          "image": "https://image.theregister.com/?imageId=5274310&width=800",
-          "published_at": "2026-12-24T16:48:25+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
           "headline": "Roblox to pay $75M to settle Texas child safety lawsuit",
           "what_happened": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -398,82 +397,64 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
-        "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
-        "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
-        "Two intensely star-forming galaxies confirmed in the universe's first billion years",
-        "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
-        "Ancient star with unique chemistry gives clues about first stars in the Universe"
+        "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+        "January full moon 2027: When, where and how to see the Wolf Moon",
+        "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+        "Ancient star with unique chemistry gives clues about first stars in the Universe",
+        "Gas found in youngest \"dead\" galaxy deepens cosmic mystery"
       ],
       "developments": [
         {
-          "headline": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
-          "what_happened": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
+          "headline": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+          "what_happened": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 12:07 p.m. PST (3:07 p.m. EST / 2007 UTC).",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Chelsea Gohd (2026-12-25). On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan. Space.com.",
+            "Citation: Steven Young (2026-12-26). Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays. Spaceflight Now.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
           ],
           "sources": [
-            "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026"
+            "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
           ],
-          "image": "https://cdn.mos.cms.futurecdn.net/hbqVz2qDQbbcGPXn7vcUkg-1920-80.jpg",
-          "published_at": "2026-12-25T16:02:17+00:00",
+          "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg",
+          "published_at": "2026-12-26T16:07:23+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
-          "what_happened": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
+          "headline": "January full moon 2027: When, where and how to see the Wolf Moon",
+          "what_happened": "Your guide to January's full Wolf Moon, from peak times to skywatching highlights.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Tariq Malik (2026-12-25). Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video). Space.com.",
+            "Citation: Anthony Wood (2026-12-26). January full moon 2027: When, where and how to see the Wolf Moon. Space.com.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
           ],
           "sources": [
-            "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video"
+            "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
           ],
-          "image": "https://cdn.mos.cms.futurecdn.net/wYqcmDDXyy2ZHiPtCaN7EW-1920-80.png",
-          "published_at": "2026-12-25T15:53:27+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/nv37wPcF2em9xQLE8ZAymT-1920-80.jpg",
+          "published_at": "2026-12-26T16:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
-          "what_happened": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at exceptional rates of around 1,000 and 2,300 times the sun's mass every year, respectively. Their paper was posted to the arXiv preprint server on Nov. 22.",
+          "headline": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+          "what_happened": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Phys.org (2026-12-25). Two intensely star-forming galaxies confirmed in the universe's first billion years.",
+            "Citation: Anthony Wood (2026-12-26). Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight. Space.com.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
           ],
           "sources": [
-            "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
+            "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
           ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-intensely-star-for.jpg",
-          "published_at": "2026-12-25T14:30:01+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
-          "what_happened": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Robert Lea (2026-12-25). 5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/vePWzYKPTYjJVBHfSKAFV6-1920-80.png",
-          "published_at": "2026-12-25T13:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/NGURWotKCeUsvReVB3mX2N-1920-80.jpg",
+          "published_at": "2026-12-26T11:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -548,6 +529,24 @@
           "published_at": "2026-11-09T05:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "Dead star and planetary bodies: astronomers spot unique disc of debris that foretells Solar System’s future",
+          "what_happened": "Astronomers using the European Southern Observatory’s Very Large Telescope (ESO’s VLT) have found a rare disc of debris around a dead star that provides a glimpse of what may happen to our Solar System. Unlike in similar systems previously found, the debris — the leftovers of planets that once orbited the star — is organised in a double disc, the two parts separated by a clear gap. The disc appears to be shaped by two planetary bodies, one possibly as big as Pluto, that have survived the violent death of the star.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-10-27). Dead star and planetary bodies: astronomers spot unique disc of debris that foretells Solar System’s future.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2613/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2613a.jpg",
+          "published_at": "2026-10-27T13:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -559,69 +558,68 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-        "At least 14 die in retirement home fire in Brazil",
-        "Labour MPs fear ministers running out of time to ban trail hunting"
+        "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+        "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+        "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election"
       ],
       "developments": [
         {
-          "headline": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-          "what_happened": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs Unregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown on “irresponsible and unaccountable” operators. The ban, which will take effect in August 2027 ahead of the next football season, will block unregulated firms from sponsorship deals and physical advertising, meaning they can no longer appear on kits, stadium branding or pitch-side adverts. They...",
+          "headline": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+          "what_happened": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream A humanitarian charity run by the former foreign secretary David Miliband has claimed that the changes to the government’s immigration policy will leave Britain outside the political mainstream in Europe. Reforms led by the home secretary, Shabana Mahmood, including a review every 30 months of the right for a refugee to stay in the UK, are said to make the UK an...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Kalyeena Makortoff Banking correspondent (2026-12-26). Unregulated gambling firms to be banned from sponsoring Premier League clubs. The Guardian.",
+            "Citation: Daniel Boffey Chief reporter (2026-12-26). UK warned immigration overhaul will leave country ‘out of step’ with Europe. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs"
+            "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity"
           ],
-          "image": "https://i.guim.co.uk/img/media/7fc95924cb3f2346b172436743cc7ee5c97fc952/217_0_3949_3160/master/3949.jpg?width=700&quality=85&auto=format&fit=max&s=9007446fc0f2a52603239d3b16bbf9ca",
-          "published_at": "2026-12-26T09:00:17+00:00",
+          "image": "https://i.guim.co.uk/img/media/3d5e706e85050ec0ca23b6477ce6ec11fa32416e/218_0_2181_1744/master/2181.jpg?width=700&quality=85&auto=format&fit=max&s=969894214026df8999af003b9ab1db79",
+          "published_at": "2026-12-26T15:00:25+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "At least 14 die in retirement home fire in Brazil",
-          "what_happened": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control. Continue reading...",
+          "headline": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+          "what_happened": "Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a recent separatist attack. The government announced the ban on Friday, and Al Jazeera published CCTV footage showing Pakistani security officers entering its office to implement the shutdown. Continue reading...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Agence France-Presse (2026-12-26). At least 14 die in retirement home fire in Brazil. The Guardian.",
+            "Citation: William Christou (2026-12-26). Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+            "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
           ],
-          "image": "https://i.guim.co.uk/img/media/3a8c312cd9eddf8bfc19b4533d56b2cc730753f8/43_0_1125_900/master/1125.jpg?width=700&quality=85&auto=format&fit=max&s=258b278921ec37bc2aec35ed465e1dec",
-          "published_at": "2026-12-26T05:27:33+00:00",
+          "image": "https://i.guim.co.uk/img/media/2f5e81fa11dcca25d74843fe33dc58f1768158b3/332_0_1666_1333/master/1666.jpg?width=700&quality=85&auto=format&fit=max&s=6c92cd83fda8d659a5ceb370f493f48c",
+          "published_at": "2026-12-26T13:45:26+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Labour MPs fear ministers running out of time to ban trail hunting",
-          "what_happened": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing Day hunt. Animal rights groups have claimed that trail hunting is often used as cover for traditional foxhunting with dogs, which was banned by the Labour government in 2005. Continue reading...",
+          "headline": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+          "what_happened": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Jessica Elgot Deputy political editor (2026-12-26). Labour MPs fear ministers running out of time to ban trail hunting. The Guardian.",
+            "Citation: Eromo Egbejule in Port Harcourt and Yenagoa (2026-12-26). Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting"
+            "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
           ],
-          "image": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=700&quality=85&auto=format&fit=max&s=666b975a11e0502a18589cb36d44dfcb",
-          "published_at": "2026-12-26T05:00:13+00:00",
+          "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0de8dfa1dc8001fefe2613b7e11439fc",
+          "published_at": "2026-12-26T12:00:22+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
-        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
     }
   }
