@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T22:52:31.882097+00:00",
-  "window_start": "2026-12-24T22:52:31.882097+00:00",
-  "window_end": "2026-12-25T22:52:31.882097+00:00",
+  "generated_at": "2026-12-26T02:58:30.752375+00:00",
+  "window_start": "2026-12-25T02:58:30.752375+00:00",
+  "window_end": "2026-12-26T02:58:30.752375+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -113,7 +113,7 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
-        "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "2026 was the year AI pace-quitting became a thing",
         "Hardening Neural Networks for Space",
         "A better way to identify unknown molecules",
         "A new model helps AI and humans team up effectively",
@@ -121,22 +121,22 @@
       ],
       "developments": [
         {
-          "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
-          "what_happened": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "headline": "2026 was the year AI pace-quitting became a thing",
+          "what_happened": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Amanda Silberling (2026-12-24). In defense of OpenAI’s anti-capitalist poet AI agents. TechCrunch.",
+            "Citation: Rebecca Bellan (2026-12-25). 2026 was the year AI pace-quitting became a thing. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional AI reporting"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+            "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
           ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
-          "published_at": "2026-12-24T22:32:42+00:00",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+          "published_at": "2026-12-25T23:25:29+00:00",
           "confidence": "Preliminary",
-          "coverage": "earlier"
+          "coverage": "fresh"
         },
         {
           "headline": "Hardening Neural Networks for Space",
@@ -551,7 +551,6 @@
         }
       ],
       "feed_errors": [
-        "nasaspaceflight.com: ValueError: NASASpaceflight: HTTPError: HTTP Error 403: Forbidden",
         "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden",
         "https://www.nature.com/natastron.rss: HTTPError: HTTP Error 503: Backend is unhealthy"
       ]
@@ -560,11 +559,29 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
+        "Iran designates Australian Navy as terrorist organisation in political retaliation",
         "New York governor extends moratorium on datacenters until end of 2027",
-        "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
-        "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message"
+        "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target"
       ],
       "developments": [
+        {
+          "headline": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+          "what_happened": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Cait Kelly (2026-12-26). Iran designates Australian Navy as terrorist organisation in political retaliation. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
+          ],
+          "image": "https://i.guim.co.uk/img/media/049ead7a0d7e01c956d29a0cdff9aee6282467d6/301_0_7212_5773/master/7212.jpg?width=700&quality=85&auto=format&fit=max&s=fb843914f750d54cfe3148aecf25bfd3",
+          "published_at": "2026-12-26T02:14:08+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "New York governor extends moratorium on datacenters until end of 2027",
           "what_happened": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning certain datacenters for a year. In addition to extending that timeline, the new bill adds a provision requiring that datacenters utilize 70% renewable energy by 2040. It also limits tax incentives and requires mandatory...",
@@ -598,24 +615,6 @@
           ],
           "image": "https://i.guim.co.uk/img/media/d014a6918a0dae17085d33af2d5696edf8a7f50e/0_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=f0f397da16504069d488af88e4b51051",
           "published_at": "2026-12-25T18:06:22+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-          "what_happened": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid a fragile two-day truce in Ukraine , where he said the civilian victims of Russia’s war on the country were becoming “ever more numerous”. Continue...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Angela Giuffrida and agencies (2026-12-25). Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
-          ],
-          "image": "https://i.guim.co.uk/img/media/88cb9226c11a92b9df759fe2717a21e09d5c4adf/1448_423_1764_1411/master/1764.jpg?width=700&quality=85&auto=format&fit=max&s=7602bface06e9b4ea0e0c5fe45c09f21",
-          "published_at": "2026-12-25T14:57:53+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
