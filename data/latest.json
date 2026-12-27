@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T00:45:22.005207+00:00",
-  "window_start": "2026-12-26T00:45:22.005207+00:00",
-  "window_end": "2026-12-27T00:45:22.005207+00:00",
+  "generated_at": "2026-12-27T07:12:16.679578+00:00",
+  "window_start": "2026-12-26T07:12:16.679578+00:00",
+  "window_end": "2026-12-27T07:12:16.679578+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -99,7 +99,7 @@
           "sources": [
             "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
           ],
-          "image": "",
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
           "published_at": "2026-12-24T12:19:04+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
@@ -113,7 +113,7 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
-        "Quoting Sholto Douglas, Anthropic",
+        "2026 was the year AI pace-quitting became a thing",
         "Hardening Neural Networks for Space",
         "A better way to identify unknown molecules",
         "A new model helps AI and humans team up effectively",
@@ -121,22 +121,22 @@
       ],
       "developments": [
         {
-          "headline": "Quoting Sholto Douglas, Anthropic",
-          "what_happened": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's...",
+          "headline": "2026 was the year AI pace-quitting became a thing",
+          "what_happened": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-26). Quoting Sholto Douglas, Anthropic.",
+            "Citation: Rebecca Bellan (2026-12-25). 2026 was the year AI pace-quitting became a thing. TechCrunch.",
             "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
+            "Source type: Publisher reporting",
             "Selected for: Additional AI reporting"
           ],
           "sources": [
-            "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+            "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
           ],
-          "image": "",
-          "published_at": "2026-12-26T05:10:47+00:00",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+          "published_at": "2026-12-25T23:25:29+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Hardening Neural Networks for Space",
@@ -248,7 +248,8 @@
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     },
     "technology": {
@@ -397,13 +398,31 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "Anatomy of a Mission Concept I: Venus Phantom",
         "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
         "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
         "January full moon 2027: When, where and how to see the Wolf Moon",
-        "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
-        "Ancient star with unique chemistry gives clues about first stars in the Universe"
+        "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight"
       ],
       "developments": [
+        {
+          "headline": "Anatomy of a Mission Concept I: Venus Phantom",
+          "what_happened": "Universe Today takes great pride in showcasing the latest under-the-radar research and proposed missions that could challenge our understanding of our place in the cosmos. In this series, we aim to highlight recent mission concepts that might be several years, or even decades, from becoming a reality. Through this series, you have the opportunity to learn how the motivation and process behind mission concepts that could one day become real-life missions exploring the cosmos.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Laurence Tognetti, MSc, Laurence Tognetti, MSc (https://www.universetoday.com/authors/laurencetognetti) (2026-12-27). Anatomy of a Mission Concept I: Venus Phantom. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom"
+          ],
+          "image": "https://www.universetoday.com/article_images/Byrne_LPSC_2023_Phantom_Abstract_Figure_01_20261227_043827.png",
+          "published_at": "2026-12-27T04:52:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
           "what_happened": "On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.",
@@ -529,24 +548,6 @@
           "published_at": "2026-12-09T05:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "NASA's Chandra Finds Source of Star's Mysterious Outbursts",
-          "what_happened": "Using NASA's Chandra X-ray Observatory, astronomers have discovered what is triggering repeated outbursts from a giant, unstable star.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Chandra X-ray Center (2026-11-09). NASA's Chandra Finds Source of Star's Mysterious Outbursts.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported astronomical observation"
-          ],
-          "sources": [
-            "https://chandra.harvard.edu/press/26_releases/press_110926.html"
-          ],
-          "image": "",
-          "published_at": "2026-11-09T05:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -558,62 +559,62 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-        "Beirut suspends all flights as protests block roads again after Christmas pause",
-        "Why are tensions high between the US and Cuba right now?"
+        "Deadlock, denial and disowning war: how international law was undermined in 2026",
+        "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+        "Large protest against new government in Israel erupts into ‘severe violence’"
       ],
       "developments": [
         {
-          "headline": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-          "what_happened": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+          "headline": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+          "what_happened": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and self-restraint. It was the year when the US secretary of state, Marco Rubio, could declare the law was irrelevant when confronted by the powerful by saying : “Stop quoting laws to men with swords.” Majid al-Ansari, an adviser...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: BBC News (2026-12-27). Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes.",
+            "Citation: Patrick Wintour Diplomatic editor (2026-12-27). Deadlock, denial and disowning war: how international law was undermined in 2026. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss"
+            "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026"
           ],
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg",
-          "published_at": "2026-12-27T00:03:03+00:00",
+          "image": "https://i.guim.co.uk/img/media/c1e0104960e21e19fced291a0d4778a99dce2267/1_0_4998_4000/master/4998.jpg?width=700&quality=85&auto=format&fit=max&s=daf79362ee616a7c63a82efea9b794a0",
+          "published_at": "2026-12-27T06:00:43+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Beirut suspends all flights as protests block roads again after Christmas pause",
-          "what_happened": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+          "headline": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+          "what_happened": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: BBC News (2026-12-26). Beirut suspends all flights as protests block roads again after Christmas pause.",
+            "Citation: The Associated Press (2026-12-27). Israeli protest against new government turns violent as Eisenkot warns against incitement. NPR.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+            "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
           ],
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
-          "published_at": "2026-12-26T23:03:13+00:00",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg",
+          "published_at": "2026-12-27T04:25:20+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Why are tensions high between the US and Cuba right now?",
-          "what_happened": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+          "headline": "Large protest against new government in Israel erupts into ‘severe violence’",
+          "what_happened": "Gadi Eisenkot warns against ‘dangerous incitement’ and says several people arrested for threatening elected officials and ‘plotting murder’ Israeli police reported “severe violence” as they struggled to calm a large protest against the new Eisenkot government early on Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled on to Tel Aviv’s main highway. Police said 31 officers were wounded and about 100 people arrested before order was...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: BBC News (2026-12-26). Why are tensions high between the US and Cuba right now?.",
+            "Citation: Associated Press (2026-12-27). Large protest against new government in Israel erupts into ‘severe violence’. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+            "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
           ],
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
-          "published_at": "2026-12-26T17:10:46+00:00",
+          "image": "https://i.guim.co.uk/img/media/aa6aaa82ae21d8fea044ad57958fda212e451c48/1068_0_5417_4335/master/5417.jpg?width=700&quality=85&auto=format&fit=max&s=9a2b477355f9bd7e0fa1f9fc6a5a3008",
+          "published_at": "2026-12-27T01:52:53+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
