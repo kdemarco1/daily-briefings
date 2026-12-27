@@ -1,19 +1,55 @@
 {
-  "generated_at": "2026-12-27T14:33:20.726253+00:00",
-  "window_start": "2026-12-26T14:33:20.726253+00:00",
-  "window_end": "2026-12-27T14:33:20.726253+00:00",
+  "generated_at": "2026-12-27T19:44:56.685704+00:00",
+  "window_start": "2026-12-26T19:44:56.685704+00:00",
+  "window_end": "2026-12-27T19:44:56.685704+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "Vodafone says cyberattack affected ‘limited information about some customers’",
+        "Vodafone data breach exposes banking details of some UK customers",
         "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
         "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-        "Singapore healthcare data breach impacts 1.1 million people",
-        "KFC Japan warns of data breach affecting up to 17.45 million customers",
-        "ScyllaDB Cloud Breach Exposes Customer Data and Source Code"
+        "Singapore healthcare data breach impacts 1.1 million people"
       ],
       "developments": [
+        {
+          "headline": "Vodafone says cyberattack affected ‘limited information about some customers’",
+          "what_happened": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Anthony Ha (2026-12-27). Vodafone says cyberattack affected ‘limited information about some customers’. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800",
+          "published_at": "2026-12-27T17:18:49+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Vodafone data breach exposes banking details of some UK customers",
+          "what_happened": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Lawrence Abrams (2026-12-27). Vodafone data breach exposes banking details of some UK customers. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+          ],
+          "image": "https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg",
+          "published_at": "2026-12-27T16:40:59+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
           "what_happened": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
@@ -30,7 +66,7 @@
           "image": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg",
           "published_at": "2026-12-26T16:49:38+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
@@ -67,42 +103,6 @@
           "published_at": "2026-12-24T20:35:45+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-          "what_happened": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Bill Toulas (2026-12-24). KFC Japan warns of data breach affecting up to 17.45 million customers. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
-          ],
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg",
-          "published_at": "2026-12-24T14:00:43+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-          "what_happened": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Ionut Arghire (2026-12-24). ScyllaDB Cloud Breach Exposes Customer Data and Source Code. SecurityWeek.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
-          ],
-          "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
-          "published_at": "2026-12-24T12:19:04+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -113,7 +113,7 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
-        "2026 was the year AI pace-quitting became a thing",
+        "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
         "Hardening Neural Networks for Space",
         "A better way to identify unknown molecules",
         "A new model helps AI and humans team up effectively",
@@ -121,22 +121,22 @@
       ],
       "developments": [
         {
-          "headline": "2026 was the year AI pace-quitting became a thing",
-          "what_happened": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+          "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "what_happened": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Rebecca Bellan (2026-12-25). 2026 was the year AI pace-quitting became a thing. TechCrunch.",
+            "Citation: Anthony Ha (2026-12-27). Google says it’s adding guardrails to prevent Gemini from weakening cryptography. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional AI reporting"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+            "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
           ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
-          "published_at": "2026-12-25T23:25:29+00:00",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+          "published_at": "2026-12-27T19:32:22+00:00",
           "confidence": "Preliminary",
-          "coverage": "earlier"
+          "coverage": "fresh"
         },
         {
           "headline": "Hardening Neural Networks for Space",
@@ -248,21 +248,56 @@
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
     },
     "technology": {
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+        "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
         "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
         "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-        "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-        "If you must vibe code, here are some projects we'd like to see",
         "Dutch court bans Meta 'pervert glasses'"
       ],
       "developments": [
+        {
+          "headline": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Julie Bort (2026-12-27). The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+          "published_at": "2026-12-27T16:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Julie Bort (2026-12-27). The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+          "published_at": "2026-12-27T15:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
           "what_happened": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
@@ -296,42 +331,6 @@
           ],
           "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
           "published_at": "2026-12-26T16:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Julie Bort (2026-12-26). The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-          "published_at": "2026-12-26T15:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "If you must vibe code, here are some projects we'd like to see",
-          "what_happened": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Liam Proven (2026-12-26). If you must vibe code, here are some projects we'd like to see. The Register.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528"
-          ],
-          "image": "https://image.theregister.com/?imageId=5308699&width=800",
-          "published_at": "2026-12-26T08:32:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         },
@@ -398,13 +397,31 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
         "Anatomy of a Mission Concept I: Venus Phantom",
-        "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
-        "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
-        "January full moon 2027: When, where and how to see the Wolf Moon",
-        "Ancient star with unique chemistry gives clues about first stars in the Universe"
+        "Ancient star with unique chemistry gives clues about first stars in the Universe",
+        "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+        "NASA's Chandra Confirms Record-Breaking Black Hole Pair"
       ],
       "developments": [
+        {
+          "headline": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+          "what_happened": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Chelsea Gohd (2026-12-27). On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/qDBsQbVUTAL4CvPeEVmphK-1920-80.jpg",
+          "published_at": "2026-12-27T16:30:24+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Anatomy of a Mission Concept I: Venus Phantom",
           "what_happened": "Universe Today takes great pride in showcasing the latest under-the-radar research and proposed missions that could challenge our understanding of our place in the cosmos. In this series, we aim to highlight recent mission concepts that might be several years, or even decades, from becoming a reality. Through this series, you have the opportunity to learn how the motivation and process behind mission concepts that could one day become real-life missions exploring the cosmos.",
@@ -420,60 +437,6 @@
           ],
           "image": "https://www.universetoday.com/article_images/Byrne_LPSC_2023_Phantom_Abstract_Figure_01_20261227_043827.png",
           "published_at": "2026-12-27T04:52:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
-          "what_happened": "On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Chelsea Gohd (2026-12-26). On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/C36MAkwqhNsAw5PDxDzKV9-1920-80.jpg",
-          "published_at": "2026-12-26T16:26:51+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
-          "what_happened": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX launched a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftoff occurred at 2:28 p.m. PST (5:28 p.m. EST / 2228 UTC).",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Steven Young (2026-12-26). SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays. Spaceflight Now.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
-          ],
-          "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261226_TP_G1521.jpg",
-          "published_at": "2026-12-26T16:07:23+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "January full moon 2027: When, where and how to see the Wolf Moon",
-          "what_happened": "Your guide to January's full Wolf Moon, from peak times to skywatching highlights.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Anthony Wood (2026-12-26). January full moon 2027: When, where and how to see the Wolf Moon. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/nv37wPcF2em9xQLE8ZAymT-1920-80.jpg",
-          "published_at": "2026-12-26T16:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -548,6 +511,42 @@
           "published_at": "2026-11-09T05:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "Dead star and planetary bodies: astronomers spot unique disc of debris that foretells Solar System’s future",
+          "what_happened": "Astronomers using the European Southern Observatory’s Very Large Telescope (ESO’s VLT) have found a rare disc of debris around a dead star that provides a glimpse of what may happen to our Solar System. Unlike in similar systems previously found, the debris — the leftovers of planets that once orbited the star — is organised in a double disc, the two parts separated by a clear gap. The disc appears to be shaped by two planetary bodies, one possibly as big as Pluto, that have survived the violent death of the star.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-10-27). Dead star and planetary bodies: astronomers spot unique disc of debris that foretells Solar System’s future.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2613/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2613a.jpg",
+          "published_at": "2026-10-27T13:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "NASA Webb Explores Family Tree of Newly Discovered Distant Objects",
+          "what_happened": "A team of scientists is now providing one branch of the little red dot family tree by sifting through multi-mission telescope data to carefully examine a spiral galaxy.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Chandra X-ray Center (2026-07-29). NASA Webb Explores Family Tree of Newly Discovered Distant Objects.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://chandra.harvard.edu/press/26_releases/press_072926.html"
+          ],
+          "image": "",
+          "published_at": "2026-07-29T04:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -559,62 +558,62 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Reform UK reported to watchdog amid claims of data harvesting from petitions",
-        "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-        "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election"
+        "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+        "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+        "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters"
       ],
       "developments": [
         {
-          "headline": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
-          "what_happened": "No 10 says it has no record of receiving petitions promoted by the party, which has been reported to the ICO Reform UK has been reported to the data rights watchdog over claims it has harvested data from online petitions in advance of a general election. Downing Street said it had no record of receiving any of the dozens of petitions that have been promoted over the last two years by the party and senior figures including Nigel Farage. They range from campaigns for deportations and immigration crackdowns to...",
+          "headline": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+          "what_happened": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Ben Quinn Political correspondent (2026-12-27). Reform UK reported to watchdog amid claims of data harvesting from petitions. The Guardian.",
+            "Citation: The Associated Press (2026-12-27). The number of confirmed Ebola cases in Congo tops 14,000, government says. NPR.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions"
+            "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
           ],
-          "image": "https://i.guim.co.uk/img/media/67c8e67982d47767f0c52fdefbeab9781003d11f/789_0_5964_4771/master/5964.jpg?width=700&quality=85&auto=format&fit=max&s=25838760e04c394861dfd3f6745d40c6",
-          "published_at": "2026-12-27T14:00:54+00:00",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg",
+          "published_at": "2026-12-27T19:07:38+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-          "what_happened": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forces The UK economy was battered by harsh global forces in 2026, from Donald Trump’s war against Iran to yo-yoing bond markets. But it has continued to defy the pessimists and – in a festive spirit – here are a few reasons to be (cautiously) cheerful. Continue reading...",
+          "headline": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+          "what_happened": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Heather Stewart (2026-12-27). Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart. The Guardian.",
+            "Citation: BBC News (2026-12-27). Astronauts complete six-hour spacewalk to fix faulty pump on ISS.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists"
+            "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
           ],
-          "image": "https://i.guim.co.uk/img/media/25ead1d38529a6b39cf27833dfd38c5148502507/495_0_4893_3915/master/4893.jpg?width=700&quality=85&auto=format&fit=max&s=1f8f20e57c66373ea51420d548384db8",
-          "published_at": "2026-12-27T12:00:52+00:00",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
+          "published_at": "2026-12-27T19:07:14+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-          "what_happened": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried...",
+          "headline": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+          "what_happened": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of violent demonstrations in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a campaign of protests to oust Israel’s new government. Continue...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Eromo Egbejule in Port Harcourt and Yenagoa (2026-12-27). Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election. The Guardian.",
+            "Citation: Jason Burke in Jerusalem (2026-12-27). Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
+            "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
           ],
-          "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0de8dfa1dc8001fefe2613b7e11439fc",
-          "published_at": "2026-12-27T11:27:19+00:00",
+          "image": "https://i.guim.co.uk/img/media/db2e406c1d5fbfa0ae787072a9c2d8f0ae5aeacd/101_0_3619_2895/master/3619.jpg?width=700&quality=85&auto=format&fit=max&s=01da0e0a1d2f5dc43158d46761c09054",
+          "published_at": "2026-12-27T17:13:32+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
