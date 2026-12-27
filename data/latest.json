@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T19:44:56.685704+00:00",
-  "window_start": "2026-12-26T19:44:56.685704+00:00",
-  "window_end": "2026-12-27T19:44:56.685704+00:00",
+  "generated_at": "2026-12-27T23:51:05.799288+00:00",
+  "window_start": "2026-12-26T23:51:05.799288+00:00",
+  "window_end": "2026-12-27T23:51:05.799288+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -106,7 +106,8 @@
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "theregister.com: ValueError: The Register: HTTPError: HTTP Error 403: Forbidden"
       ]
     },
     "ai": {
@@ -248,20 +249,39 @@
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     },
     "technology": {
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
         "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
         "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-        "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
         "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-        "Dutch court bans Meta 'pervert glasses'"
+        "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
       ],
       "developments": [
+        {
+          "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "what_happened": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Anthony Ha (2026-12-27). Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+          "published_at": "2026-12-27T22:15:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
           "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
@@ -299,24 +319,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-          "what_happened": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Richard Speed (2026-12-27). Former Microsoft tester recalls the bugs that kept Windows printing on hold. The Register.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
-          ],
-          "image": "https://image.theregister.com/?imageId=254867&width=800",
-          "published_at": "2026-12-27T14:28:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
           "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -335,20 +337,38 @@
           "coverage": "earlier"
         },
         {
-          "headline": "Dutch court bans Meta 'pervert glasses'",
-          "what_happened": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
+          "headline": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Tobias Mann (2026-12-24). Dutch court bans Meta 'pervert glasses'. The Register.",
+            "Citation: Julie Bort (2026-12-26). The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Reported court, regulatory, or enforcement action"
+            "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437"
+            "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
           ],
-          "image": "https://image.theregister.com/?imageId=5284570&width=800",
-          "published_at": "2026-12-24T19:46:48+00:00",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+          "published_at": "2026-12-26T15:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "what_happened": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Dominic Preston (2026-12-24). Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-24T18:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         },
@@ -369,28 +389,11 @@
           "published_at": "2026-12-24T15:40:17+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-          "what_happened": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Zack Whittaker (2026-12-24). Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported court, regulatory, or enforcement action"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
-          "published_at": "2026-12-24T13:45:26+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "theregister.com: ValueError: The Register: HTTPError: HTTP Error 403: Forbidden"
       ]
     },
     "space": {
@@ -550,6 +553,7 @@
         }
       ],
       "feed_errors": [
+        "nasaspaceflight.com: ValueError: NASASpaceflight: HTTPError: HTTP Error 403: Forbidden",
         "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden",
         "https://www.nature.com/natastron.rss: HTTPError: HTTP Error 503: Backend is unhealthy"
       ]
@@ -558,62 +562,62 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-        "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-        "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters"
+        "Political newcomer Saičić declares victory in Serbia’s presidential election",
+        "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+        "Serbia's student-led movement declares victory in presidential election"
       ],
       "developments": [
         {
-          "headline": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-          "what_happened": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+          "headline": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+          "what_happened": "Exit polls give student-backed chemistry professor 86.6% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. The student movement said preliminary results on Sunday showed Saičić won 86.6% of the vote, avoiding the need for a run-off. Continue reading...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: The Associated Press (2026-12-27). The number of confirmed Ebola cases in Congo tops 14,000, government says. NPR.",
+            "Citation: Nadeem Badshah (2026-12-27). Political newcomer Saičić declares victory in Serbia’s presidential election. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+            "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
           ],
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg",
-          "published_at": "2026-12-27T19:07:38+00:00",
+          "image": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=700&quality=85&auto=format&fit=max&s=ac5a333b885e3842541de58f702ee295",
+          "published_at": "2026-12-27T22:33:48+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-          "what_happened": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+          "headline": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+          "what_happened": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: BBC News (2026-12-27). Astronauts complete six-hour spacewalk to fix faulty pump on ISS.",
+            "Citation: The Associated Press (2026-12-27). Lawmakers warn Trump not to attack Cuba as US flexes its muscle. NPR.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
+            "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
           ],
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
-          "published_at": "2026-12-27T19:07:14+00:00",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
+          "published_at": "2026-12-27T21:12:10+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
-          "what_happened": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of violent demonstrations in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive election in October , has called for a campaign of protests to oust Israel’s new government. Continue...",
+          "headline": "Serbia's student-led movement declares victory in presidential election",
+          "what_happened": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Jason Burke in Jerusalem (2026-12-27). Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters. The Guardian.",
+            "Citation: BBC News (2026-12-27). Serbia's student-led movement declares victory in presidential election.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+            "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
           ],
-          "image": "https://i.guim.co.uk/img/media/db2e406c1d5fbfa0ae787072a9c2d8f0ae5aeacd/101_0_3619_2895/master/3619.jpg?width=700&quality=85&auto=format&fit=max&s=01da0e0a1d2f5dc43158d46761c09054",
-          "published_at": "2026-12-27T17:13:32+00:00",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+          "published_at": "2026-12-27T21:08:48+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
