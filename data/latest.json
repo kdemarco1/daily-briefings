@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T20:52:21.345941+00:00",
-  "window_start": "2026-12-25T20:52:21.345941+00:00",
-  "window_end": "2026-12-26T20:52:21.345941+00:00",
+  "generated_at": "2026-12-27T00:45:22.005207+00:00",
+  "window_start": "2026-12-26T00:45:22.005207+00:00",
+  "window_end": "2026-12-27T00:45:22.005207+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -99,7 +99,7 @@
           "sources": [
             "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
           ],
-          "image": "https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg",
+          "image": "",
           "published_at": "2026-12-24T12:19:04+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
@@ -114,10 +114,10 @@
       "status": "published",
       "summary": [
         "Quoting Sholto Douglas, Anthropic",
-        "2026 was the year AI pace-quitting became a thing",
         "Hardening Neural Networks for Space",
         "A better way to identify unknown molecules",
-        "A new model helps AI and humans team up effectively"
+        "A new model helps AI and humans team up effectively",
+        "Higgsfield AI ships new video features in a day with GPT-6 Astra"
       ],
       "developments": [
         {
@@ -135,24 +135,6 @@
           ],
           "image": "",
           "published_at": "2026-12-26T05:10:47+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "2026 was the year AI pace-quitting became a thing",
-          "what_happened": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Rebecca Bellan (2026-12-25). 2026 was the year AI pace-quitting became a thing. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
-          "published_at": "2026-12-25T23:25:29+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -243,6 +225,24 @@
           ],
           "image": "https://images.ctfassets.net/kftzwdyauwt9/6RITuNETzGy8qYTRq0ePqm/e2efee656f610e90b2b2713625aa0de1/SEO.png?w=1600&h=900&fit=fill",
           "published_at": "2026-08-11T10:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Predicting model behavior before release by simulating deployment",
+          "what_happened": "OpenAI introduces Deployment Simulation, a method to predict AI model behavior before deployment using real conversation data to improve safety and evaluation accuracy.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: OpenAI (2026-06-16). Predicting model behavior before release by simulating deployment.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported AI model, product, or developer-tool release"
+          ],
+          "sources": [
+            "https://openai.com/index/deployment-simulation"
+          ],
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/4nRyRNS5bPvePGSTz5xlQE/ea4b18c80061d14d480d6a20d57a14eb/SEO_Card.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-06-16T00:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         }
@@ -398,7 +398,7 @@
       "status": "published",
       "summary": [
         "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
-        "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+        "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
         "January full moon 2027: When, where and how to see the Wolf Moon",
         "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
         "Ancient star with unique chemistry gives clues about first stars in the Universe"
@@ -423,11 +423,11 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
-          "what_happened": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 2:13 p.m. PST (5:13 p.m. EST / 2213 UTC).",
+          "headline": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
+          "what_happened": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX launched a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftoff occurred at 2:28 p.m. PST (5:28 p.m. EST / 2228 UTC).",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Steven Young (2026-12-26). Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays. Spaceflight Now.",
+            "Citation: Steven Young (2026-12-26). SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays. Spaceflight Now.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
@@ -435,7 +435,7 @@
           "sources": [
             "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
           ],
-          "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg",
+          "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261226_TP_G1521.jpg",
           "published_at": "2026-12-26T16:07:23+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
@@ -558,17 +558,35 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Hezbollah protests hit airport again after Christmas pause in Beirut",
-        "Why are tensions high between the US and Cuba right now?",
-        "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK"
+        "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+        "Beirut suspends all flights as protests block roads again after Christmas pause",
+        "Why are tensions high between the US and Cuba right now?"
       ],
       "developments": [
         {
-          "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-          "what_happened": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+          "headline": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+          "what_happened": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: BBC News (2026-12-26). Hezbollah protests hit airport again after Christmas pause in Beirut.",
+            "Citation: BBC News (2026-12-27). Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss"
+          ],
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81df/live/40accde0-fe0e-11f1-946f-6352b676968a.jpg",
+          "published_at": "2026-12-27T00:03:03+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Beirut suspends all flights as protests block roads again after Christmas pause",
+          "what_happened": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: BBC News (2026-12-26). Beirut suspends all flights as protests block roads again after Christmas pause.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
@@ -577,7 +595,7 @@
             "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
           ],
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
-          "published_at": "2026-12-26T18:27:47+00:00",
+          "published_at": "2026-12-26T23:03:13+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -598,29 +616,10 @@
           "published_at": "2026-12-26T17:10:46+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
-        },
-        {
-          "headline": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
-          "what_happened": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail hunting , as thousands gathered for traditional Boxing Day hunts. More than 100 hunts took place across the UK on Boxing Day, one of the most important days in the industry’s calendar, with Reform UK MPs Nigel Farage and Robert Jenrick among the attenders. Continue reading...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Priya Bharadia (2026-12-26). Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting"
-          ],
-          "image": "https://i.guim.co.uk/img/media/e0b5615189d177bf571d1a15d60663eee7e138c6/616_0_6158_4926/master/6158.jpg?width=700&quality=85&auto=format&fit=max&s=9f446ede0c92007fd404bcc9c31db416",
-          "published_at": "2026-12-26T16:44:55+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
-        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
     }
   }
