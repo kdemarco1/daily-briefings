@@ -1,19 +1,37 @@
 {
-  "generated_at": "2026-12-27T23:51:05.799288+00:00",
-  "window_start": "2026-12-26T23:51:05.799288+00:00",
-  "window_end": "2026-12-27T23:51:05.799288+00:00",
+  "generated_at": "2026-12-28T06:25:52.703038+00:00",
+  "window_start": "2026-12-27T06:25:52.703038+00:00",
+  "window_end": "2026-12-28T06:25:52.703038+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
         "Vodafone says cyberattack affected ‘limited information about some customers’",
         "Vodafone data breach exposes banking details of some UK customers",
         "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-        "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-        "Singapore healthcare data breach impacts 1.1 million people"
+        "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
       ],
       "developments": [
+        {
+          "headline": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+          "what_happened": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Eduard Kovacs (2026-12-28). Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026. SecurityWeek.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+          ],
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Rogers.jpeg",
+          "published_at": "2026-12-28T05:41:08+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Vodafone says cyberattack affected ‘limited information about some customers’",
           "what_happened": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
@@ -85,29 +103,10 @@
           "published_at": "2026-12-25T12:33:46+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "Singapore healthcare data breach impacts 1.1 million people",
-          "what_happened": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Lawrence Abrams (2026-12-24). Singapore healthcare data breach impacts 1.1 million people. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
-          ],
-          "image": "https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg",
-          "published_at": "2026-12-24T20:35:45+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "theregister.com: ValueError: The Register: HTTPError: HTTP Error 403: Forbidden"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
     },
     "ai": {
@@ -249,8 +248,7 @@
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
     },
     "technology": {
@@ -260,8 +258,8 @@
         "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
         "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
         "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-        "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-        "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+        "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+        "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield"
       ],
       "developments": [
         {
@@ -319,6 +317,24 @@
           "coverage": "fresh"
         },
         {
+          "headline": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+          "what_happened": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Richard Speed (2026-12-27). Former Microsoft tester recalls the bugs that kept Windows printing on hold. The Register.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
+          ],
+          "image": "https://image.theregister.com/?imageId=254867&width=800",
+          "published_at": "2026-12-27T14:28:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
           "headline": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
           "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -337,38 +353,20 @@
           "coverage": "earlier"
         },
         {
-          "headline": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+          "headline": "Dutch court bans Meta 'pervert glasses'",
+          "what_happened": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Julie Bort (2026-12-26). The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield. TechCrunch.",
+            "Citation: Tobias Mann (2026-12-24). Dutch court bans Meta 'pervert glasses'. The Register.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
+            "Selected for: Reported court, regulatory, or enforcement action"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+            "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437"
           ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-          "published_at": "2026-12-26T15:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-          "what_happened": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Dominic Preston (2026-12-24). Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-24T18:00:00+00:00",
+          "image": "https://image.theregister.com/?imageId=5284570&width=800",
+          "published_at": "2026-12-24T19:46:48+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         },
@@ -392,21 +390,56 @@
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "theregister.com: ValueError: The Register: HTTPError: HTTP Error 403: Forbidden"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
     },
     "space": {
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+        "Alien Rings Could Be Brighter Than Their Own Planets",
         "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
-        "Anatomy of a Mission Concept I: Venus Phantom",
         "Ancient star with unique chemistry gives clues about first stars in the Universe",
-        "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
-        "NASA's Chandra Confirms Record-Breaking Black Hole Pair"
+        "Gas found in youngest \"dead\" galaxy deepens cosmic mystery"
       ],
       "developments": [
+        {
+          "headline": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+          "what_happened": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: NASA (2026-12-28). APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+          ],
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&h=1182&fit=clip",
+          "published_at": "2026-12-28T05:05:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Alien Rings Could Be Brighter Than Their Own Planets",
+          "what_happened": "NASA’s Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, specifically searching for exoplanet biosignatures, is providing researchers with a plethora of scientific opportunities. This includes using HWO to identify exomoons and exorings, as discussed in a theme of studies published in July 2024 and May 2026 titled “Exomoons and Exorings with the Habitable Worlds Observatory. I. On the Detection of Earth–Moon Analog Shadows and Eclipses”...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Laurence Tognetti, MSc, Laurence Tognetti, MSc (https://www.universetoday.com/authors/laurencetognetti) (2026-12-28). Alien Rings Could Be Brighter Than Their Own Planets. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets"
+          ],
+          "image": "https://www.universetoday.com/article_images/55a63b93-033c-4bad-82ef-d0132153ab71_20261228_031244.jpg",
+          "published_at": "2026-12-28T03:17:08+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
           "what_happened": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
@@ -422,24 +455,6 @@
           ],
           "image": "https://cdn.mos.cms.futurecdn.net/qDBsQbVUTAL4CvPeEVmphK-1920-80.jpg",
           "published_at": "2026-12-27T16:30:24+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Anatomy of a Mission Concept I: Venus Phantom",
-          "what_happened": "Universe Today takes great pride in showcasing the latest under-the-radar research and proposed missions that could challenge our understanding of our place in the cosmos. In this series, we aim to highlight recent mission concepts that might be several years, or even decades, from becoming a reality. Through this series, you have the opportunity to learn how the motivation and process behind mission concepts that could one day become real-life missions exploring the cosmos.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Laurence Tognetti, MSc, Laurence Tognetti, MSc (https://www.universetoday.com/authors/laurencetognetti) (2026-12-27). Anatomy of a Mission Concept I: Venus Phantom. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom"
-          ],
-          "image": "https://www.universetoday.com/article_images/Byrne_LPSC_2023_Phantom_Abstract_Figure_01_20261227_043827.png",
-          "published_at": "2026-12-27T04:52:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -532,28 +547,9 @@
           "published_at": "2026-10-27T13:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "NASA Webb Explores Family Tree of Newly Discovered Distant Objects",
-          "what_happened": "A team of scientists is now providing one branch of the little red dot family tree by sifting through multi-mission telescope data to carefully examine a spiral galaxy.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Chandra X-ray Center (2026-07-29). NASA Webb Explores Family Tree of Newly Discovered Distant Objects.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported astronomical observation"
-          ],
-          "sources": [
-            "https://chandra.harvard.edu/press/26_releases/press_072926.html"
-          ],
-          "image": "",
-          "published_at": "2026-07-29T04:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
-        "nasaspaceflight.com: ValueError: NASASpaceflight: HTTPError: HTTP Error 403: Forbidden",
         "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden",
         "https://www.nature.com/natastron.rss: HTTPError: HTTP Error 503: Backend is unhealthy"
       ]
@@ -562,44 +558,44 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Political newcomer Saičić declares victory in Serbia’s presidential election",
-        "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+        "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+        "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
         "Serbia's student-led movement declares victory in presidential election"
       ],
       "developments": [
         {
-          "headline": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-          "what_happened": "Exit polls give student-backed chemistry professor 86.6% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. The student movement said preliminary results on Sunday showed Saičić won 86.6% of the vote, avoiding the need for a run-off. Continue reading...",
+          "headline": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+          "what_happened": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open doors. Spinning is a uniquely South African form of drifting that has evolved from a gangland pursuit...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Nadeem Badshah (2026-12-27). Political newcomer Saičić declares victory in Serbia’s presidential election. The Guardian.",
+            "Citation: Rachel Savage Southern Africa correspondent. Photography and video by James Oatway (2026-12-28). ‘Controlled chaos’: the South African spinners looking to take motorsport to new heights. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+            "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport"
           ],
-          "image": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=700&quality=85&auto=format&fit=max&s=ac5a333b885e3842541de58f702ee295",
-          "published_at": "2026-12-27T22:33:48+00:00",
+          "image": "https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=700&quality=85&auto=format&fit=max&s=179f4688a2498d1bfbcd26d4311a39e3",
+          "published_at": "2026-12-28T05:00:10+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-          "what_happened": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+          "headline": "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
+          "what_happened": "Ombudsman received 295 complaints but found ‘attention given to One Nation reflected significance and newsworthiness of its result’ Get our breaking news email , free app or daily news podcast The ABC’s Victorian election night coverage was not biased against the Greens or the Labor party, but the national broadcaster’s watchdog has found it should have shown the speech of the now-opposition leader, Ellen Sandell. The ABC ombudsman’s report on the election night coverage was released last week after it...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: The Associated Press (2026-12-27). Lawmakers warn Trump not to attack Cuba as US flexes its muscle. NPR.",
+            "Citation: Nino Bucci (2026-12-28). ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+            "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage"
           ],
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
-          "published_at": "2026-12-27T21:12:10+00:00",
+          "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=700&quality=85&auto=format&fit=max&s=f56f9f0e5e45c00229482ea804d4b04f",
+          "published_at": "2026-12-28T03:20:17+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -608,7 +604,7 @@
           "what_happened": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: BBC News (2026-12-27). Serbia's student-led movement declares victory in presidential election.",
+            "Citation: BBC News (2026-12-28). Serbia's student-led movement declares victory in presidential election.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
@@ -617,7 +613,7 @@
             "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
           ],
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-          "published_at": "2026-12-27T21:08:48+00:00",
+          "published_at": "2026-12-28T03:10:33+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
