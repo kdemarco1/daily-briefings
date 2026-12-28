@@ -1,108 +1,108 @@
 {
-  "generated_at": "2026-12-28T06:25:52.703038+00:00",
-  "window_start": "2026-12-27T06:25:52.703038+00:00",
-  "window_end": "2026-12-28T06:25:52.703038+00:00",
+  "generated_at": "2026-12-28T17:47:08.150587+00:00",
+  "window_start": "2026-12-27T17:47:08.150587+00:00",
+  "window_end": "2026-12-28T17:47:08.150587+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
-        "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-        "Vodafone says cyberattack affected ‘limited information about some customers’",
-        "Vodafone data breach exposes banking details of some UK customers",
-        "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-        "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw"
+        "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+        "Cyberattack on Krakow disrupts parking payments, municipal services",
+        "Academic publishing giant Springer Nature hit by cyberattack",
+        "Mistral AI Discloses Security Breach Affecting Vibe Users",
+        "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
       ],
       "developments": [
         {
-          "headline": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-          "what_happened": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+          "headline": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+          "what_happened": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Eduard Kovacs (2026-12-28). Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026. SecurityWeek.",
+            "Citation: The Record (2026-12-28). French law firm whose clients include Telegram’s Durov confirms cyberattack.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Reported cyber incident, disclosure, or response"
           ],
           "sources": [
-            "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+            "https://therecord.media/france-cyberattack-ransomware-anubis"
           ],
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Rogers.jpeg",
-          "published_at": "2026-12-28T05:41:08+00:00",
+          "image": "https://cms.therecord.media/uploads/Briefcase_b22e074260.jpg",
+          "published_at": "2026-12-28T14:45:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Vodafone says cyberattack affected ‘limited information about some customers’",
-          "what_happened": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+          "headline": "Cyberattack on Krakow disrupts parking payments, municipal services",
+          "what_happened": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Anthony Ha (2026-12-27). Vodafone says cyberattack affected ‘limited information about some customers’. TechCrunch.",
+            "Citation: The Record (2026-12-28). Cyberattack on Krakow disrupts parking payments, municipal services.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Reported cyber incident, disclosure, or response"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+            "https://therecord.media/krakow-poland-cyberattack-outages"
           ],
-          "image": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800",
-          "published_at": "2026-12-27T17:18:49+00:00",
+          "image": "https://cms.therecord.media/uploads/Krakow_Poland_ec19b40baf.jpg",
+          "published_at": "2026-12-28T13:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Vodafone data breach exposes banking details of some UK customers",
-          "what_happened": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+          "headline": "Academic publishing giant Springer Nature hit by cyberattack",
+          "what_happened": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Lawrence Abrams (2026-12-27). Vodafone data breach exposes banking details of some UK customers. BleepingComputer.",
+            "Citation: Sergiu Gatlan (2026-12-28). Academic publishing giant Springer Nature hit by cyberattack. BleepingComputer.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Reported cyber incident, disclosure, or response"
           ],
           "sources": [
-            "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+            "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
           ],
-          "image": "https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg",
-          "published_at": "2026-12-27T16:40:59+00:00",
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Springer-Nature-laptop.jpg",
+          "published_at": "2026-12-28T12:23:41+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-          "what_happened": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+          "headline": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+          "what_happened": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Lawrence Abrams (2026-12-26). Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack. BleepingComputer.",
+            "Citation: Eduard Kovacs (2026-12-28). Mistral AI Discloses Security Breach Affecting Vibe Users. SecurityWeek.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Reported cyber incident, disclosure, or response"
           ],
           "sources": [
-            "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+            "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
           ],
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg",
-          "published_at": "2026-12-26T16:49:38+00:00",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Mistral.webp",
+          "published_at": "2026-12-28T12:15:22+00:00",
           "confidence": "Preliminary",
-          "coverage": "earlier"
+          "coverage": "fresh"
         },
         {
-          "headline": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-          "what_happened": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
+          "headline": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+          "what_happened": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: SecurityWeek News (2026-12-25). In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw. SecurityWeek.",
+            "Citation: Associated Press (2026-12-28). UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack. SecurityWeek.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Reported cyber incident, disclosure, or response"
           ],
           "sources": [
-            "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+            "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
           ],
-          "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
-          "published_at": "2026-12-25T12:33:46+00:00",
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/AdobeStock_401881089_Editorial_Use_Only.jpeg",
+          "published_at": "2026-12-28T09:57:23+00:00",
           "confidence": "Preliminary",
-          "coverage": "earlier"
+          "coverage": "fresh"
         }
       ],
       "feed_errors": [
@@ -113,13 +113,49 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
+        "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "The year AI broke our faith in the written world",
         "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
         "Hardening Neural Networks for Space",
-        "A better way to identify unknown molecules",
-        "A new model helps AI and humans team up effectively",
-        "Higgsfield AI ships new video features in a day with GPT-6 Astra"
+        "A better way to identify unknown molecules"
       ],
       "developments": [
+        {
+          "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "what_happened": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Emma Roth (2026-12-28). Trump refuses to sign tougher AI export control bill — but will let it become law. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported regulatory or court action"
+          ],
+          "sources": [
+            "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-28T15:13:10+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "The year AI broke our faith in the written world",
+          "what_happened": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Gaby Del Valle (2026-12-28). The year AI broke our faith in the written world. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-28T12:30:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
           "what_happened": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
@@ -209,42 +245,6 @@
           "published_at": "2026-09-21T12:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "Daybreak models are now available on AWS",
-          "what_happened": "OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock to support enterprise security workflows.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: OpenAI (2026-08-11). Daybreak models are now available on AWS.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported AI model, product, or developer-tool release"
-          ],
-          "sources": [
-            "https://openai.com/index/daybreak-models-are-now-available-on-aws"
-          ],
-          "image": "https://images.ctfassets.net/kftzwdyauwt9/6RITuNETzGy8qYTRq0ePqm/e2efee656f610e90b2b2713625aa0de1/SEO.png?w=1600&h=900&fit=fill",
-          "published_at": "2026-08-11T10:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Predicting model behavior before release by simulating deployment",
-          "what_happened": "OpenAI introduces Deployment Simulation, a method to predict AI model behavior before deployment using real conversation data to improve safety and evaluation accuracy.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: OpenAI (2026-06-16). Predicting model behavior before release by simulating deployment.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported AI model, product, or developer-tool release"
-          ],
-          "sources": [
-            "https://openai.com/index/deployment-simulation"
-          ],
-          "image": "https://images.ctfassets.net/kftzwdyauwt9/4nRyRNS5bPvePGSTz5xlQE/ea4b18c80061d14d480d6a20d57a14eb/SEO_Card.png?w=1600&h=900&fit=fill",
-          "published_at": "2026-06-16T00:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -255,102 +255,120 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
-        "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-        "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-        "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-        "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-        "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield"
+        "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+        "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+        "Energy storage had a big 2026. Its future looks even brighter.",
+        "Pigeons in mo-cap gear show how attention spreads predator alerts",
+        "The Pixel Tag is almost the best Android tracker around"
       ],
       "developments": [
         {
-          "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-          "what_happened": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+          "headline": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Anthony Ha (2026-12-27). Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’. TechCrunch.",
+            "Citation: Julie Bort (2026-12-28). The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
-          "published_at": "2026-12-27T22:15:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Julie Bort (2026-12-27). The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"
+            "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
           ],
           "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-          "published_at": "2026-12-27T16:00:00+00:00",
+          "published_at": "2026-12-28T16:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "headline": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Julie Bort (2026-12-27). The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield. TechCrunch.",
+            "Citation: Julie Bort (2026-12-28). The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"
+            "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"
           ],
           "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-          "published_at": "2026-12-27T15:00:00+00:00",
+          "published_at": "2026-12-28T15:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-          "what_happened": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+          "headline": "Energy storage had a big 2026. Its future looks even brighter.",
+          "what_happened": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Richard Speed (2026-12-27). Former Microsoft tester recalls the bugs that kept Windows printing on hold. The Register.",
+            "Citation: Tim De Chant (2026-12-28). Energy storage had a big 2026. Its future looks even brighter. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
+            "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/"
           ],
-          "image": "https://image.theregister.com/?imageId=254867&width=800",
-          "published_at": "2026-12-27T14:28:00+00:00",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/03/Form-Energy-iron-air-battery-systems-built-at-Form-Factory-1.jpg?resize=1200,675",
+          "published_at": "2026-12-28T14:04:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "headline": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+          "what_happened": "Awareness of predators seems to spread like a contagion through gaze networks.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Julie Bort (2026-12-26). The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield. TechCrunch.",
+            "Citation: Federica Sgorbissa (2026-12-28). Pigeons in mo-cap gear show how attention spreads predator alerts. Ars Technica.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+            "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
           ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-          "published_at": "2026-12-26T16:00:00+00:00",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg",
+          "published_at": "2026-12-28T14:00:34+00:00",
           "confidence": "Preliminary",
-          "coverage": "earlier"
+          "coverage": "fresh"
+        },
+        {
+          "headline": "The Pixel Tag is almost the best Android tracker around",
+          "what_happened": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Dominic Preston (2026-12-28). The Pixel Tag is almost the best Android tracker around. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
+          ],
+          "image": "",
+          "published_at": "2026-12-28T12:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
+          "what_happened": "Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Paul Kunert (2026-12-28). Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud. The Register.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361"
+          ],
+          "image": "https://image.theregister.com/?imageId=5274151&width=800",
+          "published_at": "2026-12-28T11:42:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
         },
         {
           "headline": "Dutch court bans Meta 'pervert glasses'",
@@ -369,24 +387,6 @@
           "published_at": "2026-12-24T19:46:48+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "Roblox to pay $75M to settle Texas child safety lawsuit",
-          "what_happened": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Aisha Malik (2026-12-24). Roblox to pay $75M to settle Texas child safety lawsuit. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported court, regulatory, or enforcement action"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
-          "published_at": "2026-12-24T15:40:17+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -397,13 +397,103 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
-        "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-        "Alien Rings Could Be Brighter Than Their Own Planets",
-        "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
-        "Ancient star with unique chemistry gives clues about first stars in the Universe",
-        "Gas found in youngest \"dead\" galaxy deepens cosmic mystery"
+        "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+        "Webb Telescope Brings Hidden Stars to Light",
+        "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
+        "2026: The year of the James Webb Space Telescope's Little Red Dots",
+        "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live"
       ],
       "developments": [
+        {
+          "headline": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+          "what_happened": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: NASA (2026-12-28). From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
+          ],
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/image%20(9).png?w=1800&h=1030&fit=clip",
+          "published_at": "2026-12-28T15:25:51+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Webb Telescope Brings Hidden Stars to Light",
+          "what_happened": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: HQ Web Team (2026-12-28). Webb Telescope Brings Hidden Stars to Light. NASA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
+          ],
+          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
+          "published_at": "2026-12-28T15:13:01+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
+          "what_happened": "In a new study led by Hiroto Yanagisawa of the University of Tokyo, astronomers spotted two faint little red dots just 150 parsecs (about 490 light-years) apart. Nicknamed \"Red Eyes,\" the pair is located in a galaxy seen roughly 700 million years after the Big Bang. This was revealed through James Webb Space Telescope (JWST) observations of the pair's host galaxy, which was strongly magnified by a foreground cluster. The paper was published in The Astrophysical Journal on Dec. 21.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Phys.org (2026-12-28). Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html"
+          ],
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/red-eyes-two-faint-lit.jpg",
+          "published_at": "2026-12-28T14:32:59+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "2026: The year of the James Webb Space Telescope's Little Red Dots",
+          "what_happened": "Research and news surrounding the James Webb Space Telescope's Little Red Dots came in thick and fast over the last 12 months.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Robert Lea (2026-12-28). 2026: The year of the James Webb Space Telescope's Little Red Dots. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/iCVBNA9P5SA4Rdn78Nh3mA-1920-80.png",
+          "published_at": "2026-12-28T11:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
+          "what_happened": "NASA is rolling out its Artemis III Space Launch System (SLS) rocket to its launch pad on Monday, Dec. 28, 2026, to watch out for hydrogen leaks during a fueling test.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Robert Z. Pearlman (2026-12-28). NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/uuo9JUTbfQ6ENcAsLdN52n-1920-80.jpg",
+          "published_at": "2026-12-28T11:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
           "what_happened": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
@@ -441,60 +531,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
-          "what_happened": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Chelsea Gohd (2026-12-27). On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/qDBsQbVUTAL4CvPeEVmphK-1920-80.jpg",
-          "published_at": "2026-12-27T16:30:24+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
-          "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: European Southern Observatory (2026-12-18). Ancient star with unique chemistry gives clues about first stars in the Universe.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported astronomical observation"
-          ],
-          "sources": [
-            "https://www.eso.org/public/news/eso2616/"
-          ],
-          "image": "https://cdn.eso.org/images/screen/eso2616a.jpg",
-          "published_at": "2026-12-18T11:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
-          "what_happened": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut down so soon after being formed.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: European Southern Observatory (2026-12-10). Gas found in youngest \"dead\" galaxy deepens cosmic mystery.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported astronomical observation"
-          ],
-          "sources": [
-            "https://www.eso.org/public/news/eso2615/"
-          ],
-          "image": "https://cdn.eso.org/images/screen/eso2615a.jpg",
-          "published_at": "2026-12-10T08:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
           "headline": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
           "what_happened": "Astronomers have found direct evidence for the tightest pair of supermassive black holes in the young universe using NASA's Chandra X-ray Observatory.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -511,45 +547,11 @@
           "published_at": "2026-12-09T05:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "NASA's Chandra Finds Source of Star's Mysterious Outbursts",
-          "what_happened": "Using NASA's Chandra X-ray Observatory, astronomers have discovered what is triggering repeated outbursts from a giant, unstable star.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Chandra X-ray Center (2026-11-09). NASA's Chandra Finds Source of Star's Mysterious Outbursts.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported astronomical observation"
-          ],
-          "sources": [
-            "https://chandra.harvard.edu/press/26_releases/press_110926.html"
-          ],
-          "image": "",
-          "published_at": "2026-11-09T05:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Dead star and planetary bodies: astronomers spot unique disc of debris that foretells Solar System’s future",
-          "what_happened": "Astronomers using the European Southern Observatory’s Very Large Telescope (ESO’s VLT) have found a rare disc of debris around a dead star that provides a glimpse of what may happen to our Solar System. Unlike in similar systems previously found, the debris — the leftovers of planets that once orbited the star — is organised in a double disc, the two parts separated by a clear gap. The disc appears to be shaped by two planetary bodies, one possibly as big as Pluto, that have survived the violent death of the star.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: European Southern Observatory (2026-10-27). Dead star and planetary bodies: astronomers spot unique disc of debris that foretells Solar System’s future.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported astronomical observation"
-          ],
-          "sources": [
-            "https://www.eso.org/public/news/eso2613/"
-          ],
-          "image": "https://cdn.eso.org/images/screen/eso2613a.jpg",
-          "published_at": "2026-10-27T13:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
+        "eso.org: ValueError: European Southern Observatory: HTTPError: HTTP Error 400: Bad Request",
+        "nasaspaceflight.com: ValueError: NASASpaceflight: HTTPError: HTTP Error 403: Forbidden",
         "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden",
         "https://www.nature.com/natastron.rss: HTTPError: HTTP Error 503: Backend is unhealthy"
       ]
@@ -558,62 +560,62 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-        "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
-        "Serbia's student-led movement declares victory in presidential election"
+        "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+        "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+        "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office"
       ],
       "developments": [
         {
-          "headline": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-          "what_happened": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open doors. Spinning is a uniquely South African form of drifting that has evolved from a gangland pursuit...",
+          "headline": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+          "what_happened": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking direct talks was a “piece of propaganda designed to prepare the ground for another attack on Iran”, the Iranian leadership said on Monday. The briefing to US media claimed Vance and Bessent had on 5 December written...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Rachel Savage Southern Africa correspondent. Photography and video by James Oatway (2026-12-28). ‘Controlled chaos’: the South African spinners looking to take motorsport to new heights. The Guardian.",
+            "Citation: Patrick Wintour Diplomatic editor (2026-12-28). Iran dismisses leaked US talks proposal as spin before ‘another attack’. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport"
+            "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
           ],
-          "image": "https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=700&quality=85&auto=format&fit=max&s=179f4688a2498d1bfbcd26d4311a39e3",
-          "published_at": "2026-12-28T05:00:10+00:00",
+          "image": "https://i.guim.co.uk/img/media/37da827a7fde9fcc45f2f360ef8b15fba09a9804/0_87_5606_4487/master/5606.jpg?width=700&quality=85&auto=format&fit=max&s=991b60c7d390de736534580a52ddd2a7",
+          "published_at": "2026-12-28T17:16:46+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
-          "what_happened": "Ombudsman received 295 complaints but found ‘attention given to One Nation reflected significance and newsworthiness of its result’ Get our breaking news email , free app or daily news podcast The ABC’s Victorian election night coverage was not biased against the Greens or the Labor party, but the national broadcaster’s watchdog has found it should have shown the speech of the now-opposition leader, Ellen Sandell. The ABC ombudsman’s report on the election night coverage was released last week after it...",
+          "headline": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+          "what_happened": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Nino Bucci (2026-12-28). ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’. The Guardian.",
+            "Citation: Kate Bartlett (2026-12-28). World leaders react to U.S. attack on Cuba, predominantly with condemnation. NPR.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage"
+            "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
           ],
-          "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=700&quality=85&auto=format&fit=max&s=f56f9f0e5e45c00229482ea804d4b04f",
-          "published_at": "2026-12-28T03:20:17+00:00",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4239x2826+0+0/resize/4239x2826!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F54%2F23%2F1a521b8a474fb57e7d4df60961b3%2Fap26362455428134.jpg",
+          "published_at": "2026-12-28T15:00:24+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Serbia's student-led movement declares victory in presidential election",
-          "what_happened": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+          "headline": "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
+          "what_happened": "National Centre for Teaching Black History will take ‘cross-curricular’ approach, taking in Ancient Egypt, Anansi and Black British histories A historic project to shape how Black history is taught in the UK is taking shape in a building that was a bastion of the British empire. The National Centre for Teaching Black History will open in Liverpool in 2029, with ambitions to influence the national curriculum – coinciding with phases of the government’s national curriculum overhaul . Continue reading...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: BBC News (2026-12-28). Serbia's student-led movement declares victory in presidential election.",
+            "Citation: Chris Osuh Community affairs correspondent (2026-12-28). Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+            "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office"
           ],
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-          "published_at": "2026-12-28T03:10:33+00:00",
+          "image": "https://i.guim.co.uk/img/media/06982bf6f25d1ba21f4ecd313880ac8c9edc83ee/720_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=d43fd884224df390db6ff1c3797b296f",
+          "published_at": "2026-12-28T15:00:23+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
