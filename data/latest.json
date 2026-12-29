@@ -1,19 +1,37 @@
 {
-  "generated_at": "2026-12-29T01:52:22.125430+00:00",
-  "window_start": "2026-12-28T01:52:22.125430+00:00",
-  "window_end": "2026-12-29T01:52:22.125430+00:00",
+  "generated_at": "2026-12-29T09:31:39.646369+00:00",
+  "window_start": "2026-12-28T09:31:39.646369+00:00",
+  "window_end": "2026-12-29T09:31:39.646369+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
         "Blackboard confirms security breach behind global LMS outage",
         "Cyberattack disrupts access to hundreds of scientific journals",
         "French law firm whose clients include Telegram’s Durov confirms cyberattack",
-        "Academic publishing giant Springer Nature hit by cyberattack",
-        "Mistral AI Discloses Security Breach Affecting Vibe Users"
+        "Academic publishing giant Springer Nature hit by cyberattack"
       ],
       "developments": [
+        {
+          "headline": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+          "what_happened": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Eduard Kovacs (2026-12-29). Industrial Automation Giant Phoenix Contact Hit by Cyberattack. SecurityWeek.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+          ],
+          "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
+          "published_at": "2026-12-29T08:22:46+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Blackboard confirms security breach behind global LMS outage",
           "what_happened": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
@@ -83,24 +101,6 @@
           ],
           "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Springer-Nature-laptop.jpg",
           "published_at": "2026-12-28T12:23:41+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-          "what_happened": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Eduard Kovacs (2026-12-28). Mistral AI Discloses Security Breach Affecting Vibe Users. SecurityWeek.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
-          ],
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/Mistral.webp",
-          "published_at": "2026-12-28T12:15:22+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
@@ -248,8 +248,7 @@
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
     },
     "technology": {
@@ -398,13 +397,31 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
         "The moon and sun team up for another banner year of space spectaculars in 2027",
         "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
         "Webb Telescope Brings Hidden Stars to Light",
-        "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
-        "2026: The year of the James Webb Space Telescope's Little Red Dots"
+        "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy"
       ],
       "developments": [
+        {
+          "headline": "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
+          "what_happened": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we’ve been able to detect them around other stars. A new paper by lead author Aislyn Bell at Johns Hopkins University using the Transiting Exoplanet Survey Satellite (TESS) has officially doubled the number of transiting exocomet systems we’ve found so far, and more than doubled the number of individual transiting exocomets.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-29). Astronomers Just Doubled the Number of Known Transiting Exocomet Systems. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems"
+          ],
+          "image": "https://www.universetoday.com/article_images/comet_family_20261229_042758.jpg",
+          "published_at": "2026-12-29T04:28:29+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "The moon and sun team up for another banner year of space spectaculars in 2027",
           "what_happened": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
@@ -514,24 +531,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-          "what_happened": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: NASA (2026-12-28). APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
-          ],
-          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&h=1182&fit=clip",
-          "published_at": "2026-12-28T05:05:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -559,69 +558,68 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Cubans in Florida rejoice, see glimmer of hope in US strike",
-        "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-        "London has had biggest exodus of residents among global capitals, says OECD"
+        "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+        "Cuba says ‘nobody here surrenders’ as Trump threatens further attacks – live",
+        "Pro-Cuba rallies held across Australia to denounce US military strikes"
       ],
       "developments": [
         {
-          "headline": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-          "what_happened": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+          "headline": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+          "what_happened": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attacks Cuba – live updates Ed Miliband says the UK government “can’t support” Donald Trump’s strike against Cuba and it has not seen evidence to “justify this military action in terms of international law”. The foreign secretary’s statement is far stronger than the UK’s previous position, which expressed “concern” and said it was “vital to uphold international law”. Continue reading...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Adriana Gomez Licon (2026-12-28). Cubans in Florida rejoice, see glimmer of hope in US strike. NPR.",
+            "Citation: Rowena Mason Whitehall editor (2026-12-29). UK ‘can’t support’ US strikes against Cuba, Ed Miliband says. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
+            "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
           ],
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5986x3990+0+0/resize/5986x3990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F18%2F3bf5811c4ca2afcca08589352241%2Fap26362579071234.jpg",
-          "published_at": "2026-12-28T23:12:47+00:00",
+          "image": "https://i.guim.co.uk/img/media/7e3f4286894c0d7bc1033696c12da3820a9ae07f/1131_0_6465_5172/master/6465.jpg?width=700&quality=85&auto=format&fit=max&s=0c15f99bd4d7785ecf07fab7cec5dc40",
+          "published_at": "2026-12-29T09:05:45+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-          "what_happened": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to uphold international law”. The statement stopped short of condemning the US actions or accusing Donald Trump of violating international law, as France’s Emmanuel Macron has done. On Monday night, 43 MPs and peers wrote to the prime...",
+          "headline": "Cuba says ‘nobody here surrenders’ as Trump threatens further attacks – live",
+          "what_happened": "UK foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’ Full report: Cuba’s leader says country will not surrender Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Jessica Elgot Deputy political editor (2026-12-28). UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions. The Guardian.",
+            "Citation: Yohannes Lowe (now) and Adam Fulton (earlier) (2026-12-29). Cuba says ‘nobody here surrenders’ as Trump threatens further attacks – live. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba"
+            "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
           ],
-          "image": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=700&quality=85&auto=format&fit=max&s=0be0224ef37f28fd947e7bf116e83085",
-          "published_at": "2026-12-28T19:41:14+00:00",
+          "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=700&quality=85&auto=format&fit=max&s=6e4e72f761c09aa35bc58e8d5fb211c6",
+          "published_at": "2026-12-29T08:51:46+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "London has had biggest exodus of residents among global capitals, says OECD",
-          "what_happened": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as the city’s housing...",
+          "headline": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+          "what_happened": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US action Get our breaking news email , free app or daily news podcast As in cities around the globe, Australia hosted rallies across the country in support of Cuba after the US launched military strikes against the Caribbean nation. More than 200 people gathered outside Sydney town hall on Tuesday evening for a snap rally calling for an end to US military action and its long-running economic blockade against...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Phillip Inman (2026-12-28). London has had biggest exodus of residents among global capitals, says OECD. The Guardian.",
+            "Citation: Zeina Khochaiche (2026-12-29). Pro-Cuba rallies held across Australia to denounce US military strikes. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham"
+            "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes"
           ],
-          "image": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=700&quality=85&auto=format&fit=max&s=3713bb84371711b23489e5e8e3e25b1c",
-          "published_at": "2026-12-28T19:39:02+00:00",
+          "image": "https://i.guim.co.uk/img/media/3465267da8e4a265c490c9a2c9c095329b10bdb4/126_0_3779_3024/master/3779.jpg?width=700&quality=85&auto=format&fit=max&s=6a6031f7c7cc5b7831ab852f7b693f3a",
+          "published_at": "2026-12-29T08:19:45+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
-        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
     }
   }
