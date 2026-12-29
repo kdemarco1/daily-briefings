@@ -1,19 +1,91 @@
 {
-  "generated_at": "2026-12-29T09:31:39.646369+00:00",
-  "window_start": "2026-12-28T09:31:39.646369+00:00",
-  "window_end": "2026-12-29T09:31:39.646369+00:00",
+  "generated_at": "2026-12-29T17:58:54.547988+00:00",
+  "window_start": "2026-12-28T17:58:54.547988+00:00",
+  "window_end": "2026-12-29T17:58:54.547988+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
-        "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-        "Blackboard confirms security breach behind global LMS outage",
-        "Cyberattack disrupts access to hundreds of scientific journals",
-        "French law firm whose clients include Telegram’s Durov confirms cyberattack",
-        "Academic publishing giant Springer Nature hit by cyberattack"
+        "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+        "Red Hat Investigating Ansible Galaxy Hack",
+        "Red Hat takes Ansible Galaxy offline following security breach",
+        "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+        "Industrial Automation Giant Phoenix Contact Hit by Cyberattack"
       ],
       "developments": [
+        {
+          "headline": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+          "what_happened": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: The Record (2026-12-29). Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://therecord.media/starlink-hack-vienna-students"
+          ],
+          "image": "https://cms.therecord.media/uploads/Wien_Space_X_1_395347c586.jpg",
+          "published_at": "2026-12-29T16:45:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Red Hat Investigating Ansible Galaxy Hack",
+          "what_happened": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Eduard Kovacs (2026-12-29). Red Hat Investigating Ansible Galaxy Hack. SecurityWeek.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+          ],
+          "image": "https://www.securityweek.com/wp-content/uploads/2025/10/Red-Hat.jpeg",
+          "published_at": "2026-12-29T13:00:19+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Red Hat takes Ansible Galaxy offline following security breach",
+          "what_happened": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Sergiu Gatlan (2026-12-29). Red Hat takes Ansible Galaxy offline following security breach. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+          ],
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/0_Red_Hat_Ansible.jpg",
+          "published_at": "2026-12-29T12:28:42+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+          "what_happened": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Eduard Kovacs (2026-12-29). Citrix Cloud Service Hacked via Known Apache Vulnerability. SecurityWeek.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+          ],
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/08/Citrix-vulnerability.jpeg",
+          "published_at": "2026-12-29T10:50:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
           "what_happened": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
@@ -31,78 +103,6 @@
           "published_at": "2026-12-29T08:22:46+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
-        },
-        {
-          "headline": "Blackboard confirms security breach behind global LMS outage",
-          "what_happened": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Bill Toulas (2026-12-28). Blackboard confirms security breach behind global LMS outage. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
-          ],
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/blackboard.jpg",
-          "published_at": "2026-12-28T21:37:41+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Cyberattack disrupts access to hundreds of scientific journals",
-          "what_happened": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: The Record (2026-12-28). Cyberattack disrupts access to hundreds of scientific journals.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
-          ],
-          "image": "https://cms.therecord.media/uploads/brain_1_65ffe32af5.jpg",
-          "published_at": "2026-12-28T18:59:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
-          "what_happened": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: The Record (2026-12-28). French law firm whose clients include Telegram’s Durov confirms cyberattack.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://therecord.media/france-cyberattack-ransomware-anubis"
-          ],
-          "image": "https://cms.therecord.media/uploads/Briefcase_b22e074260.jpg",
-          "published_at": "2026-12-28T14:45:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Academic publishing giant Springer Nature hit by cyberattack",
-          "what_happened": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sergiu Gatlan (2026-12-28). Academic publishing giant Springer Nature hit by cyberattack. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
-          ],
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Springer-Nature-laptop.jpg",
-          "published_at": "2026-12-28T12:23:41+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
         }
       ],
       "feed_errors": [
@@ -113,13 +113,31 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
+        "PlayStation has been training AI on your personal data for months",
         "Can a word-guessing game keep AI under control?",
-        "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "The year AI broke our faith in the written world",
         "Hardening Neural Networks for Space",
-        "A better way to identify unknown molecules"
+        "A better way to identify unknown molecules",
+        "A new model helps AI and humans team up effectively"
       ],
       "developments": [
+        {
+          "headline": "PlayStation has been training AI on your personal data for months",
+          "what_happened": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jess Weatherbed (2026-12-29). PlayStation has been training AI on your personal data for months. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-29T13:57:14+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Can a word-guessing game keep AI under control?",
           "what_happened": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
@@ -135,42 +153,6 @@
           ],
           "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
           "published_at": "2026-12-28T21:27:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-          "what_happened": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Emma Roth (2026-12-28). Trump refuses to sign tougher AI export control bill — but will let it become law. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported regulatory or court action"
-          ],
-          "sources": [
-            "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-28T15:13:10+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "The year AI broke our faith in the written world",
-          "what_happened": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Gaby Del Valle (2026-12-28). The year AI broke our faith in the written world. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-28T12:30:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -245,128 +227,147 @@
           "published_at": "2026-09-21T12:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "Daybreak models are now available on AWS",
+          "what_happened": "OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock to support enterprise security workflows.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: OpenAI (2026-08-11). Daybreak models are now available on AWS.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported AI model, product, or developer-tool release"
+          ],
+          "sources": [
+            "https://openai.com/index/daybreak-models-are-now-available-on-aws"
+          ],
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/6RITuNETzGy8qYTRq0ePqm/e2efee656f610e90b2b2713625aa0de1/SEO.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-08-11T10:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     },
     "technology": {
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
-        "Megaspeed now faces criminal charges in Singapore",
-        "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-        "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-        "Pigeons in mo-cap gear show how attention spreads predator alerts",
-        "The Pixel Tag is almost the best Android tracker around"
+        "Why nuclear startups are supersizing their small modular reactors",
+        "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+        "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+        "A new app tries to redefine your relationship with phone calls",
+        "A guide to Congress’ big plans for Big Tech"
       ],
       "developments": [
         {
-          "headline": "Megaspeed now faces criminal charges in Singapore",
-          "what_happened": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+          "headline": "Why nuclear startups are supersizing their small modular reactors",
+          "what_happened": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Connie Loizos (2026-12-28). Megaspeed now faces criminal charges in Singapore. TechCrunch.",
+            "Citation: Tim De Chant (2026-12-29). Why nuclear startups are supersizing their small modular reactors. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+            "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/"
           ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
-          "published_at": "2026-12-28T21:24:37+00:00",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/10/GettyImages-531153042-e1729096517914.jpeg?resize=1200,660",
+          "published_at": "2026-12-29T16:17:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "headline": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Julie Bort (2026-12-28). The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield. TechCrunch.",
+            "Citation: Julie Bort (2026-12-29). The 18 top logistics and industrial startups from Disrupt Startup Battlefield. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
+            "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/"
           ],
           "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-          "published_at": "2026-12-28T16:00:00+00:00",
+          "published_at": "2026-12-29T16:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "headline": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+          "what_happened": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Julie Bort (2026-12-28). The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield. TechCrunch.",
+            "Citation: Julie Bort (2026-12-29). The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield. TechCrunch.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"
+            "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/"
           ],
           "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-          "published_at": "2026-12-28T15:00:00+00:00",
+          "published_at": "2026-12-29T15:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-          "what_happened": "Awareness of predators seems to spread like a contagion through gaze networks.",
+          "headline": "A new app tries to redefine your relationship with phone calls",
+          "what_happened": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously […]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Federica Sgorbissa (2026-12-28). Pigeons in mo-cap gear show how attention spreads predator alerts. Ars Technica.",
+            "Citation: Allison Johnson (2026-12-29). A new app tries to redefine your relationship with phone calls. The Verge.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
+            "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks"
           ],
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg",
-          "published_at": "2026-12-28T14:00:34+00:00",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-29T14:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "The Pixel Tag is almost the best Android tracker around",
-          "what_happened": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
+          "headline": "A guide to Congress’ big plans for Big Tech",
+          "what_happened": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Dominic Preston (2026-12-28). The Pixel Tag is almost the best Android tracker around. The Verge.",
+            "Citation: Lauren Feiner (2026-12-29). A guide to Congress’ big plans for Big Tech. The Verge.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
+            "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
           ],
-          "image": "",
-          "published_at": "2026-12-28T12:00:00+00:00",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-29T13:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
-          "what_happened": "Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early",
+          "headline": "Four predictions for cybersecurity in 2027",
+          "what_happened": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Paul Kunert (2026-12-28). Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud. The Register.",
+            "Citation: Matthew King (2026-12-29). Four predictions for cybersecurity in 2027. MIT Technology Review.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional technology reporting"
           ],
           "sources": [
-            "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361"
+            "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
           ],
-          "image": "https://image.theregister.com/?imageId=5274151&width=800",
-          "published_at": "2026-12-28T11:42:00+00:00",
+          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=1200,600",
+          "published_at": "2026-12-29T10:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -397,13 +398,85 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
-        "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
-        "The moon and sun team up for another banner year of space spectaculars in 2027",
-        "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-        "Webb Telescope Brings Hidden Stars to Light",
-        "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy"
+        "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+        "How solar radiation affects the Earth's upper atmosphere and satellite movement",
+        "NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts",
+        "Alien rings could be brighter than their own planets",
+        "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems"
       ],
       "developments": [
+        {
+          "headline": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+          "what_happened": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Will Robinson-Smith (2026-12-29). Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force. Spaceflight Now.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
+          ],
+          "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261106-F9-File-Feature-Image.jpg",
+          "published_at": "2026-12-29T17:56:06+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
+          "what_happened": "Using routine satellite navigation data to investigate the changes in the Earth's upper atmosphere is a promising approach to improve space-weather monitoring, report researchers from Science Tokyo. The team analyzed GNSS measurements from the NinjaSat CubeSat, an ultrasmall satellite, to reveal distinct thermospheric responses to solar extreme ultraviolet radiation and extreme geomagnetic storms.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Phys.org (2026-12-29). How solar radiation affects the Earth's upper atmosphere and satellite movement.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html"
+          ],
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/exploring-how-solar-ra.jpg",
+          "published_at": "2026-12-29T15:00:06+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts",
+          "what_happened": "We’re beginning to ramp up the human exploration component of our move out into the wider solar system. But there are plenty of unmapped hazards that stand in the way of crewed missions on both the Moon and Mars. To map those out, and protect the lives of the astronauts, NASA plans to send robot scouts first, and a presentation by Shaun Ryan, a system safety engineer at NASA’s Jet Propulsion Laboratory (JPL), outlined two mission concepts to do just that—Moonfall (for the Moon) and Skyfall (for Mars).",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-29). NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/nasas-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts"
+          ],
+          "image": "https://www.universetoday.com/article_images/Skyfall_-_2_20261229_133900.jpg",
+          "published_at": "2026-12-29T13:39:01+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Alien rings could be brighter than their own planets",
+          "what_happened": "NASA's Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, particularly the search for exoplanet biosignatures, are providing researchers with a plethora of scientific opportunities. These include using HWO to identify exomoons and exorings, as discussed in two studies published in July 2024 and May 2026, titled \"Exomoons and Exorings with the Habitable Worlds Observatory. I. On the Detection of Earth–Moon Analog Shadows and Eclipses\" and...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Phys.org (2026-12-29). Alien rings could be brighter than their own planets.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://phys.org/news/2026-12-alien-brighter-planets.html"
+          ],
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artists-illustration-d.jpg",
+          "published_at": "2026-12-29T13:00:06+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
           "what_happened": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we’ve been able to detect them around other stars. A new paper by lead author Aislyn Bell at Johns Hopkins University using the Transiting Exoplanet Survey Satellite (TESS) has officially doubled the number of transiting exocomet systems we’ve found so far, and more than doubled the number of individual transiting exocomets.",
@@ -441,96 +514,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-          "what_happened": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: NASA (2026-12-28). From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
-          ],
-          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/image%20(9).png?w=1800&h=1030&fit=clip",
-          "published_at": "2026-12-28T15:25:51+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Webb Telescope Brings Hidden Stars to Light",
-          "what_happened": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: HQ Web Team (2026-12-28). Webb Telescope Brings Hidden Stars to Light. NASA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Agency publication",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
-          ],
-          "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
-          "published_at": "2026-12-28T15:13:01+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
-          "what_happened": "In a new study led by Hiroto Yanagisawa of the University of Tokyo, astronomers spotted two faint little red dots just 150 parsecs (about 490 light-years) apart. Nicknamed \"Red Eyes,\" the pair is located in a galaxy seen roughly 700 million years after the Big Bang. This was revealed through James Webb Space Telescope (JWST) observations of the pair's host galaxy, which was strongly magnified by a foreground cluster. The paper was published in The Astrophysical Journal on Dec. 21.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Phys.org (2026-12-28). Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html"
-          ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/red-eyes-two-faint-lit.jpg",
-          "published_at": "2026-12-28T14:32:59+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "2026: The year of the James Webb Space Telescope's Little Red Dots",
-          "what_happened": "Research and news surrounding the James Webb Space Telescope's Little Red Dots came in thick and fast over the last 12 months.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Robert Lea (2026-12-28). 2026: The year of the James Webb Space Telescope's Little Red Dots. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/iCVBNA9P5SA4Rdn78Nh3mA-1920-80.png",
-          "published_at": "2026-12-28T11:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test",
-          "what_happened": "NASA rolled out its Artemis III Space Launch System (SLS) rocket to the launch pad on Monday, Dec. 28, 2026 ahead of a fueling test.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Robert Z. Pearlman (2026-12-28). NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/w4SZoj77ebMcpgNUU9epxe-1920-80.jpg",
-          "published_at": "2026-12-28T11:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -547,46 +530,45 @@
           "published_at": "2026-12-18T11:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+          "what_happened": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut down so soon after being formed.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-12-10). Gas found in youngest \"dead\" galaxy deepens cosmic mystery.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2615/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2615a.jpg",
+          "published_at": "2026-12-10T08:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
-        "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden",
-        "https://www.nature.com/natastron.rss: HTTPError: HTTP Error 503: Backend is unhealthy"
+        "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden"
       ]
     },
     "world": {
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
-        "Cuba says ‘nobody here surrenders’ as Trump threatens further attacks – live",
-        "Pro-Cuba rallies held across Australia to denounce US military strikes"
+        "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+        "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+        "London has had biggest exodus of residents among global capitals, says OECD"
       ],
       "developments": [
         {
-          "headline": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
-          "what_happened": "Foreign secretary says he has not seen evidence to ‘justify this military action in international law’ US attacks Cuba – live updates Ed Miliband says the UK government “can’t support” Donald Trump’s strike against Cuba and it has not seen evidence to “justify this military action in terms of international law”. The foreign secretary’s statement is far stronger than the UK’s previous position, which expressed “concern” and said it was “vital to uphold international law”. Continue reading...",
+          "headline": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+          "what_happened": "US envoy to the UN claims Cuba presented ‘growing offensive military threat’ as UN chief says Trump’s use of military force violates international law Divided and evasive: allies’ response fails credibility test again Are you Cuban? Tell us about the impact of the attacks Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Rowena Mason Whitehall editor (2026-12-29). UK ‘can’t support’ US strikes against Cuba, Ed Miliband says. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
-          ],
-          "image": "https://i.guim.co.uk/img/media/7e3f4286894c0d7bc1033696c12da3820a9ae07f/1131_0_6465_5172/master/6465.jpg?width=700&quality=85&auto=format&fit=max&s=0c15f99bd4d7785ecf07fab7cec5dc40",
-          "published_at": "2026-12-29T09:05:45+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Cuba says ‘nobody here surrenders’ as Trump threatens further attacks – live",
-          "what_happened": "UK foreign secretary says he has seen no evidence to ‘justify this military action in terms of international law’ Full report: Cuba’s leader says country will not surrender Explainer: what next for Cuba’s government? Podcast: how far will Trump go? Within hours of Monday’s attack on the naval shipyard in Havana, members of the Cuban military were seen protesting against the US military strikes as a demonstration was held near the US embassy in the Cuban capital. Addressing the pro-government protesters, Cuba’s...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Yohannes Lowe (now) and Adam Fulton (earlier) (2026-12-29). Cuba says ‘nobody here surrenders’ as Trump threatens further attacks – live. The Guardian.",
+            "Citation: Keely Aouga (now); Léonie Chao-Fong, Yohannes Lowe, Hamish Mackay and Adam Fulton (earlier) (2026-12-29). US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
@@ -594,32 +576,51 @@
           "sources": [
             "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
           ],
-          "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=700&quality=85&auto=format&fit=max&s=6e4e72f761c09aa35bc58e8d5fb211c6",
-          "published_at": "2026-12-29T08:51:46+00:00",
+          "image": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=700&quality=85&auto=format&fit=max&s=4575c75516603f8ba332a5821e62c45e",
+          "published_at": "2026-12-29T17:50:37+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Pro-Cuba rallies held across Australia to denounce US military strikes",
-          "what_happened": "Hundreds gather in Sydney on Tuesday night chanting ‘no war on Cuba’, as Anthony Albanese criticises US action Get our breaking news email , free app or daily news podcast As in cities around the globe, Australia hosted rallies across the country in support of Cuba after the US launched military strikes against the Caribbean nation. More than 200 people gathered outside Sydney town hall on Tuesday evening for a snap rally calling for an end to US military action and its long-running economic blockade against...",
+          "headline": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+          "what_happened": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ program The Trump administration is asking the supreme court for permission to overhaul a more than $4bn program to combat homelessness after a lower court ruled that it could not. At issue is the Department of Housing and Urban Development’s (HUD) attempt to reallocate roughly $1.3bn within the “Continuum of Care” program, which provides grants to non-profits, states, local governments, and tribes to...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Zeina Khochaiche (2026-12-29). Pro-Cuba rallies held across Australia to denounce US military strikes. The Guardian.",
+            "Citation: Ariana Baio (2026-12-29). Trump administration asks supreme court to allow overhaul of $4bn homelessness program. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes"
+            "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program"
           ],
-          "image": "https://i.guim.co.uk/img/media/3465267da8e4a265c490c9a2c9c095329b10bdb4/126_0_3779_3024/master/3779.jpg?width=700&quality=85&auto=format&fit=max&s=6a6031f7c7cc5b7831ab852f7b693f3a",
-          "published_at": "2026-12-29T08:19:45+00:00",
+          "image": "https://i.guim.co.uk/img/media/b86cf5e8fefa7e59ccead46dea02cc56c32aa3b0/1205_0_6025_4820/master/6025.jpg?width=700&quality=85&auto=format&fit=max&s=5b670d4c9e522ecc886e904c531ffbbc",
+          "published_at": "2026-12-29T16:59:41+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "London has had biggest exodus of residents among global capitals, says OECD",
+          "what_happened": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as the city’s housing...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Phillip Inman (2026-12-29). London has had biggest exodus of residents among global capitals, says OECD. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham"
+          ],
+          "image": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=700&quality=85&auto=format&fit=max&s=3713bb84371711b23489e5e8e3e25b1c",
+          "published_at": "2026-12-29T15:24:45+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
+        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     }
   }
