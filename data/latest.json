@@ -1,19 +1,55 @@
 {
-  "generated_at": "2026-12-28T17:47:08.150587+00:00",
-  "window_start": "2026-12-27T17:47:08.150587+00:00",
-  "window_end": "2026-12-28T17:47:08.150587+00:00",
+  "generated_at": "2026-12-29T01:52:22.125430+00:00",
+  "window_start": "2026-12-28T01:52:22.125430+00:00",
+  "window_end": "2026-12-29T01:52:22.125430+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "Blackboard confirms security breach behind global LMS outage",
+        "Cyberattack disrupts access to hundreds of scientific journals",
         "French law firm whose clients include Telegram’s Durov confirms cyberattack",
-        "Cyberattack on Krakow disrupts parking payments, municipal services",
         "Academic publishing giant Springer Nature hit by cyberattack",
-        "Mistral AI Discloses Security Breach Affecting Vibe Users",
-        "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack"
+        "Mistral AI Discloses Security Breach Affecting Vibe Users"
       ],
       "developments": [
+        {
+          "headline": "Blackboard confirms security breach behind global LMS outage",
+          "what_happened": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Bill Toulas (2026-12-28). Blackboard confirms security breach behind global LMS outage. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+          ],
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/blackboard.jpg",
+          "published_at": "2026-12-28T21:37:41+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Cyberattack disrupts access to hundreds of scientific journals",
+          "what_happened": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: The Record (2026-12-28). Cyberattack disrupts access to hundreds of scientific journals.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+          ],
+          "image": "https://cms.therecord.media/uploads/brain_1_65ffe32af5.jpg",
+          "published_at": "2026-12-28T18:59:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
           "what_happened": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
@@ -29,24 +65,6 @@
           ],
           "image": "https://cms.therecord.media/uploads/Briefcase_b22e074260.jpg",
           "published_at": "2026-12-28T14:45:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Cyberattack on Krakow disrupts parking payments, municipal services",
-          "what_happened": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: The Record (2026-12-28). Cyberattack on Krakow disrupts parking payments, municipal services.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://therecord.media/krakow-poland-cyberattack-outages"
-          ],
-          "image": "https://cms.therecord.media/uploads/Krakow_Poland_ec19b40baf.jpg",
-          "published_at": "2026-12-28T13:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -85,24 +103,6 @@
           "published_at": "2026-12-28T12:15:22+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
-        },
-        {
-          "headline": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-          "what_happened": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Associated Press (2026-12-28). UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack. SecurityWeek.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
-          ],
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/12/AdobeStock_401881089_Editorial_Use_Only.jpeg",
-          "published_at": "2026-12-28T09:57:23+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
         }
       ],
       "feed_errors": [
@@ -113,13 +113,31 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
+        "Can a word-guessing game keep AI under control?",
         "Trump refuses to sign tougher AI export control bill — but will let it become law",
         "The year AI broke our faith in the written world",
-        "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
         "Hardening Neural Networks for Space",
         "A better way to identify unknown molecules"
       ],
       "developments": [
+        {
+          "headline": "Can a word-guessing game keep AI under control?",
+          "what_happened": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Aditya Mehta (2026-12-28). Can a word-guessing game keep AI under control?. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+          "published_at": "2026-12-28T21:27:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
           "what_happened": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
@@ -153,24 +171,6 @@
           ],
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100",
           "published_at": "2026-12-28T12:30:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-          "what_happened": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Anthony Ha (2026-12-27). Google says it’s adding guardrails to prevent Gemini from weakening cryptography. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
-          "published_at": "2026-12-27T19:32:22+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -248,20 +248,39 @@
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     },
     "technology": {
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "Megaspeed now faces criminal charges in Singapore",
         "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
         "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-        "Energy storage had a big 2026. Its future looks even brighter.",
         "Pigeons in mo-cap gear show how attention spreads predator alerts",
         "The Pixel Tag is almost the best Android tracker around"
       ],
       "developments": [
+        {
+          "headline": "Megaspeed now faces criminal charges in Singapore",
+          "what_happened": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Connie Loizos (2026-12-28). Megaspeed now faces criminal charges in Singapore. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+          "published_at": "2026-12-28T21:24:37+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
           "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
@@ -295,24 +314,6 @@
           ],
           "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
           "published_at": "2026-12-28T15:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Energy storage had a big 2026. Its future looks even brighter.",
-          "what_happened": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Tim De Chant (2026-12-28). Energy storage had a big 2026. Its future looks even brighter. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/03/Form-Energy-iron-air-battery-systems-built-at-Form-Factory-1.jpg?resize=1200,675",
-          "published_at": "2026-12-28T14:04:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -397,13 +398,31 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "The moon and sun team up for another banner year of space spectaculars in 2027",
         "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
         "Webb Telescope Brings Hidden Stars to Light",
         "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
-        "2026: The year of the James Webb Space Telescope's Little Red Dots",
-        "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live"
+        "2026: The year of the James Webb Space Telescope's Little Red Dots"
       ],
       "developments": [
+        {
+          "headline": "The moon and sun team up for another banner year of space spectaculars in 2027",
+          "what_happened": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Phys.org (2026-12-28). The moon and sun team up for another banner year of space spectaculars in 2027.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://phys.org/news/2026-12-moon-sun-team-banner-year.html"
+          ],
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ye-space-year-to-come-1.jpg",
+          "published_at": "2026-12-28T20:40:01+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
           "what_happened": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
@@ -477,11 +496,11 @@
           "coverage": "fresh"
         },
         {
-          "headline": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
-          "what_happened": "NASA is rolling out its Artemis III Space Launch System (SLS) rocket to its launch pad on Monday, Dec. 28, 2026, to watch out for hydrogen leaks during a fueling test.",
+          "headline": "NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test",
+          "what_happened": "NASA rolled out its Artemis III Space Launch System (SLS) rocket to the launch pad on Monday, Dec. 28, 2026 ahead of a fueling test.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Robert Z. Pearlman (2026-12-28). NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live. Space.com.",
+            "Citation: Robert Z. Pearlman (2026-12-28). NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test. Space.com.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
@@ -489,7 +508,7 @@
           "sources": [
             "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live"
           ],
-          "image": "https://cdn.mos.cms.futurecdn.net/uuo9JUTbfQ6ENcAsLdN52n-1920-80.jpg",
+          "image": "https://cdn.mos.cms.futurecdn.net/w4SZoj77ebMcpgNUU9epxe-1920-80.jpg",
           "published_at": "2026-12-28T11:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
@@ -513,45 +532,25 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Alien Rings Could Be Brighter Than Their Own Planets",
-          "what_happened": "NASA’s Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, specifically searching for exoplanet biosignatures, is providing researchers with a plethora of scientific opportunities. This includes using HWO to identify exomoons and exorings, as discussed in a theme of studies published in July 2024 and May 2026 titled “Exomoons and Exorings with the Habitable Worlds Observatory. I. On the Detection of Earth–Moon Analog Shadows and Eclipses”...",
+          "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
+          "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Laurence Tognetti, MSc, Laurence Tognetti, MSc (https://www.universetoday.com/authors/laurencetognetti) (2026-12-28). Alien Rings Could Be Brighter Than Their Own Planets. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets"
-          ],
-          "image": "https://www.universetoday.com/article_images/55a63b93-033c-4bad-82ef-d0132153ab71_20261228_031244.jpg",
-          "published_at": "2026-12-28T03:17:08+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
-          "what_happened": "Astronomers have found direct evidence for the tightest pair of supermassive black holes in the young universe using NASA's Chandra X-ray Observatory.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Chandra X-ray Center (2026-12-09). NASA's Chandra Confirms Record-Breaking Black Hole Pair.",
+            "Citation: European Southern Observatory (2026-12-18). Ancient star with unique chemistry gives clues about first stars in the Universe.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Reported astronomical observation"
           ],
           "sources": [
-            "https://chandra.harvard.edu/press/26_releases/press_120926.html"
+            "https://www.eso.org/public/news/eso2616/"
           ],
-          "image": "",
-          "published_at": "2026-12-09T05:00:00+00:00",
+          "image": "https://cdn.eso.org/images/screen/eso2616a.jpg",
+          "published_at": "2026-12-18T11:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         }
       ],
       "feed_errors": [
-        "eso.org: ValueError: European Southern Observatory: HTTPError: HTTP Error 400: Bad Request",
-        "nasaspaceflight.com: ValueError: NASASpaceflight: HTTPError: HTTP Error 403: Forbidden",
         "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden",
         "https://www.nature.com/natastron.rss: HTTPError: HTTP Error 503: Backend is unhealthy"
       ]
@@ -560,68 +559,69 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-        "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-        "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office"
+        "Cubans in Florida rejoice, see glimmer of hope in US strike",
+        "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+        "London has had biggest exodus of residents among global capitals, says OECD"
       ],
       "developments": [
         {
-          "headline": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-          "what_happened": "Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force US attacks Cuba – live updates The leak to US media of a three-week-old letter from the US vice-president, JD Vance, and the treasury secretary, Scott Bessent, to the Iranian leadership seeking direct talks was a “piece of propaganda designed to prepare the ground for another attack on Iran”, the Iranian leadership said on Monday. The briefing to US media claimed Vance and Bessent had on 5 December written...",
+          "headline": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+          "what_happened": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Patrick Wintour Diplomatic editor (2026-12-28). Iran dismisses leaked US talks proposal as spin before ‘another attack’. The Guardian.",
+            "Citation: Adriana Gomez Licon (2026-12-28). Cubans in Florida rejoice, see glimmer of hope in US strike. NPR.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
+            "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
           ],
-          "image": "https://i.guim.co.uk/img/media/37da827a7fde9fcc45f2f360ef8b15fba09a9804/0_87_5606_4487/master/5606.jpg?width=700&quality=85&auto=format&fit=max&s=991b60c7d390de736534580a52ddd2a7",
-          "published_at": "2026-12-28T17:16:46+00:00",
+          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5986x3990+0+0/resize/5986x3990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F18%2F3bf5811c4ca2afcca08589352241%2Fap26362579071234.jpg",
+          "published_at": "2026-12-28T23:12:47+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-          "what_happened": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+          "headline": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+          "what_happened": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to uphold international law”. The statement stopped short of condemning the US actions or accusing Donald Trump of violating international law, as France’s Emmanuel Macron has done. On Monday night, 43 MPs and peers wrote to the prime...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Kate Bartlett (2026-12-28). World leaders react to U.S. attack on Cuba, predominantly with condemnation. NPR.",
+            "Citation: Jessica Elgot Deputy political editor (2026-12-28). UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+            "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba"
           ],
-          "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4239x2826+0+0/resize/4239x2826!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F54%2F23%2F1a521b8a474fb57e7d4df60961b3%2Fap26362455428134.jpg",
-          "published_at": "2026-12-28T15:00:24+00:00",
+          "image": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=700&quality=85&auto=format&fit=max&s=0be0224ef37f28fd947e7bf116e83085",
+          "published_at": "2026-12-28T19:41:14+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
-          "what_happened": "National Centre for Teaching Black History will take ‘cross-curricular’ approach, taking in Ancient Egypt, Anansi and Black British histories A historic project to shape how Black history is taught in the UK is taking shape in a building that was a bastion of the British empire. The National Centre for Teaching Black History will open in Liverpool in 2029, with ambitions to influence the national curriculum – coinciding with phases of the government’s national curriculum overhaul . Continue reading...",
+          "headline": "London has had biggest exodus of residents among global capitals, says OECD",
+          "what_happened": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as the city’s housing...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Chris Osuh Community affairs correspondent (2026-12-28). Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office. The Guardian.",
+            "Citation: Phillip Inman (2026-12-28). London has had biggest exodus of residents among global capitals, says OECD. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office"
+            "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham"
           ],
-          "image": "https://i.guim.co.uk/img/media/06982bf6f25d1ba21f4ecd313880ac8c9edc83ee/720_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=d43fd884224df390db6ff1c3797b296f",
-          "published_at": "2026-12-28T15:00:23+00:00",
+          "image": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=700&quality=85&auto=format&fit=max&s=3713bb84371711b23489e5e8e3e25b1c",
+          "published_at": "2026-12-28T19:39:02+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
+        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     }
   }
