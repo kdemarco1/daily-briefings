@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T15:06:27.964990+00:00",
-  "window_start": "2026-12-29T15:06:27.964990+00:00",
-  "window_end": "2026-12-30T15:06:27.964990+00:00",
+  "generated_at": "2026-12-30T21:21:33.480209+00:00",
+  "window_start": "2026-12-29T21:21:33.480209+00:00",
+  "window_end": "2026-12-30T21:21:33.480209+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -9,7 +9,7 @@
       "summary": [
         "Slovakia confirms cyberattack on government systems",
         "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-        "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+        "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
         "Red Hat Investigating Ansible Galaxy Hack",
         "Red Hat takes Ansible Galaxy offline following security breach"
       ],
@@ -51,20 +51,20 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-          "what_happened": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+          "headline": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "what_happened": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: The Record (2026-12-29). Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty.",
+            "Citation: CISA (2026-12-30). CISA Adds Eight Known Exploited Vulnerabilities to Catalog. CISA.",
             "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
+            "Source type: Official security source",
+            "Selected for: CVE with reported active exploitation"
           ],
           "sources": [
-            "https://therecord.media/starlink-hack-vienna-students"
+            "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
           ],
-          "image": "https://cms.therecord.media/uploads/Wien_Space_X_1_395347c586.jpg",
-          "published_at": "2026-12-29T16:45:00+00:00",
+          "image": "",
+          "published_at": "2026-12-30T12:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -256,13 +256,31 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "Bringing old OSes back to life on modern hardware",
         "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
         "Airport departure board has lost the GPS plot",
         "Customers paid the price for smart gadget companies’ growing pains in 2026",
-        "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node",
-        "SpaceX made Future Ventures’ investors a lot of money. Now they want more."
+        "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node"
       ],
       "developments": [
+        {
+          "headline": "Bringing old OSes back to life on modern hardware",
+          "what_happened": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Liam Proven (2026-12-30). Bringing old OSes back to life on modern hardware. The Register.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633"
+          ],
+          "image": "https://image.theregister.com/?imageId=5318640&width=800",
+          "published_at": "2026-12-30T20:01:59+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
           "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
@@ -351,25 +369,7 @@
           "image": "https://techcrunch.com/wp-content/uploads/2026/12/Future-Ventures-team-e1798573854875.jpg?w=826",
           "published_at": "2026-12-29T19:44:30+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Why nuclear startups are supersizing their small modular reactors",
-          "what_happened": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Tim De Chant (2026-12-29). Why nuclear startups are supersizing their small modular reactors. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2024/10/GettyImages-531153042-e1729096517914.jpeg?resize=1200,660",
-          "published_at": "2026-12-29T16:17:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Dutch court bans Meta 'pervert glasses'",
@@ -398,13 +398,31 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
         "Forming planet WISPIT 2b shows moderately eccentric orbit",
         "'Hot-dust clock' reveals how quasar feedback shapes host galaxies",
         "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
-        "How life could survive Mars' harsh conditions",
-        "From Hubble to Roman to Webb, 2026 was the year of the space telescope"
+        "How life could survive Mars' harsh conditions"
       ],
       "developments": [
+        {
+          "headline": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
+          "what_happened": "As these 12 photos show, 2026 was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Samantha Mathewson (2026-12-30). Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/pv75rwN5NGxkasPgwDVAET-1920-80.png",
+          "published_at": "2026-12-30T16:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Forming planet WISPIT 2b shows moderately eccentric orbit",
           "what_happened": "Studying protoplanets, also called planetary embryos or \"baby\" planets, is essential for understanding how Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display characteristics similar to those thought to have existed in the early days of our solar system when our planets were forming and evolving. But how well can protoplanets be observed and studied, and what can they teach us about...",
@@ -514,24 +532,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force",
-          "what_happened": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is delayed to no earlier than Jan. 3, 2027.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Will Robinson-Smith (2026-12-29). Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force. Spaceflight Now.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
-          ],
-          "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229_USSF_494_Vertical.jpg",
-          "published_at": "2026-12-29T17:56:06+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -558,68 +558,69 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
-        "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-        "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing"
+        "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+        "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
+        "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack"
       ],
       "developments": [
         {
-          "headline": "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
-          "what_happened": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points this morning. A big part of the story is what the index doesn’t have - namely any meaningful exposure to the technology giants that have dominated global markets. While investors continue to fret about...",
+          "headline": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+          "what_happened": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Graeme Wearden (2026-12-30). Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live. The Guardian.",
+            "Citation: Léonie Chao-Fong (now); Maya Yang, Taz Ali and Emily Mackay (earlier) (2026-12-30). Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates"
+            "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
           ],
-          "image": "https://i.guim.co.uk/img/media/b6413c58a7eebac07ada6d5c0e094766d9840dfd/519_435_6025_4823/master/6025.jpg?width=700&quality=85&auto=format&fit=max&s=d56c25182f6486b1f8b58574eeddb399",
-          "published_at": "2026-12-30T14:48:38+00:00",
+          "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=7c2123730edfd552eb88c48b7292ab9a",
+          "published_at": "2026-12-30T20:52:23+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-          "what_happened": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake pig’s head draped in a keffiyeh. The fixture on Tuesday between the Jerusalem-based club Beitar, long notorious for its history of anti-Arab abuse, and Bnei Sakhnin, the most successful Israeli...",
+          "headline": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
+          "what_happened": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Come to a deal or...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Peter Beaumont Senior international correspondent (2026-12-30). Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match. The Guardian.",
+            "Citation: Ruaridh Nicoll in Havana (2026-12-30). ‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint"
+            "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out"
           ],
-          "image": "https://i.guim.co.uk/img/media/092af469d50f31af22fa3c2a49e848ba186c6306/859_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=06aea2590f380a6b6497127ffee9c154",
-          "published_at": "2026-12-30T14:36:14+00:00",
+          "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=700&quality=85&auto=format&fit=max&s=5f2fbbb554388a966d3b83f1d4af65ea",
+          "published_at": "2026-12-30T19:58:33+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
-          "what_happened": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded the alarm in response to flagged changes to copyright ahead of a suite of artificial intelligence reforms in the new year. Addressing a group of creatives in mid-December, the attorney general, Michelle Rowland, held an invite-only virtual briefing outlining the government’s approach to ensuring...",
+          "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+          "what_happened": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Tess Ikonomou (2026-12-30). Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing. The Guardian.",
+            "Citation: BBC News (2026-12-30). Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
+            "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
           ],
-          "image": "https://i.guim.co.uk/img/media/9c66d51d4817d14be86a4c2fbd2f88d86853da12/397_0_3968_3174/master/3968.jpg?width=700&quality=85&auto=format&fit=max&s=59002eebc97440a72e984f25b68ffcbc",
-          "published_at": "2026-12-30T14:00:25+00:00",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
+          "published_at": "2026-12-30T18:49:24+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
+        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     }
   }
