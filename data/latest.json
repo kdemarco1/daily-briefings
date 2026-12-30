@@ -1,19 +1,55 @@
 {
-  "generated_at": "2026-12-30T06:21:01.071043+00:00",
-  "window_start": "2026-12-29T06:21:01.071043+00:00",
-  "window_end": "2026-12-30T06:21:01.071043+00:00",
+  "generated_at": "2026-12-30T15:06:27.964990+00:00",
+  "window_start": "2026-12-29T15:06:27.964990+00:00",
+  "window_end": "2026-12-30T15:06:27.964990+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
+        "Slovakia confirms cyberattack on government systems",
+        "AI agents breached dozens of systems in Uzbekistan hacking campaign",
         "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
         "Red Hat Investigating Ansible Galaxy Hack",
-        "Red Hat takes Ansible Galaxy offline following security breach",
-        "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-        "Industrial Automation Giant Phoenix Contact Hit by Cyberattack"
+        "Red Hat takes Ansible Galaxy offline following security breach"
       ],
       "developments": [
+        {
+          "headline": "Slovakia confirms cyberattack on government systems",
+          "what_happened": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: The Record (2026-12-30). Slovakia confirms cyberattack on government systems.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://therecord.media/slovakia-cyberattack-government-office"
+          ],
+          "image": "https://cms.therecord.media/uploads/Slovakia_Government_Office_8ee0095352.jpg",
+          "published_at": "2026-12-30T13:15:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+          "what_happened": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: The Record (2026-12-30). AI agents breached dozens of systems in Uzbekistan hacking campaign.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
+          ],
+          "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_30_at_12_56_07_9b45739a12.png",
+          "published_at": "2026-12-30T13:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
           "what_happened": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
@@ -48,7 +84,7 @@
           "image": "https://www.securityweek.com/wp-content/uploads/2025/10/Red-Hat.jpeg",
           "published_at": "2026-12-29T13:00:19+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Red Hat takes Ansible Galaxy offline following security breach",
@@ -66,43 +102,7 @@
           "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/0_Red_Hat_Ansible.jpg",
           "published_at": "2026-12-29T12:28:42+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-          "what_happened": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Eduard Kovacs (2026-12-29). Citrix Cloud Service Hacked via Known Apache Vulnerability. SecurityWeek.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
-          ],
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/08/Citrix-vulnerability.jpeg",
-          "published_at": "2026-12-29T10:50:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-          "what_happened": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Eduard Kovacs (2026-12-29). Industrial Automation Giant Phoenix Contact Hit by Cyberattack. SecurityWeek.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
-          ],
-          "image": "https://www.securityweek.com/wp-content/uploads/2023/01/Cybersecurity_News-SecurityWeek.jpg",
-          "published_at": "2026-12-29T08:22:46+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -113,13 +113,85 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
-        "Jarvis",
-        "PlayStation has been training AI on your personal data for months",
-        "Hardening Neural Networks for Space",
-        "A better way to identify unknown molecules",
-        "A new model helps AI and humans team up effectively"
+        "Google’s Gemini AI code breach is being investigated by the FBI",
+        "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "Quoting Helen Toner",
+        "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "Jarvis"
       ],
       "developments": [
+        {
+          "headline": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "what_happened": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jess Weatherbed (2026-12-30). Google’s Gemini AI code breach is being investigated by the FBI. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-30T14:28:47+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "what_happened": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Elizabeth Lopatto (2026-12-30). Nvidia funded an explosion of AI companies — now it might leave them hanging. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-30T13:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Quoting Helen Toner",
+          "what_happened": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Simon Willison’s Weblog (2026-12-30). Quoting Helen Toner.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Practitioner blog",
+            "Selected for: Additional AI reporting"
+          ],
+          "sources": [
+            "https://simonwillison.net/2026/Dec/30/helen-toner/"
+          ],
+          "image": "",
+          "published_at": "2026-12-30T12:44:22+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "what_happened": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jess Weatherbed (2026-12-30). Google pulls yet another Pixel AI feature that it hyped at launch. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported AI model, product, or developer-tool release"
+          ],
+          "sources": [
+            "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+          ],
+          "image": "",
+          "published_at": "2026-12-30T11:00:48+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Jarvis",
           "what_happened": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
@@ -135,24 +207,6 @@
           ],
           "image": "",
           "published_at": "2026-12-30T01:28:11+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "PlayStation has been training AI on your personal data for months",
-          "what_happened": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Jess Weatherbed (2026-12-29). PlayStation has been training AI on your personal data for months. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-29T13:57:14+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -191,60 +245,6 @@
           "published_at": "2026-12-09T10:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "A new model helps AI and humans team up effectively",
-          "what_happened": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Adam Zewe | MIT News (2026-11-30). A new model helps AI and humans team up effectively. MIT News.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported AI research method and result"
-          ],
-          "sources": [
-            "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
-          ],
-          "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-CorrelationNeglect-01-press.jpg?itok=7qjtzhRm",
-          "published_at": "2026-11-30T05:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Higgsfield AI ships new video features in a day with GPT-6 Astra",
-          "what_happened": "With GPT-6 Astra, Higgsfield AI makes video ad creation easier for small businesses and brings new creative tools to market faster.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: OpenAI (2026-09-21). Higgsfield AI ships new video features in a day with GPT-6 Astra.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported AI model, product, or developer-tool release"
-          ],
-          "sources": [
-            "https://openai.com/index/higgsfield-from-prompt-to-production-with-astra"
-          ],
-          "image": "https://images.ctfassets.net/kftzwdyauwt9/4D04GB5N0oLOaA1hGfsiHK/9f8b975e33e375f56c536f2c915ed1c8/og.png?w=1600&h=900&fit=fill",
-          "published_at": "2026-09-21T12:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Daybreak models are now available on AWS",
-          "what_happened": "OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock to support enterprise security workflows.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: OpenAI (2026-08-11). Daybreak models are now available on AWS.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported AI model, product, or developer-tool release"
-          ],
-          "sources": [
-            "https://openai.com/index/daybreak-models-are-now-available-on-aws"
-          ],
-          "image": "https://images.ctfassets.net/kftzwdyauwt9/6RITuNETzGy8qYTRq0ePqm/e2efee656f610e90b2b2713625aa0de1/SEO.png?w=1600&h=900&fit=fill",
-          "published_at": "2026-08-11T10:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -256,13 +256,67 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+        "Airport departure board has lost the GPS plot",
+        "Customers paid the price for smart gadget companies’ growing pains in 2026",
         "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node",
-        "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-        "Why nuclear startups are supersizing their small modular reactors",
-        "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-        "A new app tries to redefine your relationship with phone calls"
+        "SpaceX made Future Ventures’ investors a lot of money. Now they want more."
       ],
       "developments": [
+        {
+          "headline": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Julie Bort (2026-12-30). The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+          "published_at": "2026-12-30T15:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Airport departure board has lost the GPS plot",
+          "what_happened": "Chrome wants Windows services while passengers just want to get away",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Richard Speed (2026-12-30). Airport departure board has lost the GPS plot. The Register.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595"
+          ],
+          "image": "https://image.theregister.com/?imageId=5318598&width=800",
+          "published_at": "2026-12-30T14:40:59+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+          "what_happened": "Op-ed: A fridge should keep food cold, even without the latest software.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Scharon Harding (2026-12-30). Customers paid the price for smart gadget companies’ growing pains in 2026. Ars Technica.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
+          ],
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
+          "published_at": "2026-12-30T13:00:27+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node",
           "what_happened": "We found the Microsoft Azure HDv2 hardware on display and wanted to give you a quick look at the new AMD EPYC 9006 node The post Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node appeared first on ServeTheHome .",
@@ -318,76 +372,22 @@
           "coverage": "fresh"
         },
         {
-          "headline": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "headline": "Dutch court bans Meta 'pervert glasses'",
+          "what_happened": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Julie Bort (2026-12-29). The 18 top logistics and industrial startups from Disrupt Startup Battlefield. TechCrunch.",
+            "Citation: Tobias Mann (2026-12-24). Dutch court bans Meta 'pervert glasses'. The Register.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
+            "Selected for: Reported court, regulatory, or enforcement action"
           ],
           "sources": [
-            "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/"
+            "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437"
           ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-          "published_at": "2026-12-29T16:00:00+00:00",
+          "image": "https://image.theregister.com/?imageId=5284570&width=800",
+          "published_at": "2026-12-24T19:46:48+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "A new app tries to redefine your relationship with phone calls",
-          "what_happened": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Allison Johnson (2026-12-29). A new app tries to redefine your relationship with phone calls. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-29T14:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "A guide to Congress’ big plans for Big Tech",
-          "what_happened": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Lauren Feiner (2026-12-29). A guide to Congress’ big plans for Big Tech. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-29T13:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Four predictions for cybersecurity in 2027",
-          "what_happened": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Matthew King (2026-12-29). Four predictions for cybersecurity in 2027. MIT Technology Review.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
-          ],
-          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=1200,600",
-          "published_at": "2026-12-29T10:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -398,46 +398,100 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
-        "Astronomers just doubled the number of known transiting exocomet systems",
-        "Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit",
-        "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-        "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force",
-        "How solar radiation affects the Earth's upper atmosphere and satellite movement"
+        "Forming planet WISPIT 2b shows moderately eccentric orbit",
+        "'Hot-dust clock' reveals how quasar feedback shapes host galaxies",
+        "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
+        "How life could survive Mars' harsh conditions",
+        "From Hubble to Roman to Webb, 2026 was the year of the space telescope"
       ],
       "developments": [
         {
-          "headline": "Astronomers just doubled the number of known transiting exocomet systems",
-          "what_happened": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we've been able to detect them around other stars.",
+          "headline": "Forming planet WISPIT 2b shows moderately eccentric orbit",
+          "what_happened": "Studying protoplanets, also called planetary embryos or \"baby\" planets, is essential for understanding how Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display characteristics similar to those thought to have existed in the early days of our solar system when our planets were forming and evolving. But how well can protoplanets be observed and studied, and what can they teach us about...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Phys.org (2026-12-30). Astronomers just doubled the number of known transiting exocomet systems.",
+            "Citation: Phys.org (2026-12-30). Forming planet WISPIT 2b shows moderately eccentric orbit.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
           ],
           "sources": [
-            "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html"
+            "https://phys.org/news/2026-12-planet-wispit-2b-moderately-eccentric.html"
           ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artists-depiction-of-e.jpg",
-          "published_at": "2026-12-30T03:20:01+00:00",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/wispit-2b.jpg",
+          "published_at": "2026-12-30T13:40:04+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit",
-          "what_happened": "Studying protoplanets, also called planetary embryos or “baby” planets, is essential for understanding how the Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display similar characteristics hypothesized to have existed in the early days of our solar system when our planets were forming and evolving. But how well can protoplanets be observed and studied and what can they teach us about planetary...",
+          "headline": "'Hot-dust clock' reveals how quasar feedback shapes host galaxies",
+          "what_happened": "Researchers have proposed a \"hot-dust clock\" to arrange luminous quasars by evolutionary stage. Using this evolutionary sequence, the researchers traced the long-term evolution of star formation rates in host galaxies and the extent to which dust dims light from star-forming regions, a process known as dust attenuation.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Laurence Tognetti, MSc, Laurence Tognetti, MSc (https://www.universetoday.com/authors/laurencetognetti) (2026-12-30). Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit. Universe Today.",
+            "Citation: Phys.org (2026-12-30). 'Hot-dust clock' reveals how quasar feedback shapes host galaxies.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
           ],
           "sources": [
-            "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit"
+            "https://phys.org/news/2026-12-hot-clock-reveals-quasar-feedback.html"
           ],
-          "image": "https://www.universetoday.com/article_images/VLT_images_of_two_planets_forming_around_the_young_star_WISPIT_2_eso2604a_20261230_030928.jpg",
-          "published_at": "2026-12-30T03:13:58+00:00",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/who-put-out-the-fire-i.jpg",
+          "published_at": "2026-12-30T13:40:02+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
+          "what_happened": "Traveling to Mars is hard on human bodies. Outside of Earth’s protective magnetosphere, astronauts are constantly subjected to solar storms and galactic cosmic rays that can tear apart their tissue in a way that looks remarkably similar to faster aging. So, NASA is planning on testing a medical solution that sounds like it’s straight out of science fiction—repairing the cells of radiation-damaged astronauts by giving them new, healthy mitochondria.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-30). NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/nasa-wants-to-swap-out-astronauts-cellular-batteries-to-survive-mars"
+          ],
+          "image": "https://www.universetoday.com/article_images/niac-2026-phase2-hinshaw_20261230_133127.webp",
+          "published_at": "2026-12-30T13:32:35+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "How life could survive Mars' harsh conditions",
+          "what_happened": "Recent Mars missions have detected organic compounds that raise the possibility of past or even present life on the red planet, although their biological origin remains unconfirmed. A perspective published in PNAS Nexus explores five adaptation strategies by which life could persist under the harsh conditions on Mars.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Phys.org (2026-12-30). How life could survive Mars' harsh conditions.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html"
+          ],
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hypolith.jpg",
+          "published_at": "2026-12-30T12:00:08+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
+          "what_happened": "The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Elizabeth Howell (2026-12-30). From Hubble to Roman to Webb, 2026 was the year of the space telescope. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/uJDeX7VWjJjQFRq93rDqFd-1920-80.png",
+          "published_at": "2026-12-30T11:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -478,60 +532,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
-          "what_happened": "Using routine satellite navigation data to investigate the changes in the Earth's upper atmosphere is a promising approach to improve space-weather monitoring, report researchers from Science Tokyo. The team analyzed GNSS measurements from the NinjaSat CubeSat, an ultrasmall satellite, to reveal distinct thermospheric responses to solar extreme ultraviolet radiation and extreme geomagnetic storms.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Phys.org (2026-12-29). How solar radiation affects the Earth's upper atmosphere and satellite movement.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html"
-          ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/exploring-how-solar-ra.jpg",
-          "published_at": "2026-12-29T15:00:06+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts",
-          "what_happened": "We’re beginning to ramp up the human exploration component of our move out into the wider solar system. But there are plenty of unmapped hazards that stand in the way of crewed missions on both the Moon and Mars. To map those out, and protect the lives of the astronauts, NASA plans to send robot scouts first, and a presentation by Shaun Ryan, a system safety engineer at NASA’s Jet Propulsion Laboratory (JPL), outlined two mission concepts to do just that—Moonfall (for the Moon) and Skyfall (for Mars).",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-29). NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/nasas-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts"
-          ],
-          "image": "https://www.universetoday.com/article_images/Skyfall_-_2_20261229_133900.jpg",
-          "published_at": "2026-12-29T13:39:01+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Alien rings could be brighter than their own planets",
-          "what_happened": "NASA's Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, particularly the search for exoplanet biosignatures, are providing researchers with a plethora of scientific opportunities. These include using HWO to identify exomoons and exorings, as discussed in two studies published in July 2024 and May 2026, titled \"Exomoons and Exorings with the Habitable Worlds Observatory. I. On the Detection of Earth–Moon Analog Shadows and Eclipses\" and...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Phys.org (2026-12-29). Alien rings could be brighter than their own planets.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://phys.org/news/2026-12-alien-brighter-planets.html"
-          ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artists-illustration-d.jpg",
-          "published_at": "2026-12-29T13:00:06+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -558,69 +558,68 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-        "US isolated as UN security council members condemn attack on Cuba",
-        "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve"
+        "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
+        "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+        "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing"
       ],
       "developments": [
         {
-          "headline": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-          "what_happened": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+          "headline": "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
+          "what_happened": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points this morning. A big part of the story is what the index doesn’t have - namely any meaningful exposure to the technology giants that have dominated global markets. While investors continue to fret about...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: BBC News (2026-12-30). Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN.",
+            "Citation: Graeme Wearden (2026-12-30). Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+            "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates"
           ],
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
-          "published_at": "2026-12-30T06:20:15+00:00",
+          "image": "https://i.guim.co.uk/img/media/b6413c58a7eebac07ada6d5c0e094766d9840dfd/519_435_6025_4823/master/6025.jpg?width=700&quality=85&auto=format&fit=max&s=d56c25182f6486b1f8b58574eeddb399",
+          "published_at": "2026-12-30T14:48:38+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "US isolated as UN security council members condemn attack on Cuba",
-          "what_happened": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the...",
+          "headline": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+          "what_happened": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake pig’s head draped in a keffiyeh. The fixture on Tuesday between the Jerusalem-based club Beitar, long notorious for its history of anti-Arab abuse, and Bnei Sakhnin, the most successful Israeli...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Rory Carroll and Ariana Baio (2026-12-30). US isolated as UN security council members condemn attack on Cuba. The Guardian.",
+            "Citation: Peter Beaumont Senior international correspondent (2026-12-30). Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+            "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint"
           ],
-          "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=1095eabedfb74402ed92d40466fa997b",
-          "published_at": "2026-12-30T06:05:02+00:00",
+          "image": "https://i.guim.co.uk/img/media/092af469d50f31af22fa3c2a49e848ba186c6306/859_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=06aea2590f380a6b6497127ffee9c154",
+          "published_at": "2026-12-30T14:36:14+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-          "what_happened": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast are bracing for severe storms, driven by hot and humid air, that is providing “ample energy needed for thunderstorms”. A cool change arrived in Sydney’s CBD about midday on Wednesday after temperatures had soared into the 30s. In far northern New South Wales, temperatures topped 40C, while they reached...",
+          "headline": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+          "what_happened": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded the alarm in response to flagged changes to copyright ahead of a suite of artificial intelligence reforms in the new year. Addressing a group of creatives in mid-December, the attorney general, Michelle Rowland, held an invite-only virtual briefing outlining the government’s approach to ensuring...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Petra Stock and Achol Arok (2026-12-30). Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve. The Guardian.",
+            "Citation: Tess Ikonomou (2026-12-30). Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve"
+            "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
           ],
-          "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=6a13708561f802fa8cde5670cd4fd544",
-          "published_at": "2026-12-30T04:36:50+00:00",
+          "image": "https://i.guim.co.uk/img/media/9c66d51d4817d14be86a4c2fbd2f88d86853da12/397_0_3968_3174/master/3968.jpg?width=700&quality=85&auto=format&fit=max&s=59002eebc97440a72e984f25b68ffcbc",
+          "published_at": "2026-12-30T14:00:25+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
-        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
     }
   }
