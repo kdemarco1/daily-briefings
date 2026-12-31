@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T21:21:33.480209+00:00",
-  "window_start": "2026-12-29T21:21:33.480209+00:00",
-  "window_end": "2026-12-30T21:21:33.480209+00:00",
+  "generated_at": "2026-12-31T02:41:00.731698+00:00",
+  "window_start": "2026-12-30T02:41:00.731698+00:00",
+  "window_end": "2026-12-31T02:41:00.731698+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
         "Slovakia confirms cyberattack on government systems",
-        "AI agents breached dozens of systems in Uzbekistan hacking campaign",
         "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
         "Red Hat Investigating Ansible Galaxy Hack",
-        "Red Hat takes Ansible Galaxy offline following security breach"
+        "Red Hat takes Ansible Galaxy offline following security breach",
+        "Citrix Cloud Service Hacked via Known Apache Vulnerability"
       ],
       "developments": [
         {
@@ -29,24 +29,6 @@
           ],
           "image": "https://cms.therecord.media/uploads/Slovakia_Government_Office_8ee0095352.jpg",
           "published_at": "2026-12-30T13:15:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-          "what_happened": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: The Record (2026-12-30). AI agents breached dozens of systems in Uzbekistan hacking campaign.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
-          ],
-          "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_30_at_12_56_07_9b45739a12.png",
-          "published_at": "2026-12-30T13:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -103,6 +85,24 @@
           "published_at": "2026-12-29T12:28:42+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+          "what_happened": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Eduard Kovacs (2026-12-29). Citrix Cloud Service Hacked via Known Apache Vulnerability. SecurityWeek.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+          ],
+          "image": "https://www.securityweek.com/wp-content/uploads/2026/08/Citrix-vulnerability.jpeg",
+          "published_at": "2026-12-29T10:50:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -117,7 +117,7 @@
         "Nvidia funded an explosion of AI companies — now it might leave them hanging",
         "Quoting Helen Toner",
         "Google pulls yet another Pixel AI feature that it hyped at launch",
-        "Jarvis"
+        "Hardening Neural Networks for Space"
       ],
       "developments": [
         {
@@ -193,24 +193,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Jarvis",
-          "what_happened": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-30). Jarvis.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/30/jarvis/"
-          ],
-          "image": "",
-          "published_at": "2026-12-30T01:28:11+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Hardening Neural Networks for Space",
           "what_happened": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -245,11 +227,28 @@
           "published_at": "2026-12-09T10:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "A new model helps AI and humans team up effectively",
+          "what_happened": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Adam Zewe | MIT News (2026-11-30). A new model helps AI and humans team up effectively. MIT News.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported AI research method and result"
+          ],
+          "sources": [
+            "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+          ],
+          "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-CorrelationNeglect-01-press.jpg?itok=7qjtzhRm",
+          "published_at": "2026-11-30T05:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
     },
     "technology": {
@@ -514,24 +513,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-          "what_happened": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Chris Bergin (2026-12-29). SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space. NASASpaceflight.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/"
-          ],
-          "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-29-22-37-42-469.jpg",
-          "published_at": "2026-12-29T22:41:56+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -548,9 +529,28 @@
           "published_at": "2026-12-18T11:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "Gas found in youngest \"dead\" galaxy deepens cosmic mystery",
+          "what_happened": "Astronomers have discovered that a galaxy that shut down when the Universe was still young had plenty to keep it going. Using the Atacama Large Millimeter/submillimeter Array (ALMA), the team found a large reservoir of gas in this galaxy. The gas provides the raw material needed to form new stars, yet this galaxy is \"dead\" — it is creating no new stars. The finding raises questions about what causes galaxies to shut down so soon after being formed.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-12-10). Gas found in youngest \"dead\" galaxy deepens cosmic mystery.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2615/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2615a.jpg",
+          "published_at": "2026-12-10T08:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
+        "nasa.gov: ValueError: NASA: HTTPError: HTTP Error 429: Too Many Requests",
         "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden"
       ]
     },
@@ -558,69 +558,68 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
-        "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
-        "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack"
+        "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+        "UK study finds Black and Asian women much less likely to have successful IVF",
+        "Fed officials see further rate hikes amid US inflation concern, minutes show"
       ],
       "developments": [
         {
-          "headline": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
-          "what_happened": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come the opportunity to make a good living in his homeland...",
+          "headline": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+          "what_happened": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter Valley has been charged with murder by police. Emergency services were called to High Street in Greta at about 11pm on Wednesday after a 28-year-old man was critically injured. The motorcyclist was treated by paramedics but died at the...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Léonie Chao-Fong (now); Maya Yang, Taz Ali and Emily Mackay (earlier) (2026-12-30). Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’. The Guardian.",
+            "Citation: Cait Kelly (2026-12-31). Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+            "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb"
           ],
-          "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=7c2123730edfd552eb88c48b7292ab9a",
-          "published_at": "2026-12-30T20:52:23+00:00",
+          "image": "https://i.guim.co.uk/img/media/0dd8d500bb82d23f4f62b813daf1d506d5751ec9/335_0_2155_1724/master/2155.jpg?width=700&quality=85&auto=format&fit=max&s=2084820b1b2928f3123a46dec5c7b796",
+          "published_at": "2026-12-31T01:31:06+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
-          "what_happened": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washington suggested it was not a long conversation, but a sharp message was given. “Come to a deal or...",
+          "headline": "UK study finds Black and Asian women much less likely to have successful IVF",
+          "what_happened": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind. In the UK, births via IVF have increased in recent years, with about one in 32 births now the result of the treatment. Yet women from ethnic minority backgrounds still face substantially lower success rates. Continue reading...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Ruaridh Nicoll in Havana (2026-12-30). ‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out. The Guardian.",
+            "Citation: Tobi Thomas Health and inequalities correspondent (2026-12-30). UK study finds Black and Asian women much less likely to have successful IVF. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out"
+            "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study"
           ],
-          "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=700&quality=85&auto=format&fit=max&s=5f2fbbb554388a966d3b83f1d4af65ea",
-          "published_at": "2026-12-30T19:58:33+00:00",
+          "image": "https://i.guim.co.uk/img/media/171752763d9dea4a49e357b1b4cb457ab558112d/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=e4a366fcf68b25c5679f61ee981feb52",
+          "published_at": "2026-12-30T23:44:12+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-          "what_happened": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+          "headline": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+          "what_happened": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session. The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: BBC News (2026-12-30). Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack.",
+            "Citation: Reuters (2026-12-30). Fed officials see further rate hikes amid US inflation concern, minutes show. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+            "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
           ],
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
-          "published_at": "2026-12-30T18:49:24+00:00",
+          "image": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=700&quality=85&auto=format&fit=max&s=e8d3554c1b7566432efe2120cee99f1a",
+          "published_at": "2026-12-30T21:20:02+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
-        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
     }
   }
