@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-31T02:41:00.731698+00:00",
-  "window_start": "2026-12-30T02:41:00.731698+00:00",
-  "window_end": "2026-12-31T02:41:00.731698+00:00",
+  "generated_at": "2026-12-31T10:50:46.915735+00:00",
+  "window_start": "2026-12-30T10:50:46.915735+00:00",
+  "window_end": "2026-12-31T10:50:46.915735+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
-        "Slovakia confirms cyberattack on government systems",
+        "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
         "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-        "Red Hat Investigating Ansible Galaxy Hack",
         "Red Hat takes Ansible Galaxy offline following security breach",
-        "Citrix Cloud Service Hacked via Known Apache Vulnerability"
+        "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "CISA Adds Three Known Exploited Vulnerabilities to Catalog"
       ],
       "developments": [
         {
-          "headline": "Slovakia confirms cyberattack on government systems",
-          "what_happened": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+          "headline": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+          "what_happened": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: The Record (2026-12-30). Slovakia confirms cyberattack on government systems.",
+            "Citation: SecurityWeek News (2026-12-31). In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor. SecurityWeek.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Reported cyber incident, disclosure, or response"
           ],
           "sources": [
-            "https://therecord.media/slovakia-cyberattack-government-office"
+            "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"
           ],
-          "image": "https://cms.therecord.media/uploads/Slovakia_Government_Office_8ee0095352.jpg",
-          "published_at": "2026-12-30T13:15:00+00:00",
+          "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
+          "published_at": "2026-12-31T10:47:21+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -51,24 +51,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Red Hat Investigating Ansible Galaxy Hack",
-          "what_happened": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Eduard Kovacs (2026-12-29). Red Hat Investigating Ansible Galaxy Hack. SecurityWeek.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
-          ],
-          "image": "https://www.securityweek.com/wp-content/uploads/2025/10/Red-Hat.jpeg",
-          "published_at": "2026-12-29T13:00:19+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
           "headline": "Red Hat takes Ansible Galaxy offline following security breach",
           "what_happened": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -87,20 +69,38 @@
           "coverage": "earlier"
         },
         {
-          "headline": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-          "what_happened": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+          "headline": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "what_happened": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Eduard Kovacs (2026-12-29). Citrix Cloud Service Hacked via Known Apache Vulnerability. SecurityWeek.",
+            "Citation: CISA (2026-12-29). CISA Adds Four Known Exploited Vulnerabilities to Catalog. CISA.",
             "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
+            "Source type: Official security source",
+            "Selected for: CVE with reported active exploitation"
           ],
           "sources": [
-            "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+            "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
           ],
-          "image": "https://www.securityweek.com/wp-content/uploads/2026/08/Citrix-vulnerability.jpeg",
-          "published_at": "2026-12-29T10:50:00+00:00",
+          "image": "",
+          "published_at": "2026-12-29T12:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "what_happened": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: CISA (2026-12-28). CISA Adds Three Known Exploited Vulnerabilities to Catalog. CISA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Official security source",
+            "Selected for: CVE with reported active exploitation"
+          ],
+          "sources": [
+            "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+          ],
+          "image": "",
+          "published_at": "2026-12-28T12:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         }
@@ -248,20 +248,39 @@
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     },
     "technology": {
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
         "Bringing old OSes back to life on modern hardware",
         "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
         "Airport departure board has lost the GPS plot",
-        "Customers paid the price for smart gadget companies’ growing pains in 2026",
-        "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node"
+        "Customers paid the price for smart gadget companies’ growing pains in 2026"
       ],
       "developments": [
+        {
+          "headline": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+          "what_happened": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Paul Kunert (2026-12-31). Airbus wings it to French cloud, but leaves plenty of baggage at AWS. The Register.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442"
+          ],
+          "image": "https://image.theregister.com/?imageId=5316470&width=800",
+          "published_at": "2026-12-31T09:15:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Bringing old OSes back to life on modern hardware",
           "what_happened": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
@@ -349,24 +368,6 @@
           ],
           "image": "https://www.servethehome.com/wp-content/uploads/2026/12/Microsoft-SC26-Chicago-Azure-HDv2-11.jpg",
           "published_at": "2026-12-30T04:56:35+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-          "what_happened": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Connie Loizos (2026-12-29). SpaceX made Future Ventures’ investors a lot of money. Now they want more. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Future-Ventures-team-e1798573854875.jpg?w=826",
-          "published_at": "2026-12-29T19:44:30+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
         },
@@ -550,7 +551,6 @@
         }
       ],
       "feed_errors": [
-        "nasa.gov: ValueError: NASA: HTTPError: HTTP Error 429: Too Many Requests",
         "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden"
       ]
     },
@@ -558,68 +558,69 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-        "UK study finds Black and Asian women much less likely to have successful IVF",
-        "Fed officials see further rate hikes amid US inflation concern, minutes show"
+        "Households warned energy bills will not drop much in April due to cost of grid upgrades",
+        "After 30 years, is the ANC’s domination of South African politics fading?",
+        "Greek cabinet ministers barred from testifying in Predator spyware trial"
       ],
       "developments": [
         {
-          "headline": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-          "what_happened": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta on Wednesday night Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter Valley has been charged with murder by police. Emergency services were called to High Street in Greta at about 11pm on Wednesday after a 28-year-old man was critically injured. The motorcyclist was treated by paramedics but died at the...",
+          "headline": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
+          "what_happened": "Consultancy says millions in Great Britain facing steeper rises from 1 January may only see 1% fall in spring Business live – latest updates Millions of people who are already bracing for a steep rise in energy costs from New Year’s Day have been warned not to bank on significant relief at the next price cap review in the spring because of the cost of upgrading Great Britain’s energy grid. Gas and electricity prices will rise by 26% from 1 January, after the steepest increase in wholesale prices since the...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Cait Kelly (2026-12-31). Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW. The Guardian.",
+            "Citation: Rob Davies (2026-12-31). Households warned energy bills will not drop much in April due to cost of grid upgrades. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb"
+            "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades"
           ],
-          "image": "https://i.guim.co.uk/img/media/0dd8d500bb82d23f4f62b813daf1d506d5751ec9/335_0_2155_1724/master/2155.jpg?width=700&quality=85&auto=format&fit=max&s=2084820b1b2928f3123a46dec5c7b796",
-          "published_at": "2026-12-31T01:31:06+00:00",
+          "image": "https://i.guim.co.uk/img/media/bf895d419b661bb8e452da929fdd018e71fffbe0/1248_526_6163_4931/master/6163.jpg?width=700&quality=85&auto=format&fit=max&s=544ce3d8ae64487a6d9636ef30c190d1",
+          "published_at": "2026-12-31T09:14:13+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "UK study finds Black and Asian women much less likely to have successful IVF",
-          "what_happened": "Exclusive: Disparities in live birth rates persist even after accounting for age, BMI and socioeconomic status Black and Asian women are significantly less likely to have successful IVF treatment resulting in a baby, according to the most comprehensive study of its kind. In the UK, births via IVF have increased in recent years, with about one in 32 births now the result of the treatment. Yet women from ethnic minority backgrounds still face substantially lower success rates. Continue reading...",
+          "headline": "After 30 years, is the ANC’s domination of South African politics fading?",
+          "what_happened": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes around. Voters across the country were fed up with the dire state of their municipalities , from...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Tobi Thomas Health and inequalities correspondent (2026-12-30). UK study finds Black and Asian women much less likely to have successful IVF. The Guardian.",
+            "Citation: Rachel Savage in Johannesburg (2026-12-31). After 30 years, is the ANC’s domination of South African politics fading?. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study"
+            "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading"
           ],
-          "image": "https://i.guim.co.uk/img/media/171752763d9dea4a49e357b1b4cb457ab558112d/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=e4a366fcf68b25c5679f61ee981feb52",
-          "published_at": "2026-12-30T23:44:12+00:00",
+          "image": "https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=6c6ba09829cecee726ed059e41b9859c",
+          "published_at": "2026-12-31T06:00:44+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-          "what_happened": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session. The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its...",
+          "headline": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+          "what_happened": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary elections. Ministers were due to give evidence from 15 January, but the government barred their testimony on Wednesday, citing 1976, 1985 and 2019 laws against disclosing information potentially...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Reuters (2026-12-30). Fed officials see further rate hikes amid US inflation concern, minutes show. The Guardian.",
+            "Citation: Jon Henley (2026-12-31). Greek cabinet ministers barred from testifying in Predator spyware trial. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+            "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance"
           ],
-          "image": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=700&quality=85&auto=format&fit=max&s=e8d3554c1b7566432efe2120cee99f1a",
-          "published_at": "2026-12-30T21:20:02+00:00",
+          "image": "https://i.guim.co.uk/img/media/08811976d751965d867860adadbe0e04e1787078/461_0_3768_3016/master/3768.jpg?width=700&quality=85&auto=format&fit=max&s=233493093c84846fd6a3d3ff67248211",
+          "published_at": "2026-12-31T06:00:43+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
+        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     }
   }
