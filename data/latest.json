@@ -1,19 +1,91 @@
 {
-  "generated_at": "2026-12-31T10:50:46.915735+00:00",
-  "window_start": "2026-12-30T10:50:46.915735+00:00",
-  "window_end": "2026-12-31T10:50:46.915735+00:00",
+  "generated_at": "2026-12-31T18:43:36.856131+00:00",
+  "window_start": "2026-12-30T18:43:36.856131+00:00",
+  "window_end": "2026-12-31T18:43:36.856131+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
       "status": "published",
       "summary": [
-        "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
-        "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-        "Red Hat takes Ansible Galaxy offline following security breach",
-        "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-        "CISA Adds Three Known Exploited Vulnerabilities to Catalog"
+        "Vail Resorts data breach exposed personal info of 8.9 million guests",
+        "Zoho confirms data breach after hackers compromise employee accounts",
+        "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+        "CISA Adds One Known Exploited Vulnerability to Catalog",
+        "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor"
       ],
       "developments": [
+        {
+          "headline": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+          "what_happened": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Bill Toulas (2026-12-31). Vail Resorts data breach exposed personal info of 8.9 million guests. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+          ],
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/ski.jpg",
+          "published_at": "2026-12-31T15:49:47+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Zoho confirms data breach after hackers compromise employee accounts",
+          "what_happened": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Bill Toulas (2026-12-31). Zoho confirms data breach after hackers compromise employee accounts. BleepingComputer.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+          ],
+          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/zoho.jpg",
+          "published_at": "2026-12-31T14:45:30+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+          "what_happened": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: The Record (2026-12-31). Spanish soccer federation hit by cyberattack ahead of winter transfer window.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported cyber incident, disclosure, or response"
+          ],
+          "sources": [
+            "https://therecord.media/spain-football-rfef-cyberattack"
+          ],
+          "image": "https://cms.therecord.media/uploads/Spain_WC_557cb184e2.jpg",
+          "published_at": "2026-12-31T13:15:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "what_happened": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: CISA (2026-12-31). CISA Adds One Known Exploited Vulnerability to Catalog. CISA.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Official security source",
+            "Selected for: CVE with reported active exploitation"
+          ],
+          "sources": [
+            "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+          ],
+          "image": "",
+          "published_at": "2026-12-31T12:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
           "what_happened": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
@@ -31,78 +103,6 @@
           "published_at": "2026-12-31T10:47:21+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
-        },
-        {
-          "headline": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-          "what_happened": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: CISA (2026-12-30). CISA Adds Eight Known Exploited Vulnerabilities to Catalog. CISA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Official security source",
-            "Selected for: CVE with reported active exploitation"
-          ],
-          "sources": [
-            "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
-          ],
-          "image": "",
-          "published_at": "2026-12-30T12:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Red Hat takes Ansible Galaxy offline following security breach",
-          "what_happened": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sergiu Gatlan (2026-12-29). Red Hat takes Ansible Galaxy offline following security breach. BleepingComputer.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported cyber incident, disclosure, or response"
-          ],
-          "sources": [
-            "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
-          ],
-          "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/0_Red_Hat_Ansible.jpg",
-          "published_at": "2026-12-29T12:28:42+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "what_happened": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: CISA (2026-12-29). CISA Adds Four Known Exploited Vulnerabilities to Catalog. CISA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Official security source",
-            "Selected for: CVE with reported active exploitation"
-          ],
-          "sources": [
-            "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-          ],
-          "image": "",
-          "published_at": "2026-12-29T12:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "what_happened": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: CISA (2026-12-28). CISA Adds Three Known Exploited Vulnerabilities to Catalog. CISA.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Official security source",
-            "Selected for: CVE with reported active exploitation"
-          ],
-          "sources": [
-            "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-          ],
-          "image": "",
-          "published_at": "2026-12-28T12:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -114,10 +114,10 @@
       "status": "published",
       "summary": [
         "Google’s Gemini AI code breach is being investigated by the FBI",
-        "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-        "Quoting Helen Toner",
-        "Google pulls yet another Pixel AI feature that it hyped at launch",
-        "Hardening Neural Networks for Space"
+        "Hardening Neural Networks for Space",
+        "A better way to identify unknown molecules",
+        "A new model helps AI and humans team up effectively",
+        "Higgsfield AI ships new video features in a day with GPT-6 Astra"
       ],
       "developments": [
         {
@@ -136,61 +136,7 @@
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
           "published_at": "2026-12-30T14:28:47+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-          "what_happened": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Elizabeth Lopatto (2026-12-30). Nvidia funded an explosion of AI companies — now it might leave them hanging. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-30T13:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Quoting Helen Toner",
-          "what_happened": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-30). Quoting Helen Toner.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Practitioner blog",
-            "Selected for: Additional AI reporting"
-          ],
-          "sources": [
-            "https://simonwillison.net/2026/Dec/30/helen-toner/"
-          ],
-          "image": "",
-          "published_at": "2026-12-30T12:44:22+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
-          "what_happened": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Jess Weatherbed (2026-12-30). Google pulls yet another Pixel AI feature that it hyped at launch. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported AI model, product, or developer-tool release"
-          ],
-          "sources": [
-            "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
-          ],
-          "image": "",
-          "published_at": "2026-12-30T11:00:48+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Hardening Neural Networks for Space",
@@ -245,24 +191,185 @@
           "published_at": "2026-11-30T05:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "Higgsfield AI ships new video features in a day with GPT-6 Astra",
+          "what_happened": "With GPT-6 Astra, Higgsfield AI makes video ad creation easier for small businesses and brings new creative tools to market faster.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: OpenAI (2026-09-21). Higgsfield AI ships new video features in a day with GPT-6 Astra.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported AI model, product, or developer-tool release"
+          ],
+          "sources": [
+            "https://openai.com/index/higgsfield-from-prompt-to-production-with-astra"
+          ],
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/4D04GB5N0oLOaA1hGfsiHK/9f8b975e33e375f56c536f2c915ed1c8/og.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-09-21T12:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Daybreak models are now available on AWS",
+          "what_happened": "OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock to support enterprise security workflows.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: OpenAI (2026-08-11). Daybreak models are now available on AWS.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported AI model, product, or developer-tool release"
+          ],
+          "sources": [
+            "https://openai.com/index/daybreak-models-are-now-available-on-aws"
+          ],
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/6RITuNETzGy8qYTRq0ePqm/e2efee656f610e90b2b2713625aa0de1/SEO.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-08-11T10:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Predicting model behavior before release by simulating deployment",
+          "what_happened": "OpenAI introduces Deployment Simulation, a method to predict AI model behavior before deployment using real conversation data to improve safety and evaluation accuracy.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: OpenAI (2026-06-16). Predicting model behavior before release by simulating deployment.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported AI model, product, or developer-tool release"
+          ],
+          "sources": [
+            "https://openai.com/index/deployment-simulation"
+          ],
+          "image": "https://images.ctfassets.net/kftzwdyauwt9/4nRyRNS5bPvePGSTz5xlQE/ea4b18c80061d14d480d6a20d57a14eb/SEO_Card.png?w=1600&h=900&fit=fill",
+          "published_at": "2026-06-16T00:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
       ]
     },
     "technology": {
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
-        "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
-        "Bringing old OSes back to life on modern hardware",
-        "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-        "Airport departure board has lost the GPS plot",
-        "Customers paid the price for smart gadget companies’ growing pains in 2026"
+        "The next wave of fusion power startups promise to do it cheaper and faster",
+        "Nearly 190 new unicorns were minted in 2026 — here they are",
+        "Ladybird browser flies onto Windows",
+        "2026: a year in art on The Verge",
+        "2026’s biggest power play"
       ],
       "developments": [
+        {
+          "headline": "The next wave of fusion power startups promise to do it cheaper and faster",
+          "what_happened": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Tim De Chant (2026-12-31). The next wave of fusion power startups promise to do it cheaper and faster. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2022/12/GettyImages-1092180978.jpg?resize=1200,850",
+          "published_at": "2026-12-31T16:10:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "what_happened": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Jagmeet Singh (2026-12-31). Nearly 190 new unicorns were minted in 2026 — here they are. TechCrunch.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+          ],
+          "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-1158546750-e1738235238998.jpg?resize=1200,801",
+          "published_at": "2026-12-31T16:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Ladybird browser flies onto Windows",
+          "what_happened": "Indie browser hits alpha status and is an alternative to the status quo",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Richard Speed (2026-12-31). Ladybird browser flies onto Windows. The Register.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719"
+          ],
+          "image": "https://image.theregister.com/?imageId=5318735&width=800",
+          "published_at": "2026-12-31T14:09:47+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "2026: a year in art on The Verge",
+          "what_happened": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Verge Staff (2026-12-31). 2026: a year in art on The Verge. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/tech/1063368/art-2026-best"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-31T13:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "2026’s biggest power play",
+          "what_happened": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Justine Calma (2026-12-31). 2026’s biggest power play. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+          ],
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "published_at": "2026-12-31T12:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Microsoft Windows woefully behind the times at keeping time",
+          "what_happened": "Microsoft serves single-source timekeeping to over a billion devices like it was 1992",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Joab Jackson (2026-12-31). Microsoft Windows woefully behind the times at keeping time. The Register.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847"
+          ],
+          "image": "https://image.theregister.com/?imageId=5313873&width=800",
+          "published_at": "2026-12-31T11:33:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
           "what_happened": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028",
@@ -280,114 +387,6 @@
           "published_at": "2026-12-31T09:15:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
-        },
-        {
-          "headline": "Bringing old OSes back to life on modern hardware",
-          "what_happened": "Mac OS 9 in the browser or Windows 98 on Apple silicon or Linux – why not?",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Liam Proven (2026-12-30). Bringing old OSes back to life on modern hardware. The Register.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633"
-          ],
-          "image": "https://image.theregister.com/?imageId=5318640&width=800",
-          "published_at": "2026-12-30T20:01:59+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-          "what_happened": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Julie Bort (2026-12-30). The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield. TechCrunch.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
-          ],
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-          "published_at": "2026-12-30T15:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Airport departure board has lost the GPS plot",
-          "what_happened": "Chrome wants Windows services while passengers just want to get away",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Richard Speed (2026-12-30). Airport departure board has lost the GPS plot. The Register.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595"
-          ],
-          "image": "https://image.theregister.com/?imageId=5318598&width=800",
-          "published_at": "2026-12-30T14:40:59+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-          "what_happened": "Op-ed: A fridge should keep food cold, even without the latest software.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Scharon Harding (2026-12-30). Customers paid the price for smart gadget companies’ growing pains in 2026. Ars Technica.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
-          ],
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
-          "published_at": "2026-12-30T13:00:27+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node",
-          "what_happened": "We found the Microsoft Azure HDv2 hardware on display and wanted to give you a quick look at the new AMD EPYC 9006 node The post Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node appeared first on ServeTheHome .",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Eric Smith (2026-12-30). Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node. ServeTheHome.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.servethehome.com/microsoft-azure-hdv2-hardware-amd-epyc-9006-venice-node/"
-          ],
-          "image": "https://www.servethehome.com/wp-content/uploads/2026/12/Microsoft-SC26-Chicago-Azure-HDv2-11.jpg",
-          "published_at": "2026-12-30T04:56:35+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
-          "headline": "Dutch court bans Meta 'pervert glasses'",
-          "what_happened": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Tobias Mann (2026-12-24). Dutch court bans Meta 'pervert glasses'. The Register.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported court, regulatory, or enforcement action"
-          ],
-          "sources": [
-            "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437"
-          ],
-          "image": "https://image.theregister.com/?imageId=5284570&width=800",
-          "published_at": "2026-12-24T19:46:48+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -398,118 +397,64 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
-        "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
-        "Forming planet WISPIT 2b shows moderately eccentric orbit",
-        "'Hot-dust clock' reveals how quasar feedback shapes host galaxies",
-        "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
-        "How life could survive Mars' harsh conditions"
+        "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
+        "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
+        "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+        "Ancient star with unique chemistry gives clues about first stars in the Universe",
+        "Gas found in youngest \"dead\" galaxy deepens cosmic mystery"
       ],
       "developments": [
         {
-          "headline": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
-          "what_happened": "As these 12 photos show, 2026 was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond.",
+          "headline": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
+          "what_happened": "NASA's OSIRIS-APEX studied Earth as if it were a distant exoplanet, using sunlight glinting off the oceans to help scientists search for habitable worlds.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Samantha Mathewson (2026-12-30). Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond. Space.com.",
+            "Citation: Sharmila Kuthunur (2026-12-31). NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets. Space.com.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
           ],
           "sources": [
-            "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond"
+            "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets"
           ],
-          "image": "https://cdn.mos.cms.futurecdn.net/pv75rwN5NGxkasPgwDVAET-1920-80.png",
-          "published_at": "2026-12-30T16:00:00+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/ootgM6q9HhePJ7jhSXHbv8-1920-80.png",
+          "published_at": "2026-12-31T16:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Forming planet WISPIT 2b shows moderately eccentric orbit",
-          "what_happened": "Studying protoplanets, also called planetary embryos or \"baby\" planets, is essential for understanding how Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display characteristics similar to those thought to have existed in the early days of our solar system when our planets were forming and evolving. But how well can protoplanets be observed and studied, and what can they teach us about...",
+          "headline": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
+          "what_happened": "On Dec. 31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Here's why the flyby mattered.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Phys.org (2026-12-30). Forming planet WISPIT 2b shows moderately eccentric orbit.",
+            "Citation: Chelsea Gohd (2026-12-31). On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus. Space.com.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
           ],
           "sources": [
-            "https://phys.org/news/2026-12-planet-wispit-2b-moderately-eccentric.html"
+            "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026"
           ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/wispit-2b.jpg",
-          "published_at": "2026-12-30T13:40:04+00:00",
+          "image": "https://cdn.mos.cms.futurecdn.net/mSFbQZis6rbsGLNVd5AiZb-1920-80.jpg",
+          "published_at": "2026-12-31T15:07:30+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "'Hot-dust clock' reveals how quasar feedback shapes host galaxies",
-          "what_happened": "Researchers have proposed a \"hot-dust clock\" to arrange luminous quasars by evolutionary stage. Using this evolutionary sequence, the researchers traced the long-term evolution of star formation rates in host galaxies and the extent to which dust dims light from star-forming regions, a process known as dust attenuation.",
+          "headline": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+          "what_happened": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrated toward its center, nearly half of its ongoing star formation occurs in an extended outer ring. The paper was posted to the arXiv preprint server on Dec. 18.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Phys.org (2026-12-30). 'Hot-dust clock' reveals how quasar feedback shapes host galaxies.",
+            "Citation: Phys.org (2026-12-31). Giant galaxy at cosmic dawn is building stars in an unexpected ring.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
           ],
           "sources": [
-            "https://phys.org/news/2026-12-hot-clock-reveals-quasar-feedback.html"
+            "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html"
           ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/who-put-out-the-fire-i.jpg",
-          "published_at": "2026-12-30T13:40:02+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
-          "what_happened": "Traveling to Mars is hard on human bodies. Outside of Earth’s protective magnetosphere, astronauts are constantly subjected to solar storms and galactic cosmic rays that can tear apart their tissue in a way that looks remarkably similar to faster aging. So, NASA is planning on testing a medical solution that sounds like it’s straight out of science fiction—repairing the cells of radiation-damaged astronauts by giving them new, healthy mitochondria.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Andy Tomaswick, Andy Tomaswick (https://www.universetoday.com/authors/andy-tomaswick) (2026-12-30). NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/nasa-wants-to-swap-out-astronauts-cellular-batteries-to-survive-mars"
-          ],
-          "image": "https://www.universetoday.com/article_images/niac-2026-phase2-hinshaw_20261230_133127.webp",
-          "published_at": "2026-12-30T13:32:35+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "How life could survive Mars' harsh conditions",
-          "what_happened": "Recent Mars missions have detected organic compounds that raise the possibility of past or even present life on the red planet, although their biological origin remains unconfirmed. A perspective published in PNAS Nexus explores five adaptation strategies by which life could persist under the harsh conditions on Mars.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Phys.org (2026-12-30). How life could survive Mars' harsh conditions.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html"
-          ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/hypolith.jpg",
-          "published_at": "2026-12-30T12:00:08+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
-          "what_happened": "The failed Swift reboost mission, Hubble's 200,000th orbit, and Roman's spectacular first photos are some of the telescope highlights in 2026",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Elizabeth Howell (2026-12-30). From Hubble to Roman to Webb, 2026 was the year of the space telescope. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/uJDeX7VWjJjQFRq93rDqFd-1920-80.png",
-          "published_at": "2026-12-30T11:00:00+00:00",
+          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-giant-galaxy-at-cosm.jpg",
+          "published_at": "2026-12-31T12:20:01+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -548,6 +493,60 @@
           "published_at": "2026-12-10T08:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
+          "what_happened": "Astronomers have found direct evidence for the tightest pair of supermassive black holes in the young universe using NASA's Chandra X-ray Observatory.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Chandra X-ray Center (2026-12-09). NASA's Chandra Confirms Record-Breaking Black Hole Pair.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://chandra.harvard.edu/press/26_releases/press_120926.html"
+          ],
+          "image": "",
+          "published_at": "2026-12-09T05:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "NASA's Chandra Finds Source of Star's Mysterious Outbursts",
+          "what_happened": "Using NASA's Chandra X-ray Observatory, astronomers have discovered what is triggering repeated outbursts from a giant, unstable star.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Chandra X-ray Center (2026-11-09). NASA's Chandra Finds Source of Star's Mysterious Outbursts.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://chandra.harvard.edu/press/26_releases/press_110926.html"
+          ],
+          "image": "",
+          "published_at": "2026-11-09T05:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "Dead star and planetary bodies: astronomers spot unique disc of debris that foretells Solar System’s future",
+          "what_happened": "Astronomers using the European Southern Observatory’s Very Large Telescope (ESO’s VLT) have found a rare disc of debris around a dead star that provides a glimpse of what may happen to our Solar System. Unlike in similar systems previously found, the debris — the leftovers of planets that once orbited the star — is organised in a double disc, the two parts separated by a clear gap. The disc appears to be shaped by two planetary bodies, one possibly as big as Pluto, that have survived the violent death of the star.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: European Southern Observatory (2026-10-27). Dead star and planetary bodies: astronomers spot unique disc of debris that foretells Solar System’s future.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://www.eso.org/public/news/eso2613/"
+          ],
+          "image": "https://cdn.eso.org/images/screen/eso2613a.jpg",
+          "published_at": "2026-10-27T13:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -558,69 +557,68 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Households warned energy bills will not drop much in April due to cost of grid upgrades",
-        "After 30 years, is the ANC’s domination of South African politics fading?",
-        "Greek cabinet ministers barred from testifying in Predator spyware trial"
+        "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+        "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
+        "Millions of households in Great Britain face ‘intolerable’ rise in energy bills"
       ],
       "developments": [
         {
-          "headline": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
-          "what_happened": "Consultancy says millions in Great Britain facing steeper rises from 1 January may only see 1% fall in spring Business live – latest updates Millions of people who are already bracing for a steep rise in energy costs from New Year’s Day have been warned not to bank on significant relief at the next price cap review in the spring because of the cost of upgrading Great Britain’s energy grid. Gas and electricity prices will rise by 26% from 1 January, after the steepest increase in wholesale prices since the...",
+          "headline": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+          "what_happened": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Rob Davies (2026-12-31). Households warned energy bills will not drop much in April due to cost of grid upgrades. The Guardian.",
+            "Citation: Jillian Ambrose Energy correspondent (2026-12-31). Oil price jumps after Trump said to be weighing up fresh strikes on Iran. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades"
+            "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
           ],
-          "image": "https://i.guim.co.uk/img/media/bf895d419b661bb8e452da929fdd018e71fffbe0/1248_526_6163_4931/master/6163.jpg?width=700&quality=85&auto=format&fit=max&s=544ce3d8ae64487a6d9636ef30c190d1",
-          "published_at": "2026-12-31T09:14:13+00:00",
+          "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=700&quality=85&auto=format&fit=max&s=8e7e466a6b3553971548588c2b8da3a9",
+          "published_at": "2026-12-31T17:05:15+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "After 30 years, is the ANC’s domination of South African politics fading?",
-          "what_happened": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes around. Voters across the country were fed up with the dire state of their municipalities , from...",
+          "headline": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
+          "what_happened": "Exclusive: Former senior Met officer Neil Basu also says home secretary is undermining efforts to protect black and Asian communities Shabana Mahmood is putting police officers’ lives at risk and undermining efforts to protect black and Asian communities by lending credibility to claims of “two-tier policing”, a former Metropolitan police assistant commissioner has said. Neil Basu, once the Met police’s most senior minority ethnic officer, accused Andy Burnham’s government of sacrificing Labour’s commitment to...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Rachel Savage in Johannesburg (2026-12-31). After 30 years, is the ANC’s domination of South African politics fading?. The Guardian.",
+            "Citation: Aletha Adu Political correspondent (2026-12-31). Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading"
+            "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims"
           ],
-          "image": "https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=6c6ba09829cecee726ed059e41b9859c",
-          "published_at": "2026-12-31T06:00:44+00:00",
+          "image": "https://i.guim.co.uk/img/media/5fcdac1dad52e16d28d7b22d74c0643f7e6068d2/547_0_7920_6336/master/7920.jpg?width=700&quality=85&auto=format&fit=max&s=09548f262beb2a2c954840fc2cadd0fd",
+          "published_at": "2026-12-31T17:00:01+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Greek cabinet ministers barred from testifying in Predator spyware trial",
-          "what_happened": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary elections. Ministers were due to give evidence from 15 January, but the government barred their testimony on Wednesday, citing 1976, 1985 and 2019 laws against disclosing information potentially...",
+          "headline": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
+          "what_happened": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year How to switch providers and is it worth it? Millions of households face an “intolerable” winter paying some of the highest gas charges on record, as the New Year’s Day rise in energy bills wipes out the government’s £100 energy support payments. With UK costs now among the highest in any developed economy, the energy secretary, Miatta Fahnbulleh, vowed to take action and “go further to fix our...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Jon Henley (2026-12-31). Greek cabinet ministers barred from testifying in Predator spyware trial. The Guardian.",
+            "Citation: Jillian Ambrose Energy correspondent (2026-12-31). Millions of households in Great Britain face ‘intolerable’ rise in energy bills. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance"
+            "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap"
           ],
-          "image": "https://i.guim.co.uk/img/media/08811976d751965d867860adadbe0e04e1787078/461_0_3768_3016/master/3768.jpg?width=700&quality=85&auto=format&fit=max&s=233493093c84846fd6a3d3ff67248211",
-          "published_at": "2026-12-31T06:00:43+00:00",
+          "image": "https://i.guim.co.uk/img/media/47354e3dd1e94f3768a788d2170d68d8adaf78ed/555_3276_6577_5265/master/6577.jpg?width=700&quality=85&auto=format&fit=max&s=c6251213b38a30bbb9c21e44082eab60",
+          "published_at": "2026-12-31T15:46:13+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
-        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
     }
   }
