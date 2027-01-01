@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T08:15:58.541840+00:00",
-  "window_start": "2026-12-31T08:15:58.541840+00:00",
-  "window_end": "2027-01-01T08:15:58.541840+00:00",
+  "generated_at": "2027-01-01T16:45:22.123388+00:00",
+  "window_start": "2026-12-31T16:45:22.123388+00:00",
+  "window_end": "2027-01-01T16:45:22.123388+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -30,7 +30,7 @@
           "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/ski.jpg",
           "published_at": "2026-12-31T15:49:47+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Zoho confirms data breach after hackers compromise employee accounts",
@@ -48,7 +48,7 @@
           "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/zoho.jpg",
           "published_at": "2026-12-31T14:45:30+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
@@ -66,7 +66,7 @@
           "image": "https://cms.therecord.media/uploads/Spain_WC_557cb184e2.jpg",
           "published_at": "2026-12-31T13:15:00+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -84,7 +84,7 @@
           "image": "",
           "published_at": "2026-12-31T12:00:00+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
@@ -102,7 +102,7 @@
           "image": "https://www.securityweek.com/wp-content/uploads/2023/10/cybersecurity-news.jpg",
           "published_at": "2026-12-31T10:47:21+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -249,6 +249,7 @@
       ],
       "feed_errors": [
         "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "technologyreview.com: ValueError: MIT Technology Review: ParseError: not well-formed (invalid token): line 262, column 245",
         "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     },
@@ -315,7 +316,7 @@
           "image": "https://techcrunch.com/wp-content/uploads/2022/12/GettyImages-1092180978.jpg?resize=1200,850",
           "published_at": "2026-12-31T16:10:00+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Nearly 190 new unicorns were minted in 2026 — here they are",
@@ -333,7 +334,7 @@
           "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-1158546750-e1738235238998.jpg?resize=1200,801",
           "published_at": "2026-12-31T16:00:00+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Ladybird browser flies onto Windows",
@@ -351,7 +352,7 @@
           "image": "https://image.theregister.com/?imageId=5318735&width=800",
           "published_at": "2026-12-31T14:09:47+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "2026: a year in art on The Verge",
@@ -369,42 +370,97 @@
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&strip=all&crop=0,0,100,100",
           "published_at": "2026-12-31T13:00:00+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
-          "headline": "2026’s biggest power play",
-          "what_happened": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+          "headline": "Dutch court bans Meta 'pervert glasses'",
+          "what_happened": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Justine Calma (2026-12-31). 2026’s biggest power play. The Verge.",
+            "Citation: Tobias Mann (2026-12-24). Dutch court bans Meta 'pervert glasses'. The Register.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
+            "Selected for: Reported court, regulatory, or enforcement action"
           ],
           "sources": [
-            "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+            "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437"
           ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-31T12:00:00+00:00",
+          "image": "https://image.theregister.com/?imageId=5284570&width=800",
+          "published_at": "2026-12-24T19:46:48+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
-        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden"
+        "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
+        "technologyreview.com: ValueError: MIT Technology Review: ParseError: not well-formed (invalid token): line 262, column 245"
       ]
     },
     "space": {
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
+        "Venus, Mars and Jupiter put on a show this January — here's when to see them",
+        "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
         "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record",
-        "NASA's MAGGIE Mission Enters Phase II Development",
-        "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
-        "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
-        "Giant galaxy at cosmic dawn is building stars in an unexpected ring"
+        "NASA's MAGGIE Mission Enters Phase II Development"
       ],
       "developments": [
+        {
+          "headline": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
+          "what_happened": "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter. Here's why it mattered.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Hanneke Weitering (2027-01-01). On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/3zuqyZVTd8tag8YFLqJxXS-1920-80.jpg",
+          "published_at": "2027-01-01T16:33:36+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
+          "what_happened": "From a dazzling Venus in the morning sky to Mars and Jupiter brightening ahead of opposition, January is a rewarding month for planet watchers.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Joe Rao (2027-01-01). Venus, Mars and Jupiter put on a show this January — here's when to see them. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/4feiNjBo8P6V9gG2RPdLqi-1920-80.jpg",
+          "published_at": "2027-01-01T16:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+          "what_happened": "From NASA's next Artemis mission and a new generation of lunar landers to Mars exploration and asteroid hunting, 2027 is shaping up to be another big year for spaceflight.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Samantha Mathewson (2027-01-01). Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/Nu5bWDwZmhSzFr3qifWiqj-1920-80.jpg",
+          "published_at": "2027-01-01T16:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record",
           "what_happened": "Arriving on Mars in August 2012, NASA’s Curiosity rover has spent more than 14 years exploring the impact basin and dry lakebed, Gale Crater, while providing scientists with new and exciting insights into Mars’ ancient and watery past. This includes finding evidence that flowing rivers fed lakes billions of years ago, finding evidence that Mars experienced several wet-and-dry cycles, and even finding evidence of organic molecules and carbon-based building blocks of life.",
@@ -438,60 +494,6 @@
           ],
           "image": "https://www.universetoday.com/article_images/niac-2026-phase-2-zha-2_20261231_003920.png",
           "published_at": "2026-12-31T22:00:34+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
-          "what_happened": "NASA's OSIRIS-APEX studied Earth as if it were a distant exoplanet, using sunlight glinting off the oceans to help scientists search for habitable worlds.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Sharmila Kuthunur (2026-12-31). NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/ootgM6q9HhePJ7jhSXHbv8-1920-80.png",
-          "published_at": "2026-12-31T16:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
-          "what_happened": "On Dec. 31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Here's why the flyby mattered.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Chelsea Gohd (2026-12-31). On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/mSFbQZis6rbsGLNVd5AiZb-1920-80.jpg",
-          "published_at": "2026-12-31T15:07:30+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
-          "what_happened": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrated toward its center, nearly half of its ongoing star formation occurs in an extended outer ring. The paper was posted to the arXiv preprint server on Dec. 18.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Phys.org (2026-12-31). Giant galaxy at cosmic dawn is building stars in an unexpected ring.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html"
-          ],
-          "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-giant-galaxy-at-cosm.jpg",
-          "published_at": "2026-12-31T12:20:01+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -551,6 +553,7 @@
         }
       ],
       "feed_errors": [
+        "nasaspaceflight.com: ValueError: NASASpaceflight: HTTPError: HTTP Error 403: Forbidden",
         "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden"
       ]
     },
@@ -558,62 +561,62 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
-        "Record numbers sought help with energy debt in 2026, says Citizens Advice",
-        "Risks for economy and environment if datacentre rollout bungled, MP warns"
+        "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night",
+        "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+        "The linguistic finesse of a sentence that changed Irish and UK history for ever"
       ],
       "developments": [
         {
-          "headline": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
-          "what_happened": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach Energy bills for millions of British households are due to leap from Friday, as the Ofgem price cap rises by 26% to the equivalent of £2,166 for a typical household’s annual use of gas and electricity. Many have been left worrying about how they are going to afford to heat and light their homes, while others have fixed their tariff to try to reduce the hit. Here are...",
+          "headline": "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night",
+          "what_happened": "UK stargazers could be treated to spectacular display in the early hours, with little interference from moonlight While many people will have welcomed in 2027 with rockets, sparklers and Roman candles, nature’s fireworks promise their own display with the Quadrantid meteor shower peaking on Sunday night into early Monday morning. Best seen in the northern hemisphere, the show may reach 120 meteors an hour, although the peak of the display is relatively brief. Continue reading...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Jane Clinton (2027-01-01). ‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills. The Guardian.",
+            "Citation: Nicola Davis Science correspondent (2027-01-01). ‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills"
+            "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night"
           ],
-          "image": "https://i.guim.co.uk/img/media/3538c16a1da34a9eecac3a188917c025d7a29d4b/642_23_6172_4940/master/6172.jpg?width=700&quality=85&auto=format&fit=max&s=c0cf52d6883ced3942ea1fe5c83c2001",
-          "published_at": "2027-01-01T08:00:14+00:00",
+          "image": "https://i.guim.co.uk/img/media/27929751e0803e4c5bb5983b66aa8c6d19b5caaf/60_0_4680_3744/master/4680.jpg?width=700&quality=85&auto=format&fit=max&s=3288a8417a68839fd58bdee5a9818f02",
+          "published_at": "2027-01-01T16:03:57+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
-          "what_happened": "Charity ‘bracing’ for an increase in inquiries from those on prepayment meters after Friday’s price rise Energy bills jump: how to switch providers and is it worth it? A record number of people turned to Citizens Advice for help with energy debt in 2026, and the charity said it was “bracing” for an increase in inquiries from those on prepayment meters after Friday’s 26% rise in prices . More than 100,000 people sought help from the charity for arrears on energy bills, a 15.7% increase year on year and 11%...",
+          "headline": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+          "what_happened": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Hilary Osborne (2027-01-01). Record numbers sought help with energy debt in 2026, says Citizens Advice. The Guardian.",
+            "Citation: Brittney Melton (2027-01-01). Trump weighs new attacks on Iran. And, what the world can expect for the year ahead. NPR.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise"
+            "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
           ],
-          "image": "https://i.guim.co.uk/img/media/8b24427436e772250b7e4ae2b347a1bae80f49c8/286_0_2701_2162/master/2701.jpg?width=700&quality=85&auto=format&fit=max&s=67eab4369fd4416c6aa8c75fcc7e1586",
-          "published_at": "2027-01-01T07:00:14+00:00",
+          "image": "",
+          "published_at": "2027-01-01T12:23:19+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Risks for economy and environment if datacentre rollout bungled, MP warns",
-          "what_happened": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said. MP Toby Perkins, the chair of a cross-party committee scrutinising the government’s policy on hyperscale datacentres in England, urged the government not to allow them to be built without first designing careful...",
+          "headline": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+          "what_happened": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tucked into the Downing Street declaration , a joint statement by the British and Irish governments that was announced to the world in December 1993 with a particular audience in mind: the Provisional IRA . Continue reading...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Kiran Stacey Policy editor (2027-01-01). Risks for economy and environment if datacentre rollout bungled, MP warns. The Guardian.",
+            "Citation: Rory Carroll Ireland correspondent (2027-01-01). The linguistic finesse of a sentence that changed Irish and UK history for ever. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins"
+            "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever"
           ],
-          "image": "https://i.guim.co.uk/img/media/b06cb76a8d1930cd7908c77e28a524a5ece8ed02/1342_0_6726_5381/master/6726.jpg?width=700&quality=85&auto=format&fit=max&s=03cc3a1e369e4e82e236f4da32534bee",
-          "published_at": "2027-01-01T06:00:11+00:00",
+          "image": "https://i.guim.co.uk/img/media/e734e41a58212862ea1b7fa275e2ec34ac8818ce/53_0_2100_1679/master/2100.jpg?width=700&quality=85&auto=format&fit=max&s=47e9eaec5597e79243c5b4cea61013ae",
+          "published_at": "2027-01-01T10:00:15+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
