@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T00:32:30.469953+00:00",
-  "window_start": "2026-12-31T00:32:30.469953+00:00",
-  "window_end": "2027-01-01T00:32:30.469953+00:00",
+  "generated_at": "2027-01-01T08:15:58.541840+00:00",
+  "window_start": "2026-12-31T08:15:58.541840+00:00",
+  "window_end": "2027-01-01T08:15:58.541840+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -133,7 +133,7 @@
           "sources": [
             "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
           ],
-          "image": "",
+          "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
           "published_at": "2026-12-31T23:33:36+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
@@ -256,13 +256,31 @@
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "Linux Mint and Deepin both turn 27 amid distro release flurry",
         "The government squeezes in one more startup stake before 2027",
         "The next wave of fusion power startups promises to do it cheaper and faster",
         "Nearly 190 new unicorns were minted in 2026 — here they are",
-        "Ladybird browser flies onto Windows",
-        "2026: a year in art on The Verge"
+        "Ladybird browser flies onto Windows"
       ],
       "developments": [
+        {
+          "headline": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+          "what_happened": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Liam Proven (2027-01-01). Linux Mint and Deepin both turn 27 amid distro release flurry. The Register.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731"
+          ],
+          "image": "https://image.theregister.com/?imageId=5318758&width=800",
+          "published_at": "2027-01-01T03:55:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "The government squeezes in one more startup stake before 2027",
           "what_happened": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
@@ -370,24 +388,6 @@
           "published_at": "2026-12-31T12:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
-        },
-        {
-          "headline": "Microsoft Windows woefully behind the times at keeping time",
-          "what_happened": "Microsoft serves single-source timekeeping to over a billion devices like it was 1992",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Joab Jackson (2026-12-31). Microsoft Windows woefully behind the times at keeping time. The Register.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847"
-          ],
-          "image": "https://image.theregister.com/?imageId=5313873&width=800",
-          "published_at": "2026-12-31T11:33:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
         }
       ],
       "feed_errors": [
@@ -410,7 +410,7 @@
           "what_happened": "Arriving on Mars in August 2012, NASA’s Curiosity rover has spent more than 14 years exploring the impact basin and dry lakebed, Gale Crater, while providing scientists with new and exciting insights into Mars’ ancient and watery past. This includes finding evidence that flowing rivers fed lakes billions of years ago, finding evidence that Mars experienced several wet-and-dry cycles, and even finding evidence of organic molecules and carbon-based building blocks of life.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Laurence Tognetti, MSc, Laurence Tognetti, MSc (https://www.universetoday.com/authors/laurencetognetti) (2027-01-01). Curiosity Hits 5,112 Sols, Breaks Mars Surface Record. Universe Today.",
+            "Citation: Laurence Tognetti, MSc (2027-01-01). Curiosity Hits 5,112 Sols, Breaks Mars Surface Record. Universe Today.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
@@ -428,7 +428,7 @@
           "what_happened": "The Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft, has entered 2026 NAIC Phase II development.",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Matthew Williams, Matthew Williams (https://www.universetoday.com/authors/houseofwilliams) (2026-12-31). NASA's MAGGIE Mission Enters Phase II Development. Universe Today.",
+            "Citation: Matthew Williams (2026-12-31). NASA's MAGGIE Mission Enters Phase II Development. Universe Today.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional space reporting"
@@ -436,7 +436,7 @@
           "sources": [
             "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development"
           ],
-          "image": "https://www.universetoday.com/article_images/niac-2026-phase-2-zha-1_20261231_003735.png",
+          "image": "https://www.universetoday.com/article_images/niac-2026-phase-2-zha-2_20261231_003920.png",
           "published_at": "2026-12-31T22:00:34+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
@@ -558,69 +558,68 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Trump raises US auto tariffs on Canada in trade war escalation",
-        "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
-        "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war"
+        "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+        "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+        "Risks for economy and environment if datacentre rollout bungled, MP warns"
       ],
       "developments": [
         {
-          "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "what_happened": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "headline": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+          "what_happened": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach Energy bills for millions of British households are due to leap from Friday, as the Ofgem price cap rises by 26% to the equivalent of £2,166 for a typical household’s annual use of gas and electricity. Many have been left worrying about how they are going to afford to heat and light their homes, while others have fixed their tariff to try to reduce the hit. Here are...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: BBC News (2026-12-31). Trump raises US auto tariffs on Canada in trade war escalation.",
+            "Citation: Jane Clinton (2027-01-01). ‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+            "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills"
           ],
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-          "published_at": "2026-12-31T23:49:15+00:00",
+          "image": "https://i.guim.co.uk/img/media/3538c16a1da34a9eecac3a188917c025d7a29d4b/642_23_6172_4940/master/6172.jpg?width=700&quality=85&auto=format&fit=max&s=c0cf52d6883ced3942ea1fe5c83c2001",
+          "published_at": "2027-01-01T08:00:14+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
-          "what_happened": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart of his plans for 2027. In his first new year message as prime minister, Burnham pointed to a £100 payment towards the energy bills of 20m households, but made no mention of the 26% rise in the energy price cap taking effect on New Year’s Day. Continue reading...",
+          "headline": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+          "what_happened": "Charity ‘bracing’ for an increase in inquiries from those on prepayment meters after Friday’s price rise Energy bills jump: how to switch providers and is it worth it? A record number of people turned to Citizens Advice for help with energy debt in 2026, and the charity said it was “bracing” for an increase in inquiries from those on prepayment meters after Friday’s 26% rise in prices . More than 100,000 people sought help from the charity for arrears on energy bills, a 15.7% increase year on year and 11%...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Aletha Adu Political correspondent (2026-12-31). Tackling cost of living crisis at heart of plans for 2027, says Burnham. The Guardian.",
+            "Citation: Hilary Osborne (2027-01-01). Record numbers sought help with energy debt in 2026, says Citizens Advice. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message"
+            "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise"
           ],
-          "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=623c67f614e21b86621652396f8b86b9",
-          "published_at": "2026-12-31T23:30:03+00:00",
+          "image": "https://i.guim.co.uk/img/media/8b24427436e772250b7e4ae2b347a1bae80f49c8/286_0_2701_2162/master/2701.jpg?width=700&quality=85&auto=format&fit=max&s=67eab4369fd4416c6aa8c75fcc7e1586",
+          "published_at": "2027-01-01T07:00:14+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-          "what_happened": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that...",
+          "headline": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+          "what_happened": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said. MP Toby Perkins, the chair of a cross-party committee scrutinising the government’s policy on hyperscale datacentres in England, urged the government not to allow them to be built without first designing careful...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Reuters (2026-12-31). Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war. The Guardian.",
+            "Citation: Kiran Stacey Policy editor (2027-01-01). Risks for economy and environment if datacentre rollout bungled, MP warns. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+            "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins"
           ],
-          "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=f3e681f68d15406b21ad3747bd4b6317",
-          "published_at": "2026-12-31T23:20:27+00:00",
+          "image": "https://i.guim.co.uk/img/media/b06cb76a8d1930cd7908c77e28a524a5ece8ed02/1342_0_6726_5381/master/6726.jpg?width=700&quality=85&auto=format&fit=max&s=03cc3a1e369e4e82e236f4da32534bee",
+          "published_at": "2027-01-01T06:00:11+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
       ],
       "feed_errors": [
-        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden",
-        "news.un.org: ValueError: UN News: ParseError: not well-formed (invalid token): line 1, column 0"
+        "apnews.com: ValueError: Associated Press: HTTPError: HTTP Error 403: Forbidden"
       ]
     }
   }
