@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T16:45:22.123388+00:00",
-  "window_start": "2026-12-31T16:45:22.123388+00:00",
-  "window_end": "2027-01-01T16:45:22.123388+00:00",
+  "generated_at": "2027-01-01T22:44:36.477596+00:00",
+  "window_start": "2026-12-31T22:44:36.477596+00:00",
+  "window_end": "2027-01-01T22:44:36.477596+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -249,21 +249,38 @@
       ],
       "feed_errors": [
         "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "technologyreview.com: ValueError: MIT Technology Review: ParseError: not well-formed (invalid token): line 262, column 245",
-        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
+        "technologyreview.com: ValueError: MIT Technology Review: ParseError: not well-formed (invalid token): line 262, column 245"
       ]
     },
     "technology": {
       "title": "TECHNOLOGY | Daily Technology & Cybersecurity Briefing",
       "status": "published",
       "summary": [
+        "Google raises Pixel 11 prices by up to $350",
         "Linux Mint and Deepin both turn 27 amid distro release flurry",
         "The government squeezes in one more startup stake before 2027",
         "The next wave of fusion power startups promises to do it cheaper and faster",
-        "Nearly 190 new unicorns were minted in 2026 — here they are",
-        "Ladybird browser flies onto Windows"
+        "Nearly 190 new unicorns were minted in 2026 — here they are"
       ],
       "developments": [
+        {
+          "headline": "Google raises Pixel 11 prices by up to $350",
+          "what_happened": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Emma Roth (2027-01-01). Google raises Pixel 11 prices by up to $350. The Verge.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional technology reporting"
+          ],
+          "sources": [
+            "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+          ],
+          "image": "",
+          "published_at": "2027-01-01T18:03:32+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "Linux Mint and Deepin both turn 27 amid distro release flurry",
           "what_happened": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more",
@@ -355,24 +372,6 @@
           "coverage": "earlier"
         },
         {
-          "headline": "2026: a year in art on The Verge",
-          "what_happened": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone […]",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Verge Staff (2026-12-31). 2026: a year in art on The Verge. The Verge.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional technology reporting"
-          ],
-          "sources": [
-            "https://www.theverge.com/tech/1063368/art-2026-best"
-          ],
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "published_at": "2026-12-31T13:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
-        },
-        {
           "headline": "Dutch court bans Meta 'pervert glasses'",
           "what_happened": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -400,13 +399,31 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "A Hot Active Star is Sucking the Gas Away from its Planet",
         "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
         "Venus, Mars and Jupiter put on a show this January — here's when to see them",
         "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
-        "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record",
-        "NASA's MAGGIE Mission Enters Phase II Development"
+        "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record"
       ],
       "developments": [
+        {
+          "headline": "A Hot Active Star is Sucking the Gas Away from its Planet",
+          "what_happened": "Life can be tough for a newborn planet circling close to an active young star. Stellar winds can blow the planet's atmosphere into space, leaving behind a forlorn-looking surface. Radiation can bake the landscape, as well. Now, astronomers have spotted a young Neptune-sized planet that's having its atmosphere sucked away and funneled toward its parent star. That's in addition to radiation and stellar winds from the star. It's a first for exoplanet scientists: a never-before-seen example of magnetic siphoning, a...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Carolyn Collins Petersen (2027-01-01). A Hot Active Star is Sucking the Gas Away from its Planet. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/a-hot-active-star-is-sucking-the-gas-away-from-its-planet"
+          ],
+          "image": "https://www.universetoday.com/article_images/heic2615a_20270101_211346.jpg",
+          "published_at": "2027-01-01T21:17:52+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
           "what_happened": "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter. Here's why it mattered.",
@@ -480,24 +497,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "NASA's MAGGIE Mission Enters Phase II Development",
-          "what_happened": "The Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft, has entered 2026 NAIC Phase II development.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Matthew Williams (2026-12-31). NASA's MAGGIE Mission Enters Phase II Development. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development"
-          ],
-          "image": "https://www.universetoday.com/article_images/niac-2026-phase-2-zha-2_20261231_003920.png",
-          "published_at": "2026-12-31T22:00:34+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -553,7 +552,6 @@
         }
       ],
       "feed_errors": [
-        "nasaspaceflight.com: ValueError: NASASpaceflight: HTTPError: HTTP Error 403: Forbidden",
         "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden"
       ]
     },
@@ -561,26 +559,44 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night",
-        "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-        "The linguistic finesse of a sentence that changed Irish and UK history for ever"
+        "Virginia governor declares state of emergency to tackle cyber threats",
+        "GWR train drivers offered 18% pay rise and end to Sunday premium",
+        "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead"
       ],
       "developments": [
         {
-          "headline": "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night",
-          "what_happened": "UK stargazers could be treated to spectacular display in the early hours, with little interference from moonlight While many people will have welcomed in 2027 with rockets, sparklers and Roman candles, nature’s fireworks promise their own display with the Quadrantid meteor shower peaking on Sunday night into early Monday morning. Best seen in the northern hemisphere, the show may reach 120 meteors an hour, although the peak of the display is relatively brief. Continue reading...",
+          "headline": "Virginia governor declares state of emergency to tackle cyber threats",
+          "what_happened": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on government agencies in the past month. The Democrat issued the declaration on 31 December, and stated in a press release that the action “ensures Virginia can rapidly deploy resources, coordinate across all levels of...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Nicola Davis Science correspondent (2027-01-01). ‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night. The Guardian.",
+            "Citation: Sara Braun (2027-01-01). Virginia governor declares state of emergency to tackle cyber threats. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night"
+            "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats"
           ],
-          "image": "https://i.guim.co.uk/img/media/27929751e0803e4c5bb5983b66aa8c6d19b5caaf/60_0_4680_3744/master/4680.jpg?width=700&quality=85&auto=format&fit=max&s=3288a8417a68839fd58bdee5a9818f02",
-          "published_at": "2027-01-01T16:03:57+00:00",
+          "image": "https://i.guim.co.uk/img/media/48c56a811bf6d62062d36dff2069cf0cbc155856/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=290895d8008de44d9d3283959d9c17ef",
+          "published_at": "2027-01-01T17:41:06+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "GWR train drivers offered 18% pay rise and end to Sunday premium",
+          "what_happened": "DfT says cost of agreement would be mitigated by service no longer having to pay more for Sunday working The government has proposed an 18% pay increase for Great Western Railway (GWR) train drivers as part of a “buyout” deal in return for a change in “outdated” working practices. If the offer is accepted by members of the train drivers’ union Aslef, Sundays would be considered part of the working week, with drivers no longer paid a premium to work them. Continue reading...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Caroline Davies (2027-01-01). GWR train drivers offered 18% pay rise and end to Sunday premium. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working"
+          ],
+          "image": "https://i.guim.co.uk/img/media/43a7d385471b3407210102d3c5ba870961226164/657_521_3812_3050/master/3812.jpg?width=700&quality=85&auto=format&fit=max&s=b8d282ce53d675c8daf992d0eed4eb76",
+          "published_at": "2027-01-01T16:46:48+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -599,24 +615,6 @@
           ],
           "image": "",
           "published_at": "2027-01-01T12:23:19+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
-          "what_happened": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tucked into the Downing Street declaration , a joint statement by the British and Irish governments that was announced to the world in December 1993 with a particular audience in mind: the Provisional IRA . Continue reading...",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Rory Carroll Ireland correspondent (2027-01-01). The linguistic finesse of a sentence that changed Irish and UK history for ever. The Guardian.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever"
-          ],
-          "image": "https://i.guim.co.uk/img/media/e734e41a58212862ea1b7fa275e2ec34ac8818ce/53_0_2100_1679/master/2100.jpg?width=700&quality=85&auto=format&fit=max&s=47e9eaec5597e79243c5b4cea61013ae",
-          "published_at": "2027-01-01T10:00:15+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
