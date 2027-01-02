@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T11:28:23.496629+00:00",
-  "window_start": "2027-01-01T11:28:23.496629+00:00",
-  "window_end": "2027-01-02T11:28:23.496629+00:00",
+  "generated_at": "2027-01-02T18:22:23.498750+00:00",
+  "window_start": "2027-01-01T18:22:23.498750+00:00",
+  "window_end": "2027-01-02T18:22:23.498750+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -249,7 +249,8 @@
       ],
       "feed_errors": [
         "reuters.com: ValueError: Reuters: HTTPError: HTTP Error 401: HTTP Forbidden",
-        "technologyreview.com: ValueError: MIT Technology Review: ParseError: not well-formed (invalid token): line 262, column 245"
+        "technologyreview.com: ValueError: MIT Technology Review: ParseError: not well-formed (invalid token): line 262, column 245",
+        "deepmind.google: ValueError: Google DeepMind: ParseError: not well-formed (invalid token): line 1, column 0"
       ]
     },
     "technology": {
@@ -279,7 +280,7 @@
           "image": "",
           "published_at": "2027-01-01T18:03:32+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "Linux Mint and Deepin both turn 27 amid distro release flurry",
@@ -399,13 +400,31 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "On this day in space! Jan. 2, 2004: NASA's Stardust spacecraft has close encounter with Comet Wild 2",
         "APOD: 2027 January 2 – Galaxies in Space",
         "5 Survival Strategies for Life on Mars",
         "A Hot Active Star is Sucking the Gas Away from its Planet",
-        "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
-        "Venus, Mars and Jupiter put on a show this January — here's when to see them"
+        "Ancient star with unique chemistry gives clues about first stars in the Universe"
       ],
       "developments": [
+        {
+          "headline": "On this day in space! Jan. 2, 2004: NASA's Stardust spacecraft has close encounter with Comet Wild 2",
+          "what_happened": "On Jan. 2, 2004, NASA's Stardust probe flew by comet Wild 2 to collect some comet dust and bring it back to Earth. Here's why it mattered.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Hanneke Weitering (2027-01-02). On this day in space! Jan. 2, 2004: NASA's Stardust spacecraft has close encounter with Comet Wild 2. Space.com.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.space.com/space-exploration/on-this-day-in-space-january-2-2027"
+          ],
+          "image": "https://cdn.mos.cms.futurecdn.net/vYaYsjQYdZgF97rDQ4EkvX-1920-80.png",
+          "published_at": "2027-01-02T18:06:27+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "APOD: 2027 January 2 – Galaxies in Space",
           "what_happened": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in […]",
@@ -461,60 +480,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
-          "what_happened": "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter. Here's why it mattered.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Hanneke Weitering (2027-01-01). On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/3zuqyZVTd8tag8YFLqJxXS-1920-80.jpg",
-          "published_at": "2027-01-01T16:33:36+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Venus, Mars and Jupiter put on a show this January — here's when to see them",
-          "what_happened": "From a dazzling Venus in the morning sky to Mars and Jupiter brightening ahead of opposition, January is a rewarding month for planet watchers.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Joe Rao (2027-01-01). Venus, Mars and Jupiter put on a show this January — here's when to see them. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/4feiNjBo8P6V9gG2RPdLqi-1920-80.jpg",
-          "published_at": "2027-01-01T16:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
-          "what_happened": "From NASA's next Artemis mission and a new generation of lunar landers to Mars exploration and asteroid hunting, 2027 is shaping up to be another big year for spaceflight.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Samantha Mathewson (2027-01-01). Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027. Space.com.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027"
-          ],
-          "image": "https://cdn.mos.cms.futurecdn.net/Nu5bWDwZmhSzFr3qifWiqj-1920-80.jpg",
-          "published_at": "2027-01-01T16:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -549,6 +514,42 @@
           "published_at": "2026-12-10T08:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
+        },
+        {
+          "headline": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
+          "what_happened": "Astronomers have found direct evidence for the tightest pair of supermassive black holes in the young universe using NASA's Chandra X-ray Observatory.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Chandra X-ray Center (2026-12-09). NASA's Chandra Confirms Record-Breaking Black Hole Pair.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://chandra.harvard.edu/press/26_releases/press_120926.html"
+          ],
+          "image": "",
+          "published_at": "2026-12-09T05:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
+        },
+        {
+          "headline": "NASA's Chandra Finds Source of Star's Mysterious Outbursts",
+          "what_happened": "Using NASA's Chandra X-ray Observatory, astronomers have discovered what is triggering repeated outbursts from a giant, unstable star.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Chandra X-ray Center (2026-11-09). NASA's Chandra Finds Source of Star's Mysterious Outbursts.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Reported astronomical observation"
+          ],
+          "sources": [
+            "https://chandra.harvard.edu/press/26_releases/press_110926.html"
+          ],
+          "image": "",
+          "published_at": "2026-11-09T05:00:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "earlier"
         }
       ],
       "feed_errors": [
@@ -559,62 +560,62 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
-        "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
-        "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says"
+        "Climate denial thinktank advising Reform UK on environment policy",
+        "Crackdown on employers short-changing UK workers over holiday pay",
+        "Bank of England faces biggest credibility test among G7 central banks, former officials warn"
       ],
       "developments": [
         {
-          "headline": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
-          "what_happened": "British leader reiterated need for ‘meaningful diplomacy’ in call with US president, Downing Street spokesperson says US and Israel attack Iran – latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider “alternatives” to attacking Iran during a telephone call before renewed US military action in Iran. The British prime minister’s appeal for “restraint” went unheeded, with the US president confirming on Saturday morning that joint action with Israel had resumed . Continue reading...",
+          "headline": "Climate denial thinktank advising Reform UK on environment policy",
+          "what_happened": "Nigel Farage addressed Christmas gathering of Heartland UK which until last month was led by his friend Lois Perry A climate denial thinktank with close ties to the Trump administration is advising Reform UK at the highest level on environmental policies, the Guardian can reveal. Nigel Farage, the Reform leader, addressed the Heartland Institute at its first UK Christmas gathering, held at 55 Tufton Street in Westminster in December, and complained he had been treated like a witch in the Salem trials for his...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Patrick Daly (2027-01-02). Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call. The Guardian.",
+            "Citation: Helena Horton (2027-01-02). Climate denial thinktank advising Reform UK on environment policy. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call"
+            "https://www.theguardian.com/politics/2027/jan/02/climate-denial-thinktank-heartland-reform-uk-nigel-farage"
           ],
-          "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=623c67f614e21b86621652396f8b86b9",
-          "published_at": "2027-01-02T09:56:52+00:00",
+          "image": "https://i.guim.co.uk/img/media/fc224d1dea45db71e9cf7eab8a05a09d0841b44a/817_0_5152_4122/master/5152.jpg?width=700&quality=85&auto=format&fit=max&s=d825f3e0559f2cbea80ffe00f332a024",
+          "published_at": "2027-01-02T16:00:52+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
-          "what_happened": "Exclusive: Executives said being able to offer commodity hedging products would help level playing field with banks Nationwide has been lobbying the government for changes to UK laws that would allow building societies to start selling potentially risky investment banking products to business customers. It is understood that executives have told officials that being able to offer commodity hedging products – which are typically sold by investment banks to protect businesses from price fluctuations – will help...",
+          "headline": "Crackdown on employers short-changing UK workers over holiday pay",
+          "what_happened": "Move by the new Fair Work Agency comes after questions raised over treatment of agency staff The UK’s new Fair Work Agency is launching a 2027 assault on employers suspected of withholding holiday pay, in an attempt to limit the apparent short-changing of low-paid workers. The nascent agency, which the government said would contribute to “the biggest overhaul of workers’ rights in generations”, combines previously separate enforcement organisations including HMRC’s minimum wage unit and the Gangmasters and...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Kalyeena Makortoff Banking correspondent (2027-01-02). Nationwide lobbies UK to let building societies sell potentially risky products to businesses. The Guardian.",
+            "Citation: Simon Goodley (2027-01-02). Crackdown on employers short-changing UK workers over holiday pay. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging"
+            "https://www.theguardian.com/business/2027/jan/02/employers-uk-holiday-pay-move-by-the-new-fair-work-agency"
           ],
-          "image": "https://i.guim.co.uk/img/media/d278334e79ea58da68fccd5e19fb119638f8354e/681_0_4266_3415/master/4266.jpg?width=700&quality=85&auto=format&fit=max&s=834f71699d24e31aae24b57f910220da",
-          "published_at": "2027-01-02T09:00:43+00:00",
+          "image": "https://i.guim.co.uk/img/media/4a0b9be8a8b49ebc98148eb28251ede1de4c31fb/431_0_4289_3433/master/4289.jpg?width=700&quality=85&auto=format&fit=max&s=3aad6fe84f1d509590c0b77caa95c5a3",
+          "published_at": "2027-01-02T14:00:51+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
-          "what_happened": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned. If talks are successful, the new UN Framework Convention on International Tax Cooperation could generate billions of dollars a year in climate finance for poor and vulnerable communities...",
+          "headline": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+          "what_happened": "Four ex-policymakers voice concerns over UK’s record on tackling inflation amid forecasts it could reach 5% next year Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027 The Bank of England is facing the biggest challenge to its credibility among the world’s leading central banks, former senior policymakers at Threadneedle Street have warned. Four former officials at the UK central bank told the Guardian it was facing the toughest test of its inflation-fighting credentials...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Fiona Harvey Environment editor (2027-01-02). Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says. The Guardian.",
+            "Citation: Richard Partington Senior economics correspondent (2027-01-02). Bank of England faces biggest credibility test among G7 central banks, former officials warn. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says"
+            "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation"
           ],
-          "image": "https://i.guim.co.uk/img/media/68b67e88d73d35b33c68746c6364d578f73bfd17/53_0_5509_4408/master/5509.jpg?width=700&quality=85&auto=format&fit=max&s=cae42a24afaa4e331723cc943759223a",
-          "published_at": "2027-01-02T08:00:45+00:00",
+          "image": "https://i.guim.co.uk/img/media/1de633a37f63706bfa1bf28ef313ee24ceddf3a2/279_0_4874_3900/master/4874.jpg?width=700&quality=85&auto=format&fit=max&s=740520b2fdfba44a63f3a46e7e302180",
+          "published_at": "2027-01-02T13:00:48+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
