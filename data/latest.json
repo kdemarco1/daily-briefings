@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T22:44:36.477596+00:00",
-  "window_start": "2026-12-31T22:44:36.477596+00:00",
-  "window_end": "2027-01-01T22:44:36.477596+00:00",
+  "generated_at": "2027-01-02T03:28:37.347400+00:00",
+  "window_start": "2027-01-01T03:28:37.347400+00:00",
+  "window_end": "2027-01-02T03:28:37.347400+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -113,7 +113,7 @@
       "title": "AI | News",
       "status": "published",
       "summary": [
-        "Grok 5 and River-1-Base",
+        "2026 in LLMs: The year of tools in a loop",
         "Hardening Neural Networks for Space",
         "A better way to identify unknown molecules",
         "A new model helps AI and humans team up effectively",
@@ -121,20 +121,20 @@
       ],
       "developments": [
         {
-          "headline": "Grok 5 and River-1-Base",
-          "what_happened": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best...",
+          "headline": "2026 in LLMs: The year of tools in a loop",
+          "what_happened": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Simon Willison’s Weblog (2026-12-31). Grok 5 and River-1-Base.",
+            "Citation: Simon Willison’s Weblog (2027-01-01). 2026 in LLMs: The year of tools in a loop.",
             "Date basis: feed publication date (UTC).",
             "Source type: Practitioner blog",
             "Selected for: Additional AI reporting"
           ],
           "sources": [
-            "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+            "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
           ],
-          "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
-          "published_at": "2026-12-31T23:33:36+00:00",
+          "image": "https://static.simonwillison.net/static/2027/pelicans-best-of-2026.webp",
+          "published_at": "2027-01-01T23:58:18+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -315,7 +315,7 @@
           "image": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
           "published_at": "2027-01-01T00:27:13+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "The next wave of fusion power startups promises to do it cheaper and faster",
@@ -399,13 +399,31 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "5 Survival Strategies for Life on Mars",
         "A Hot Active Star is Sucking the Gas Away from its Planet",
         "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
         "Venus, Mars and Jupiter put on a show this January — here's when to see them",
-        "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
-        "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record"
+        "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027"
       ],
       "developments": [
+        {
+          "headline": "5 Survival Strategies for Life on Mars",
+          "what_happened": "Astrobiologists have laid out five adaptation strategies that life forms could use to survive under the harsh conditions on Mars — and have even described a hypothetical microbe capable of combining several of those strategies.",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Alan Boyle (2027-01-01). 5 Survival Strategies for Life on Mars. Universe Today.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://www.universetoday.com/articles/5-survival-strategies-for-life-on-mars"
+          ],
+          "image": "https://www.universetoday.com/article_images/261230-hypolith_20261230_014526.jpg",
+          "published_at": "2027-01-01T21:37:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "A Hot Active Star is Sucking the Gas Away from its Planet",
           "what_happened": "Life can be tough for a newborn planet circling close to an active young star. Stellar winds can blow the planet's atmosphere into space, leaving behind a forlorn-looking surface. Radiation can bake the landscape, as well. Now, astronomers have spotted a young Neptune-sized planet that's having its atmosphere sucked away and funneled toward its parent star. That's in addition to radiation and stellar winds from the star. It's a first for exoplanet scientists: a never-before-seen example of magnetic siphoning, a...",
@@ -479,24 +497,6 @@
           "coverage": "fresh"
         },
         {
-          "headline": "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record",
-          "what_happened": "Arriving on Mars in August 2012, NASA’s Curiosity rover has spent more than 14 years exploring the impact basin and dry lakebed, Gale Crater, while providing scientists with new and exciting insights into Mars’ ancient and watery past. This includes finding evidence that flowing rivers fed lakes billions of years ago, finding evidence that Mars experienced several wet-and-dry cycles, and even finding evidence of organic molecules and carbon-based building blocks of life.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Laurence Tognetti, MSc (2027-01-01). Curiosity Hits 5,112 Sols, Breaks Mars Surface Record. Universe Today.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional space reporting"
-          ],
-          "sources": [
-            "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record"
-          ],
-          "image": "https://www.universetoday.com/article_images/1_-_PIA26844_-_Curiosity_Selfie_.jpeg_750_20261231_235733.jpeg",
-          "published_at": "2027-01-01T00:14:58+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
           "headline": "Ancient star with unique chemistry gives clues about first stars in the Universe",
           "what_happened": "Using a fleet of telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), astronomers have identified an ancient star with a peculiar composition. The star, named DESI 1917, contains less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. At the same time, however, it has high amounts of heavier elements, a combination never seen before. DESI 1917 is thought to be a direct descendant of the first stars in the Universe, but how it got...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
@@ -552,6 +552,7 @@
         }
       ],
       "feed_errors": [
+        "nasa.gov: ValueError: NASA: HTTPError: HTTP Error 429: Too Many Requests",
         "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden"
       ]
     },
@@ -559,26 +560,44 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Virginia governor declares state of emergency to tackle cyber threats",
-        "GWR train drivers offered 18% pay rise and end to Sunday premium",
-        "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead"
+        "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+        "JetBlue plane slides partially off Florida runway after nose gear failure",
+        "GWR train drivers offered 18% pay rise and end to Sunday premium"
       ],
       "developments": [
         {
-          "headline": "Virginia governor declares state of emergency to tackle cyber threats",
-          "what_happened": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on government agencies in the past month. The Democrat issued the declaration on 31 December, and stated in a press release that the action “ensures Virginia can rapidly deploy resources, coordinate across all levels of...",
+          "headline": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+          "what_happened": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Sara Braun (2027-01-01). Virginia governor declares state of emergency to tackle cyber threats. The Guardian.",
+            "Citation: David Smith in Washington (2027-01-02). Trump lashes out with madness and fire in Iran as his power grows weaker at home. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats"
+            "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
           ],
-          "image": "https://i.guim.co.uk/img/media/48c56a811bf6d62062d36dff2069cf0cbc155856/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=290895d8008de44d9d3283959d9c17ef",
-          "published_at": "2027-01-01T17:41:06+00:00",
+          "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=700&quality=85&auto=format&fit=max&s=9a1ba12a6908ef026011957981c3edb8",
+          "published_at": "2027-01-02T02:24:40+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
+        {
+          "headline": "JetBlue plane slides partially off Florida runway after nose gear failure",
+          "what_happened": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood international airport, the Federal Aviation Administration said. Continue reading...",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: Associated Press (2027-01-02). JetBlue plane slides partially off Florida runway after nose gear failure. The Guardian.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Publisher reporting",
+            "Selected for: Additional world reporting"
+          ],
+          "sources": [
+            "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure"
+          ],
+          "image": "https://i.guim.co.uk/img/media/2c1e85aca16b00672f0a4b9766e7defe6d7c8a7d/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=5659d4cbc2908b0474c8eaf30dd504b2",
+          "published_at": "2027-01-02T00:17:54+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
@@ -597,24 +616,6 @@
           ],
           "image": "https://i.guim.co.uk/img/media/43a7d385471b3407210102d3c5ba870961226164/657_521_3812_3050/master/3812.jpg?width=700&quality=85&auto=format&fit=max&s=b8d282ce53d675c8daf992d0eed4eb76",
           "published_at": "2027-01-01T16:46:48+00:00",
-          "confidence": "Preliminary",
-          "coverage": "fresh"
-        },
-        {
-          "headline": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-          "what_happened": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Brittney Melton (2027-01-01). Trump weighs new attacks on Iran. And, what the world can expect for the year ahead. NPR.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Additional world reporting"
-          ],
-          "sources": [
-            "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
-          ],
-          "image": "",
-          "published_at": "2027-01-01T12:23:19+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
