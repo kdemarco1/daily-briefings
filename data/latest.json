@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T03:28:37.347400+00:00",
-  "window_start": "2027-01-01T03:28:37.347400+00:00",
-  "window_end": "2027-01-02T03:28:37.347400+00:00",
+  "generated_at": "2027-01-02T11:28:23.496629+00:00",
+  "window_start": "2027-01-01T11:28:23.496629+00:00",
+  "window_end": "2027-01-02T11:28:23.496629+00:00",
   "briefings": {
     "cybersecurity": {
       "title": "CYBERSECURITY | News and Advisories",
@@ -297,7 +297,7 @@
           "image": "https://image.theregister.com/?imageId=5318758&width=800",
           "published_at": "2027-01-01T03:55:00+00:00",
           "confidence": "Preliminary",
-          "coverage": "fresh"
+          "coverage": "earlier"
         },
         {
           "headline": "The government squeezes in one more startup stake before 2027",
@@ -399,13 +399,31 @@
       "title": "SPACE | Daily Scientific Intelligence Briefing",
       "status": "published",
       "summary": [
+        "APOD: 2027 January 2 – Galaxies in Space",
         "5 Survival Strategies for Life on Mars",
         "A Hot Active Star is Sucking the Gas Away from its Planet",
         "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
-        "Venus, Mars and Jupiter put on a show this January — here's when to see them",
-        "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027"
+        "Venus, Mars and Jupiter put on a show this January — here's when to see them"
       ],
       "developments": [
+        {
+          "headline": "APOD: 2027 January 2 – Galaxies in Space",
+          "what_happened": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in […]",
+          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
+          "key_details": [
+            "Citation: NASA (2027-01-02). APOD: 2027 January 2 – Galaxies in Space.",
+            "Date basis: feed publication date (UTC).",
+            "Source type: Agency publication",
+            "Selected for: Additional space reporting"
+          ],
+          "sources": [
+            "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
+          ],
+          "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096ann.jpeg?w=4096&h=2731&fit=clip",
+          "published_at": "2027-01-02T05:05:00+00:00",
+          "confidence": "Preliminary",
+          "coverage": "fresh"
+        },
         {
           "headline": "5 Survival Strategies for Life on Mars",
           "what_happened": "Astrobiologists have laid out five adaptation strategies that life forms could use to survive under the harsh conditions on Mars — and have even described a hypothetical microbe capable of combining several of those strategies.",
@@ -531,28 +549,9 @@
           "published_at": "2026-12-10T08:00:00+00:00",
           "confidence": "Preliminary",
           "coverage": "earlier"
-        },
-        {
-          "headline": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
-          "what_happened": "Astronomers have found direct evidence for the tightest pair of supermassive black holes in the young universe using NASA's Chandra X-ray Observatory.",
-          "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
-          "key_details": [
-            "Citation: Chandra X-ray Center (2026-12-09). NASA's Chandra Confirms Record-Breaking Black Hole Pair.",
-            "Date basis: feed publication date (UTC).",
-            "Source type: Publisher reporting",
-            "Selected for: Reported astronomical observation"
-          ],
-          "sources": [
-            "https://chandra.harvard.edu/press/26_releases/press_120926.html"
-          ],
-          "image": "",
-          "published_at": "2026-12-09T05:00:00+00:00",
-          "confidence": "Preliminary",
-          "coverage": "earlier"
         }
       ],
       "feed_errors": [
-        "nasa.gov: ValueError: NASA: HTTPError: HTTP Error 429: Too Many Requests",
         "skyandtelescope.org: ValueError: Sky & Telescope: HTTPError: HTTP Error 403: Forbidden"
       ]
     },
@@ -560,62 +559,62 @@
       "title": "WORLD EVENTS | Daily Geopolitical & Economic Briefing",
       "status": "published",
       "summary": [
-        "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-        "JetBlue plane slides partially off Florida runway after nose gear failure",
-        "GWR train drivers offered 18% pay rise and end to Sunday premium"
+        "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+        "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
+        "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says"
       ],
       "developments": [
         {
-          "headline": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-          "what_happened": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572...",
+          "headline": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+          "what_happened": "British leader reiterated need for ‘meaningful diplomacy’ in call with US president, Downing Street spokesperson says US and Israel attack Iran – latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider “alternatives” to attacking Iran during a telephone call before renewed US military action in Iran. The British prime minister’s appeal for “restraint” went unheeded, with the US president confirming on Saturday morning that joint action with Israel had resumed . Continue reading...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: David Smith in Washington (2027-01-02). Trump lashes out with madness and fire in Iran as his power grows weaker at home. The Guardian.",
+            "Citation: Patrick Daly (2027-01-02). Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
+            "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call"
           ],
-          "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=700&quality=85&auto=format&fit=max&s=9a1ba12a6908ef026011957981c3edb8",
-          "published_at": "2027-01-02T02:24:40+00:00",
+          "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=623c67f614e21b86621652396f8b86b9",
+          "published_at": "2027-01-02T09:56:52+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "JetBlue plane slides partially off Florida runway after nose gear failure",
-          "what_happened": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood international airport, the Federal Aviation Administration said. Continue reading...",
+          "headline": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
+          "what_happened": "Exclusive: Executives said being able to offer commodity hedging products would help level playing field with banks Nationwide has been lobbying the government for changes to UK laws that would allow building societies to start selling potentially risky investment banking products to business customers. It is understood that executives have told officials that being able to offer commodity hedging products – which are typically sold by investment banks to protect businesses from price fluctuations – will help...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Associated Press (2027-01-02). JetBlue plane slides partially off Florida runway after nose gear failure. The Guardian.",
+            "Citation: Kalyeena Makortoff Banking correspondent (2027-01-02). Nationwide lobbies UK to let building societies sell potentially risky products to businesses. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure"
+            "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging"
           ],
-          "image": "https://i.guim.co.uk/img/media/2c1e85aca16b00672f0a4b9766e7defe6d7c8a7d/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=5659d4cbc2908b0474c8eaf30dd504b2",
-          "published_at": "2027-01-02T00:17:54+00:00",
+          "image": "https://i.guim.co.uk/img/media/d278334e79ea58da68fccd5e19fb119638f8354e/681_0_4266_3415/master/4266.jpg?width=700&quality=85&auto=format&fit=max&s=834f71699d24e31aae24b57f910220da",
+          "published_at": "2027-01-02T09:00:43+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         },
         {
-          "headline": "GWR train drivers offered 18% pay rise and end to Sunday premium",
-          "what_happened": "DfT says cost of agreement would be mitigated by service no longer having to pay more for Sunday working The government has proposed an 18% pay increase for Great Western Railway (GWR) train drivers as part of a “buyout” deal in return for a change in “outdated” working practices. If the offer is accepted by members of the train drivers’ union Aslef, Sundays would be considered part of the working week, with drivers no longer paid a premium to work them. Continue reading...",
+          "headline": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+          "what_happened": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned. If talks are successful, the new UN Framework Convention on International Tax Cooperation could generate billions of dollars a year in climate finance for poor and vulnerable communities...",
           "why_it_matters": "Source-feed metadata only; no independent verification or significance assessment.",
           "key_details": [
-            "Citation: Caroline Davies (2027-01-01). GWR train drivers offered 18% pay rise and end to Sunday premium. The Guardian.",
+            "Citation: Fiona Harvey Environment editor (2027-01-02). Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says. The Guardian.",
             "Date basis: feed publication date (UTC).",
             "Source type: Publisher reporting",
             "Selected for: Additional world reporting"
           ],
           "sources": [
-            "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working"
+            "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says"
           ],
-          "image": "https://i.guim.co.uk/img/media/43a7d385471b3407210102d3c5ba870961226164/657_521_3812_3050/master/3812.jpg?width=700&quality=85&auto=format&fit=max&s=b8d282ce53d675c8daf992d0eed4eb76",
-          "published_at": "2027-01-01T16:46:48+00:00",
+          "image": "https://i.guim.co.uk/img/media/68b67e88d73d35b33c68746c6364d578f73bfd17/53_0_5509_4408/master/5509.jpg?width=700&quality=85&auto=format&fit=max&s=cae42a24afaa4e331723cc943759223a",
+          "published_at": "2027-01-02T08:00:45+00:00",
           "confidence": "Preliminary",
           "coverage": "fresh"
         }
